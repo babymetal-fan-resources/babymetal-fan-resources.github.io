@@ -1,4 +1,119 @@
 - postfacebook:
+    id: 10151078204631022
+    account: animefestivalasia
+    label: Timetable announcement
+    published-date: 2012-09-21
+    text: |-
+      #AFA12 - Announcing the line-up and stages for AFA12’s Electric Groove I Love Anisong Mega Concert! Featuring 10 International J-POP Artistes delivering over 10 Hours of your favourite Anime Songs, on a world class concert stage!
+      
+      ELECTRIC GROOVE - ANISONG WORLD STAGE
+      
+      ELECTRO STAGE - 09.11.12(FRI)
+      T.M.Revolution (Full Solo Concert)
+      
+      Duration: 2:00hrs
+      Doors open 6.30pm
+      Concert Start 7:30pm
+      
+      JUMP STAGE - 10.11.12(SAT)
+      BABYMETAL
+      FLOW
+      fripSide
+      LiSA
+      m.o.v.e
+      
+      Duration: 4:00hrs (Estimate)
+      Doors open 6.30pm
+      Concert Start 7:30pm
+      
+      DIAMOND STAGE - 11.11.12(SUN)
+      May'n
+      Minami Kuribayashi
+      Sea*A
+      Sphere
+      
+      Duration: 4:00hrs (Estimate)
+      Doors open 6.30pm
+      Concert Start 7:30pm
+      
+      Full details on performing details and times here: http://animefestival.asia/afa12/i_love_anisong.html
+      
+      Full details concert ticketing and prices here: http://animefestival.asia/afa12/ticketing.html
+      
+      TICKET LAUNCH PHASES:
+      
+      PHASE ONE: AVAILABLE ONLINE FROM 12PM 26.09.12 (WED)
+      
+      3 DAY VIP PACKAGE - EARLY BIRD SPECIAL S$388
+      Approximately 10 hours of Concert Performance
+      Premium Position Numbered Seating - Closest to stage
+      Autograph chance from selected artiste
+      3 x lightsticks
+      AFA Festival + Stage ticket for 10th November
+      AFA Festival + Stage ticket for 11th November
+      Exclusive "AFA12 ELECTRIC GROOVE - ANISONG WORLD STAGE" A2 poster.
+      *There will be a VIP Ticket for each day of the concert, with a designated seat number.
+      
+      PHASE TWO: AVAILABLE ONLINE FROM 12PM 03.10.12 (WED)
+      
+      VIP CLASS CONCERT EXPERIENCE
+      
+      3 DAY VIP PACKAGE (09.11, 10.11 and 11.11) - S$408
+      Approximately 10 hours of Concert Performance
+      Premium Position Numbered Seating - Closest to stage
+      Autograph chance from selected artiste
+      3 x lightsticks
+      AFA Festival + Stage tickets for 10th November
+      AFA Festival + Stage tickets for 11th November
+      
+      1 DAY VIP (09.11, 10.11 or 11.11) - S$148
+      Premium Position Numbered Seating - Closest to stage
+      Autograph chance from selected artiste
+      1 x lightstick
+      AFA Festival + Stage tickets for 10th or 11th November - depending on day selected.
+      
+      STANDARD CLASS CONCERT EXPERIENCE
+      
+      3 DAY STANDARD PACKAGE (09.11, 10.11 and 11.11) - S$238
+      Approximately 9 hours of Concert Performance over 3 days
+      Numbered Seating
+      3 x lightsticks
+      AFA Festival + Stage tickets for 10th November
+      AFA Festival + Stage tickets for 11th November
+      
+      1 DAY STANDARD (09.11, 10.11 or 11.11) - S$88
+      Numbered Seating
+      1 x lightstick
+      AFA Festival + Stage tickets for 10th or 11th November
+      
+      Please note:
+      1 Day VIP or Standard Anisong tickets purchased for 09.11.12 can choose either to redeem AFA Festival + Stage tickets for either 10.11.12 or 11.11.12 - depending on day selected.
+      
+      For Example:
+      1 Day VIP or Standard Anisong tickets purchased for 10.11.12 will receive AFA Festival + Stage tickets for 10.11.12
+      1 Day VIP or Standard Anisong tickets purchased for 11.11.12 will receive AFA Festival + Stage tickets for 11.11.12
+      
+      BASIC CLASS CONCERT EXPERIENCE
+      
+      3 DAY BASIC PACKAGE (09.11, 10.11 and 11.11) - S$148
+      Approximately 9 hours of Concert Performance
+      Numbered Seating - Furthest from stage
+      
+      1 DAY BASIC (09.11, 10.11 or 11.11) - S$58
+      Approximately 2 or 3.5 hours of Concert Performance
+      Numbered Seating - Furthest from stage
+      
+      PLEASE NOTE! The Anisong Basic Package and Tickets do not come with the festival or stage AFA12 tickets. Purchases to be made separately.
+      
+      THE AFA12 ELECTRIC GROOVE - ANISONG WORLD STAGE WILL BE HELD AT THE MAX PAVILION AT SINGAPORE EXPO!
+    image:
+    - 10151078204631022
+    part-of:
+      show:
+        year: 2012
+        id: afa2012
+
+- postfacebook:
     id: 415576861822919
     account: BABYMETAL.jp
     label: Announcement
@@ -21,6 +136,17 @@
       show:
         year: 2012
         id: afa2012
+
+- postfacebookimage:
+    post: 10151078204631022
+    id: 10151078204631022
+    label: Timetable
+    context:
+    - show:
+        year: 2012
+        id: afa2012
+    part-of:
+      postfacebook: 10151078204631022
 
 - postfacebookimage:
     post: 415576861822919
