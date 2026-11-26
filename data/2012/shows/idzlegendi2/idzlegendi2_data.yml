@@ -1,0 +1,57 @@
+- display:
+    show:
+      year: 2012
+      id: idzlegendi2
+    blocks:
+    - basicblock:
+        id: main
+        label: main
+        sections:
+        - basicsection:
+            subsections:
+            - textsubsection:
+                lines:
+                - line:
+                  - text: 'The images from both shows are available on the first show page: '
+                  - element:
+                      show:
+                        year: 2012
+                        id: idzlegendi1
+            - multimediasubsection:
+                multimedia:
+                - postximage:
+                    post: 254599013024792577
+                    image: A4iEdBQCAAAWHOV
+    part-of:
+      show:
+        year: 2012
+        id: idzlegendi2
+
+- postx:
+    id: 254599013024792577
+    account: BABYMETAL_JAPAN
+    label: Thank you
+    published-date: 2012-10-06
+    text: |-
+      初ワンマン終了！！YUIMETAL&MOAMETALのBLACK BABYMETAL、紅の騎士・SU-METALのソロ曲、神バンド生演奏など初挑戦！！売り切れてしまったBxMxDTシャツは通販検討中DEATH！！次回も参加してくれるかな？
+    translation: |-
+      First solo live concluded!! Packed with first-time challenges like YUIMETAL & MOAMETAL's BLACK BABYMETAL, the Crimson Knight SU-METAL's solo song, and a live performance by the Kami Band!! We are considering mail-order sales for the sold-out BxMxD T-shirts DEATH!! Will you join us next time too?
+    image:
+    - A4iEdBQCAAAWHOV
+    part-of:
+      show:
+        year: 2012
+        id: idzlegendi2
+
+- postximage:
+    post: 254599013024792577
+    id: A4iEdBQCAAAWHOV
+    index: 1
+    label: On stage
+    context:
+    - show:
+        year: 2012
+        id: idzlegendi2
+    part-of:
+      postx: 254599013024792577
+

@@ -2079,6 +2079,9 @@ contentpage:
     - multimedia-event: headbangermv
     - multimedia-event: iinemv
     - multimedia-event: dokidokimorningmv
+    - media:
+        year: 2012
+        id: nataliemusutakeru
     - show:
         year: 2012
         id: idzlegendi2

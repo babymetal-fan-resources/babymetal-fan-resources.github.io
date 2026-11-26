@@ -1,3 +1,22 @@
+- postfacebook:
+    id: 434118539968751
+    account: BABYMETAL.jp
+    label: Release announcement
+    published-date: 2012-10-19
+    text: |-
+      New single "Ijime,Dame,Zettai"(No more bullying) is available on January 9, 2013!! This song is 1000% pure metal \m/
+    image:
+    - 434118539968751
+    part-of:
+      song: ijimedamezettai
+
+- postfacebookimage:
+    post: 434118539968751
+    id: 434118539968751
+    label: Artist visual
+    part-of:
+      postfacebook: 434118539968751
+
 - youtubevideo:
     id: nDqaTXqCN-Q
     label: Official Music Video

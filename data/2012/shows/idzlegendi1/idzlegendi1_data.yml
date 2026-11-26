@@ -1,3 +1,99 @@
+- display:
+    show:
+      year: 2012
+      id: idzlegendi1
+    blocks:
+    - basicblock:
+        id: main
+        label: main
+        sections:
+        - basicsection:
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - youtubevideo: 8lWcHccqYVo
+        - basicsection:
+            label: At the show
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - webimage:
+                    domain: natalie.mu
+                    page: 77976
+                    id: 1
+                - webimage:
+                    domain: natalie.mu
+                    page: 77976
+                    id: 13
+                - webimage:
+                    domain: natalie.mu
+                    page: 77976
+                    id: 11
+                - webimage:
+                    domain: natalie.mu
+                    page: 77976
+                    id: 12
+                - webimage:
+                    domain: natalie.mu
+                    page: 77976
+                    id: 2
+            - multimediasubsection:
+                multimedia:
+                - webimage:
+                    domain: natalie.mu
+                    page: 77976
+                    id: 5
+                - webimage:
+                    domain: billboard-japan.com
+                    page: 7613
+                    id: 5
+            - multimediasubsection:
+                multimedia:
+                - postximage:
+                    post: 254501472778203137
+                    image: A4grvbhCMAAt80j
+            - multimediasubsection:
+                multimedia:
+                - webimage:
+                    domain: natalie.mu
+                    page: 77976
+                    id: 3
+            - multimediasubsection:
+                multimedia:
+                - webimage:
+                    domain: natalie.mu
+                    page: 77976
+                    id: 4
+    - basicblock:
+        id: merch
+        label: merch
+        sections:
+        - basicsection:
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - postximage:
+                    post: 253859523134095360
+                    image: A4Xj5CvCAAAw7HI
+                - postximage:
+                    post: 254042103045296128
+                    image: A4aJ8l5CEAE-y1g
+            - multimediasubsection:
+                multimedia:
+                - postximage:
+                    post: 254456756078526466
+                    image: A4gDEk1CQAEIumw
+                - postximage:
+                    post: 253830781636579329
+                    image: A4XJwEWCEAAm--i
+                - postximage:
+                    post: 253157686475112448
+                    image: A4NlkxcCQAIPitL
+    part-of:
+      show:
+        year: 2012
+        id: idzlegendi1
+
 - postx:
     id: 238570034501386240
     account: BABYMETAL_JAPAN
@@ -9,6 +105,22 @@
       Advance ticket reservations for BABYMETAL's one-man live are currently open DEATH!! We've already received a huge number of applications and it looks like it will come down to a lottery, but reservations are open until Sunday, August 26, so if you're interested definitely check it out!! http://bit.ly/PEdFG8
     image:
     - A0-SLrECAAAV_Rg
+    part-of:
+      show:
+        year: 2012
+        id: idzlegendi1
+
+- postx:
+    id: 253157686475112448
+    account: BABYMETAL_JAPAN
+    label: Merch
+    published-date: 2012-10-02
+    text: |-
+      LEGEND"I"公演で販売するGOODSが出来上がってきました！！まずは“BABYMETAL DEATH” T-shirts！！マキシマムザホルモンさんなどを手掛けるローリングクレイドルさんデザインのブルータルなアイテムDEATH！！
+    translation: |-
+      The GOODS to be sold at the LEGEND "I" performance are ready!! First up is the "BABYMETAL DEATH" T-shirt!! It's a brutal item designed by ROLLING CRADLE, who also work with Maximum the Hormone and others DEATH!!
+    image:
+    - A4NlkxcCQAIPitL
     part-of:
       show:
         year: 2012
@@ -33,6 +145,70 @@
         year: 2012
         id: idzlegendi1
 
+- postx:
+    id: 253859523134095360
+    account: BABYMETAL_JAPAN
+    label: Merch info
+    published-date: 2012-10-04
+    text: |-
+      10月6日のBABYMETALワンマンLIVEのグッズ販売情報まとめDEATH！！当日は13時より先行販売をスタートします！！詳しくはコチラ http://t.co/zkyYEhor
+    translation: |-
+      Here is the summary of merchandise sales information for the October 6 BABYMETAL solo LIVE DEATH!! Advance sales will start at 1:00 PM on the day of the show!! For more details, click here http://t.co/zkyYEhor
+    image:
+    - A4Xj5CvCAAAw7HI
+    part-of:
+      webpage:
+        domain: babymetal.jp
+        id: news.4504
+
+- postx:
+    id: 254042103045296128
+    account: BABYMETAL_JAPAN
+    label: Merch
+    published-date: 2012-10-05
+    text: |-
+      いよいよ明日！！ワンマンLIVEグッズ情報DEATH！！LEGEND "I"記念タオルが完成！！「メタルの魂で漆黒の闇を紅に染める」BABYMETALのワンマンLIVEへのアツい魂が込められたおススメのアイテムDEATH！！
+    translation: |-
+      Finally tomorrow!! Solo LIVE merchandise info DEATH!! The LEGEND "I" commemorative towel is complete!! "Dyeing the pitch-black darkness crimson with the soul of metal"—it's a recommended item packed with BABYMETAL's passionate soul for the solo LIVE DEATH!!
+    image:
+    - A4aJ8l5CEAE-y1g
+    part-of:
+      show:
+        year: 2012
+        id: idzlegendi1
+
+- postx:
+    id: 254456756078526466
+    account: BABYMETAL_JAPAN
+    label: Today
+    published-date: 2012-10-06
+    text: |-
+      【キツネ様からのお告げだぉ】本日、10月6日BABYMETAL初のワンマンLIVE！！渋谷O-EASTにメタルの神々が集結する！！
+    translation: |-
+      [An Oracle from the Fox God-o] Today, October 6, is BABYMETAL's first solo LIVE!! The Gods of Metal assemble at Shibuya O-EAST!!
+    image:
+    - A4gDEk1CQAEIumw
+    part-of:
+      show:
+        year: 2012
+        id: idzlegendi1
+
+- postx:
+    id: 254501472778203137
+    account: BABYMETAL_JAPAN
+    label: Thank you, sold out merch
+    published-date: 2012-10-06
+    text: |-
+      BABYMETALワンマンライブ第一部、無事終了DEATH！！ありがとうございました！！また、限定Tシャツやタオルなど予想以上の反響を頂き、第一部で全て売り切れてしまいました！！ゴメンなさい！！いろいろ考え中DEATH！！
+    translation: |-
+      Part 1 of the BABYMETAL solo live has concluded safely DEATH!! Thank you very much!! Also, due to a greater-than-expected response, the limited-edition T-shirts, towels, and other items completely sold out during Part 1!! We are sorry!! We are currently thinking of various options DEATH!!
+    image:
+    - A4grvbhCMAAt80j
+    part-of:
+      show:
+        year: 2012
+        id: idzlegendi1
+
 - postximage:
     post: 238570034501386240
     id: A0-SLrECAAAV_Rg
@@ -43,11 +219,330 @@
       postx: 238570034501386240
 
 - postximage:
+    post: 253157686475112448
+    id: A4NlkxcCQAIPitL
+    index: 1
+    label: Merch
+    info: T-shirt
+    context:
+    - show:
+        year: 2012
+        id: idzlegendi1
+    part-of:
+      postx: 253157686475112448
+
+- postximage:
     post: 253830781636579329
     id: A4XJwEWCEAAm--i
     index: 1
     label: Merch
+    info: T-shirt
     local-copy: true
+    context:
+    - show:
+        year: 2012
+        id: idzlegendi1
     part-of:
       postx: 253830781636579329
+
+- postximage:
+    post: 253859523134095360
+    id: A4Xj5CvCAAAw7HI
+    index: 1
+    label: Merch
+    info: t-shirts
+    context:
+    - show:
+        year: 2012
+        id: idzlegendi1
+    part-of:
+      postx: 253859523134095360
+
+- postximage:
+    post: 254042103045296128
+    id: A4aJ8l5CEAE-y1g
+    index: 1
+    label: Merch
+    info: towels
+    context:
+    - show:
+        year: 2012
+        id: idzlegendi1
+    part-of:
+      postx: 254042103045296128
+
+- postximage:
+    post: 254456756078526466
+    id: A4gDEk1CQAEIumw
+    index: 1
+    label: Merch
+    context:
+    - show:
+        year: 2012
+        id: idzlegendi1
+    part-of:
+      postx: 254456756078526466
+
+- postximage:
+    post: 254501472778203137
+    id: A4grvbhCMAAt80j
+    index: 1
+    label: On stage
+    context:
+    - show:
+        year: 2012
+        id: idzlegendi1
+    part-of:
+      postx: 254501472778203137
+
+- update:
+    show:
+      year: 2012
+      id: idzlegendi1
+    date: 2026-11-26
+    text:
+    - Added the images and videos from the show
+    part-of:
+      show:
+        year: 2012
+        id: idzlegendi1
+
+- webimage:
+    domain: billboard-japan.com
+    page: 7613
+    id: 5
+    label: On stage
+    published-date: 2012-10-10
+    url: 'https://www.billboard-japan.com/common/sys/img/news/00000007/7613/sub_image6365.jpg'
+    page-url: 'https://www.billboard-japan.com/d_news/image/7613/5'
+    context:
+    - show:
+        year: 2012
+        id: idzlegendi1
+    part-of:
+      webpage:
+        domain: billboard-japan.com
+        id: 7613
+
+- webimage:
+    domain: natalie.mu
+    page: 77976
+    id: 1
+    label: On stage
+    published-date: 2012-10-10
+    url: 'https://ogre.natalie.mu/media/news/music/2012/1010/babymetal01.jpg'
+    page-url: 'https://natalie.mu/music/gallery/news/77976/142281'
+    context:
+    - show:
+        year: 2012
+        id: idzlegendi1
+    part-of:
+      webpage:
+        domain: natalie.mu
+        id: 77976
+
+- webimage:
+    domain: natalie.mu
+    page: 77976
+    id: 11
+    label: On stage
+    published-date: 2012-10-10
+    url: 'https://ogre.natalie.mu/media/news/music/2012/1006/babymetal01.jpg'
+    page-url: 'https://natalie.mu/music/gallery/news/77976/141931'
+    context:
+    - show:
+        year: 2012
+        id: idzlegendi1
+    todo: likely ddm
+    part-of:
+      webpage:
+        domain: natalie.mu
+        id: 77976
+
+- webimage:
+    domain: natalie.mu
+    page: 77976
+    id: 12
+    label: On stage
+    published-date: 2012-10-10
+    url: 'https://ogre.natalie.mu/media/news/music/2012/1006/babymetal02.jpg'
+    page-url: 'https://natalie.mu/music/gallery/news/77976/141930'
+    context:
+    - show:
+        year: 2012
+        id: idzlegendi1
+    todo: song ?
+    part-of:
+      webpage:
+        domain: natalie.mu
+        id: 77976
+
+- webimage:
+    domain: natalie.mu
+    page: 77976
+    id: 13
+    label: On stage
+    published-date: 2012-10-10
+    url: 'https://ogre.natalie.mu/media/news/music/2012/1006/babymetal03.jpg'
+    page-url: 'https://natalie.mu/music/gallery/news/77976/141929'
+    context:
+    - show:
+        year: 2012
+        id: idzlegendi1
+    todo: song ?
+    part-of:
+      webpage:
+        domain: natalie.mu
+        id: 77976
+
+- webimage:
+    domain: natalie.mu
+    page: 77976
+    id: 2
+    label: On stage
+    published-date: 2012-10-10
+    url: 'https://ogre.natalie.mu/media/news/music/2012/1010/babymetal02.jpg'
+    page-url: 'https://natalie.mu/music/gallery/news/77976/142284'
+    context:
+    - show:
+        year: 2012
+        id: idzlegendi1
+    - song: headbanger
+    part-of:
+      webpage:
+        domain: natalie.mu
+        id: 77976
+
+- webimage:
+    domain: natalie.mu
+    page: 77976
+    id: 3
+    label: On stage
+    info: MOAMETAL, YUIMETAL
+    published-date: 2012-10-10
+    url: 'https://ogre.natalie.mu/media/news/music/2012/1010/babymetal03.jpg'
+    page-url: 'https://natalie.mu/music/gallery/news/77976/142283'
+    context:
+    - show:
+        year: 2012
+        id: idzlegendi1
+    - song: onedaridaisakusen
+    part-of:
+      webpage:
+        domain: natalie.mu
+        id: 77976
+
+- webimage:
+    domain: natalie.mu
+    page: 77976
+    id: 4
+    label: On stage
+    info: SU-METAL
+    published-date: 2012-10-10
+    url: 'https://ogre.natalie.mu/media/news/music/2012/1010/babymetal04.jpg'
+    page-url: 'https://natalie.mu/music/gallery/news/77976/142282'
+    context:
+    - show:
+        year: 2012
+        id: idzlegendi1
+    - song: akatsuki
+    part-of:
+      webpage:
+        domain: natalie.mu
+        id: 77976
+
+- webimage:
+    domain: natalie.mu
+    page: 77976
+    id: 5
+    label: On stage
+    published-date: 2012-10-10
+    url: 'https://ogre.natalie.mu/media/news/music/2012/1010/babymetal05.jpg'
+    page-url: 'https://natalie.mu/music/gallery/news/77976/142285'
+    context:
+    - show:
+        year: 2012
+        id: idzlegendi1
+    part-of:
+      webpage:
+        domain: natalie.mu
+        id: 77976
+
+- webpage:
+    domain: babymetal.jp
+    id: news.4504
+    label: Merch info
+    published-date: 2012-10-04
+    url: 'https://web.archive.org/web/20141117063411/http://www.babymetal.jp/news/0/4504/'
+    part-of:
+      show:
+        year: 2012
+        id: idzlegendi1
+    reference:
+    - postximage:
+        post: 253859523134095360
+        image: A4Xj5CvCAAAw7HI
+
+- webpage:
+    domain: billboard-japan.com
+    id: 7613
+    label: Show report
+    published-date: 2012-10-10
+    url: 'https://www.billboard-japan.com/d_news/detail/7613'
+    image:
+    - 5
+    part-of:
+      show:
+        year: 2012
+        id: idzlegendi1
+    reference:
+    - webimage:
+        domain: natalie.mu
+        page: 77976
+        id: 2
+    - webimage:
+        domain: natalie.mu
+        page: 77976
+        id: 3
+    - webimage:
+        domain: natalie.mu
+        page: 77976
+        id: 4
+    - webimage:
+        domain: natalie.mu
+        page: 77976
+        id: 5
+
+- webpage:
+    domain: natalie.mu
+    id: 77976
+    label: Show report
+    published-date: 2012-10-10
+    url: 'https://natalie.mu/music/news/77976'
+    image:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 11
+    - 12
+    - 13
+    part-of:
+      show:
+        year: 2012
+        id: idzlegendi1
+
+- youtubevideo:
+    id: 8lWcHccqYVo
+    label: Show report, next activities
+    published-date: 2012-10-22
+    context:
+    - show:
+        year: 2012
+        id: idzlegendi1
+    part-of:
+      show:
+        year: 2012
+        id: idzlegendi1
 

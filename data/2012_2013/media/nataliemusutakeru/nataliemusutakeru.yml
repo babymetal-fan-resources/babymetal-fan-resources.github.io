@@ -1,0 +1,21 @@
+mediawritten:
+  year: 2012
+  id: nataliemusutakeru
+  cover-image:
+    webimage:
+      domain: natalie.mu
+      page: music
+      id: logo
+  publication: Natalie Music
+  issue: Interview
+  designation: Interview
+  member:
+  - SU-METAL
+  - 武瑠 (SuG)
+  published-date: 2012-10-19
+  journalist: 西廣智一 (Tomokazu Nishihiro)
+  article-page: 'https://natalie.mu/music/pp/babymetal02'
+  part-of:
+    group:
+      id: media
+      group: 2012_2013

@@ -12,6 +12,7 @@ show:
   venue: Makuhari Messe
   event-page: 'https://www.summersonic.com/history/2012.html'
   setlistfm: 'https://www.setlist.fm/setlist/babymetal/2012/makuhari-messe-kokusai-tenjijou-chiba-japan-73cab6f9.html'
+  todo: show report barks
   part-of:
     group:
       id: shows

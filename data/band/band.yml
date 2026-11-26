@@ -1,3 +1,42 @@
-group:
-  id: band
-  label: Band
+- group:
+    id: band
+    label: Band
+
+- postx:
+    id: 259241931786305536
+    account: BABYMETAL_JAPAN
+    label: New artist visual, media schedule
+    published-date: 2012-10-19
+    text: |-
+      最新アーティスト写真完成DEATH！！赤と黒を基調とした戦う女性ヒロインの象徴であるジャンヌ・ダルク風の、中世ヨーヨッパ時代の甲冑をイメージしたデザイン。メディア出演情報も更新DETAH！！ http://t.co/x7Et6dlZ
+    translation: |-
+      The latest artist photo is complete DEATH!! Styled after Joan of Arc—the symbol of fighting female heroines—the design is inspired by medieval European armor with a red-and-black color scheme. Media appearance info has also been updated DETAH!! http://t.co/x7Et6dlZ
+    image:
+    - A5kDKddCQAAF22a
+    part-of:
+      webpage:
+        domain: babymetal.jp
+        id: news.4709
+
+- postximage:
+    post: 259241931786305536
+    id: A5kDKddCQAAF22a
+    index: 1
+    label: Artist visual
+    part-of:
+      postx: 259241931786305536
+
+- webpage:
+    domain: babymetal.jp
+    id: news.4709
+    label: New artist visual, media schedule
+    published-date: 2026-11-26
+    url: 'https://web.archive.org/web/20141117063418/http://www.babymetal.jp/news/0/4709/'
+    todo: oricon/deview report
+    part-of:
+      group: band
+    reference:
+    - postximage:
+        post: 259241931786305536
+        image: A5kDKddCQAAF22a
+
