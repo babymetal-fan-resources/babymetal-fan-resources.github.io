@@ -419,7 +419,7 @@
     part-of:
       webpage:
         domain: barks.jp
-        id: 1082247
+        page: 1082247
 
 - postximage:
     post: 2086430966764150931
@@ -600,7 +600,7 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 302088
+        page: 302088
 
 - webimage:
     domain: babymetal.com
@@ -616,7 +616,7 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 307291
+        page: 307291
 
 - webimage:
     domain: barks.jp
@@ -634,7 +634,7 @@
     part-of:
       webpage:
         domain: barks.jp
-        id: 1082247
+        page: 1082247
 
 - webimage:
     domain: barks.jp
@@ -652,7 +652,7 @@
     part-of:
       webpage:
         domain: barks.jp
-        id: 1082247
+        page: 1082247
 
 - webimage:
     domain: barks.jp
@@ -669,7 +669,7 @@
     part-of:
       webpage:
         domain: barks.jp
-        id: 1082247
+        page: 1082247
 
 - webimage:
     domain: barks.jp
@@ -686,7 +686,7 @@
     part-of:
       webpage:
         domain: barks.jp
-        id: 1082247
+        page: 1082247
 
 - webimage:
     domain: barks.jp
@@ -703,7 +703,7 @@
     part-of:
       webpage:
         domain: barks.jp
-        id: 1082247
+        page: 1082247
 
 - webimage:
     domain: luckyfes.com
@@ -720,7 +720,7 @@
     part-of:
       webpage:
         domain: luckyfes.com
-        id: quick-report.94
+        page: quick-report.94
 
 - webimage:
     domain: luckyfes.com
@@ -737,7 +737,7 @@
     part-of:
       webpage:
         domain: luckyfes.com
-        id: quick-report.94
+        page: quick-report.94
 
 - webimage:
     domain: luckyfes.com
@@ -753,7 +753,7 @@
     part-of:
       webpage:
         domain: luckyfes.com
-        id: quick-report.94
+        page: quick-report.94
 
 - webimage:
     domain: luckyfes.com
@@ -770,11 +770,11 @@
     part-of:
       webpage:
         domain: luckyfes.com
-        id: quick-report.94
+        page: quick-report.94
 
 - webpage:
     domain: babymetal.com
-    id: 302088
+    page: 302088
     label: Announcement
     published-date: 2026-03-10
     url: 'https://babymetal.com/mob/news/diarKijiShw.php?id=302088'
@@ -787,7 +787,7 @@
 
 - webpage:
     domain: babymetal.com
-    id: 307291
+    page: 307291
     label: Merch announcement
     published-date: 2026-08-03
     url: 'https://babymetal.com/mob/news/diarKijiShw.php?id=307291'
@@ -800,7 +800,7 @@
 
 - webpage:
     domain: barks.jp
-    id: 1082247
+    page: 1082247
     label: Show report
     published-date: 2026-08-10
     url: 'https://barks.jp/news/1082247/'
@@ -822,7 +822,7 @@
 
 - webpage:
     domain: luckyfes.com
-    id: quick-report.94
+    page: quick-report.94
     label: Photos + Setlist
     published-date: 2026-08-09
     url: 'https://luckyfes.com/en/quick-report/94'

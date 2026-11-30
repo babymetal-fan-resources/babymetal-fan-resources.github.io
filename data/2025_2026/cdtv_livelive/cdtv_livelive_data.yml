@@ -9,11 +9,11 @@
     part-of:
       webpage:
         domain: tbs.co.jp
-        id: cdtv_livelive
+        page: cdtv_livelive
 
 - webpage:
     domain: tbs.co.jp
-    id: cdtv_livelive
+    page: cdtv_livelive
     label: Program page
     published-date: 2026-02-16
     url: 'https://www.tbs.co.jp/cdtv_livelive/'

@@ -9,11 +9,11 @@
     part-of:
       webpage:
         domain: allnightnippon.com
-        id: kitani
+        page: kitani
 
 - webpage:
     domain: allnightnippon.com
-    id: kitani
+    page: kitani
     label: Host page
     published-date: 2026-01-26
     url: 'https://www.allnightnippon.com/kitani/'

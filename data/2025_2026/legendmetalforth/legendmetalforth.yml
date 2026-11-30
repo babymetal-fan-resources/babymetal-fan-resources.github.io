@@ -384,7 +384,7 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 298319
+        page: 298319
 
 - webimage:
     domain: babymetal.com
@@ -400,7 +400,7 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 298319
+        page: 298319
 
 - webimage:
     domain: babymetal.com
@@ -414,7 +414,7 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 299691
+        page: 299691
 
 - webimage:
     domain: babymetal.com
@@ -428,7 +428,7 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 300017
+        page: 300017
 
 - webimage:
     domain: babymetal.com
@@ -442,11 +442,11 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 300017
+        page: 300017
 
 - webpage:
     domain: babymetal.com
-    id: 298319
+    page: 298319
     label: 15 LEGEND SONGS TOURNAMENT announcement
     published-date: 2025-11-26
     url: 'https://babymetal.com/mob/news/diarKijiShw.php?id=298319'
@@ -460,7 +460,7 @@
 
 - webpage:
     domain: babymetal.com
-    id: 299691
+    page: 299691
     label: Merch
     published-date: 2026-01-06
     url: 'https://babymetal.com/mob/news/diarKijiShw.php?id=299691'
@@ -473,7 +473,7 @@
 
 - webpage:
     domain: babymetal.com
-    id: 300017
+    page: 300017
     label: Pop-up merch
     published-date: 2026-01-06
     url: 'https://babymetal.com/mob/news/diarKijiShw.php?id=300017'

@@ -24,7 +24,7 @@
     part-of:
       webpage:
         domain: babymetal.jp
-        id: news.3316
+        page: news.3316
 
 - postfacebookimage:
     post: 399486240098648
@@ -61,7 +61,7 @@
 
 - webpage:
     domain: babymetal.jp
-    id: news.3316
+    page: news.3316
     label: Merch oversea shipping
     published-date: 2012-07-05
     url: 'https://web.archive.org/web/20141117063901/http://www.babymetal.jp/news/0/3316/'

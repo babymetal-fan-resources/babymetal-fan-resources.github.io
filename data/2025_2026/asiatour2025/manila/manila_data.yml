@@ -11,7 +11,7 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 296442
+        page: 296442
     reference:
     - webimage:
         domain: babymetal.com
@@ -116,7 +116,7 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 296442
+        page: 296442
 
 - webimage:
     domain: babymetal.com
@@ -132,7 +132,7 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 296442
+        page: 296442
 
 - webimage:
     domain: babymetal.com
@@ -148,11 +148,11 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 296474
+        page: 296474
 
 - webpage:
     domain: babymetal.com
-    id: 296442
+    page: 296442
     label: Merch pre-sale announcement
     published-date: 2025-10-05
     url: 'https://babymetal.com/mob/news/diarKijiShw.php?id=296442'
@@ -166,7 +166,7 @@
 
 - webpage:
     domain: babymetal.com
-    id: 296474
+    page: 296474
     label: Merch on-site announcement
     published-date: 2025-10-06
     url: 'https://babymetal.com/mob/news/diarKijiShw.php?id=296474'

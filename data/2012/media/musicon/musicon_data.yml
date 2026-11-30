@@ -123,11 +123,11 @@
     part-of:
       webpage:
         domain: m-on.jp
-        id: index
+        page: index
 
 - webpage:
     domain: babymetal.jp
-    id: news.1981
+    page: news.1981
     label: Announcement
     published-date: 2012-03-08
     url: 'https://web.archive.org/web/20130713063924/http://www.babymetal.jp/news/0/1981/'
@@ -142,7 +142,7 @@
 
 - webpage:
     domain: m-on.jp
-    id: index
+    page: index
     label: Main page
     published-date: 2026-08-27
     url: 'https://www.m-on.jp/'

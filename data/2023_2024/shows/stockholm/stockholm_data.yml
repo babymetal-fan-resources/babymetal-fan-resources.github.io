@@ -48,7 +48,7 @@
     part-of:
       webpage:
         domain: rockbladet.se
-        id: 2023.05.sabaton
+        page: 2023.05.sabaton
 
 - webimage:
     domain: rockbladet.se
@@ -65,7 +65,7 @@
     part-of:
       webpage:
         domain: rockbladet.se
-        id: 2023.05.sabaton
+        page: 2023.05.sabaton
 
 - webimage:
     domain: rockbladet.se
@@ -82,11 +82,11 @@
     part-of:
       webpage:
         domain: rockbladet.se
-        id: 2023.05.sabaton
+        page: 2023.05.sabaton
 
 - webpage:
     domain: rockbladet.se
-    id: 2023.05.sabaton
+    page: 2023.05.sabaton
     label: Photos
     published-date: 2023-05-01
     url: 'https://www.rockbladet.se/2023/05/bildgalleri-sabaton-babymetal-lordi-avicii-arena-stockholm-28-april/'

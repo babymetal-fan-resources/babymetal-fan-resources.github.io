@@ -216,11 +216,11 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 301948
+        page: 301948
 
 - webpage:
     domain: babymetal.com
-    id: 301948
+    page: 301948
     label: Announcement
     published-date: 2026-03-05
     url: 'https://babymetal.com/mob/news/diarKijiShw.php?id=301948'

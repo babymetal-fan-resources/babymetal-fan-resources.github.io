@@ -104,7 +104,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: pp.babymetal02
+        page: pp.babymetal02
 
 - webimage:
     domain: natalie.mu
@@ -122,7 +122,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: pp.babymetal02
+        page: pp.babymetal02
 
 - webimage:
     domain: natalie.mu
@@ -139,7 +139,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: pp.babymetal02
+        page: pp.babymetal02
 
 - webimage:
     domain: natalie.mu
@@ -156,7 +156,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: pp.babymetal02
+        page: pp.babymetal02
 
 - webimage:
     domain: natalie.mu
@@ -173,7 +173,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: pp.babymetal02
+        page: pp.babymetal02
 
 - webimage:
     domain: natalie.mu
@@ -191,7 +191,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: pp.babymetal02
+        page: pp.babymetal02
 
 - webimage:
     domain: natalie.mu
@@ -209,7 +209,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: pp.babymetal02
+        page: pp.babymetal02
 
 - webimage:
     domain: natalie.mu
@@ -227,7 +227,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: pp.babymetal02
+        page: pp.babymetal02
 
 - webimage:
     domain: natalie.mu
@@ -245,7 +245,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: pp.babymetal02
+        page: pp.babymetal02
 
 - webimage:
     domain: natalie.mu
@@ -263,7 +263,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: pp.babymetal02
+        page: pp.babymetal02
 
 - webimage:
     domain: natalie.mu
@@ -281,7 +281,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: pp.babymetal02
+        page: pp.babymetal02
 
 - webimage:
     domain: natalie.mu
@@ -298,7 +298,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: pp.babymetal02
+        page: pp.babymetal02
 
 - webimage:
     domain: natalie.mu
@@ -316,11 +316,11 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: pp.babymetal02
+        page: pp.babymetal02
 
 - webpage:
     domain: natalie.mu
-    id: pp.babymetal02
+    page: pp.babymetal02
     label: Article
     published-date: 2012-10-19
     url: 'https://natalie.mu/music/pp/babymetal02'

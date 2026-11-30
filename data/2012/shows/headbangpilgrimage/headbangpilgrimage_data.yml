@@ -185,11 +185,11 @@
     part-of:
       webpage:
         domain: babymetal.jp
-        id: news.3347
+        page: news.3347
 
 - webpage:
     domain: babymetal.jp
-    id: news.3347
+    page: news.3347
     label: Merch information
     published-date: 2012-07-07
     url: 'https://web.archive.org/web/20141117063900/http://www.babymetal.jp/news/0/3347/'

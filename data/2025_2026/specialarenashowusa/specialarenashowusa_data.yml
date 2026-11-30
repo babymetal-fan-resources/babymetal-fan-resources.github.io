@@ -100,7 +100,7 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 297228
+        page: 297228
     reference:
     - webimage:
         domain: babymetal.com
@@ -693,7 +693,7 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 297195
+        page: 297195
 
 - webimage:
     domain: babymetal.com
@@ -709,7 +709,7 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 297228
+        page: 297228
 
 - webimage:
     domain: babymetal.com
@@ -725,7 +725,7 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 297228
+        page: 297228
 
 - webimage:
     domain: babymetal.com
@@ -741,11 +741,11 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 297228
+        page: 297228
 
 - webpage:
     domain: babymetal.com
-    id: 297195
+    page: 297195
     label: Merch
     published-date: 2025-10-28
     url: 'https://babymetal.com/mob/news/diarKijiShw.php?id=297195'
@@ -758,7 +758,7 @@
 
 - webpage:
     domain: babymetal.com
-    id: 297228
+    page: 297228
     label: Pop-up announcement
     published-date: 2025-10-27
     url: 'https://babymetal.com/mob/news/diarKijiShw.php?id=297228'

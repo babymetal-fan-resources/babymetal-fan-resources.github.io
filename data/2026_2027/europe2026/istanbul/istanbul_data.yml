@@ -206,7 +206,7 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 297196
+        page: 297196
 
 - webimage:
     domain: odatv.com
@@ -223,7 +223,7 @@
     part-of:
       webpage:
         domain: odatv.com
-        id: babymetal-lifeparki-salladi-120153140
+        page: babymetal-lifeparki-salladi-120153140
 
 - webimage:
     domain: odatv.com
@@ -239,7 +239,7 @@
     part-of:
       webpage:
         domain: odatv.com
-        id: babymetal-lifeparki-salladi-120153140
+        page: babymetal-lifeparki-salladi-120153140
 
 - webimage:
     domain: odatv.com
@@ -255,7 +255,7 @@
     part-of:
       webpage:
         domain: odatv.com
-        id: babymetal-lifeparki-salladi-120153140
+        page: babymetal-lifeparki-salladi-120153140
 
 - webimage:
     domain: odatv.com
@@ -272,7 +272,7 @@
     part-of:
       webpage:
         domain: odatv.com
-        id: babymetal-lifeparki-salladi-120153140
+        page: babymetal-lifeparki-salladi-120153140
 
 - webimage:
     domain: odatv.com
@@ -289,7 +289,7 @@
     part-of:
       webpage:
         domain: odatv.com
-        id: babymetal-lifeparki-salladi-120153140
+        page: babymetal-lifeparki-salladi-120153140
 
 - webimage:
     domain: odatv.com
@@ -307,11 +307,11 @@
     part-of:
       webpage:
         domain: odatv.com
-        id: babymetal-lifeparki-salladi-120153140
+        page: babymetal-lifeparki-salladi-120153140
 
 - webpage:
     domain: babymetal.com
-    id: 297196
+    page: 297196
     label: Announcement
     published-date: 2025-10-30
     url: 'https://babymetal.com/mob/news/diarKijiShw.php?id=297196'
@@ -324,7 +324,7 @@
 
 - webpage:
     domain: odatv.com
-    id: babymetal-lifeparki-salladi-120153140
+    page: babymetal-lifeparki-salladi-120153140
     label: Show report
     published-date: 2026-07-02
     url: 'https://www.odatv.com/guncel/babymetal-lifeparki-salladi-120153140'

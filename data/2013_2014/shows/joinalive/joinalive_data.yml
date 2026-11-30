@@ -13,11 +13,11 @@
     part-of:
       webpage:
         domain: joinalive.jp
-        id: history
+        page: history
 
 - webpage:
     domain: joinalive.jp
-    id: history
+    page: history
     label: Festival history
     published-date: 2010-01-01
     url: 'https://joinalive.jp/history/'

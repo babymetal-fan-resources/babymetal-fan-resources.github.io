@@ -66,11 +66,11 @@
     part-of:
       webpage:
         domain: web.nhk
-        id: venue101
+        page: venue101
 
 - webpage:
     domain: web.nhk
-    id: venue101
+    page: venue101
     label: Show page
     published-date: 2026-02-20
     url: 'https://www.web.nhk/tv/an/venue101/pl/series-tep-WX1N9WR8GY'

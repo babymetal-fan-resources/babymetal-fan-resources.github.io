@@ -260,7 +260,7 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 295961
+        page: 295961
 
 - update:
     show:
@@ -285,11 +285,11 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 295961
+        page: 295961
 
 - webpage:
     domain: babymetal.com
-    id: 295961
+    page: 295961
     label: Announcement
     published-date: 2025-09-22
     url: 'https://babymetal.com/mob/news/diarKijiShw.php?id=295961'

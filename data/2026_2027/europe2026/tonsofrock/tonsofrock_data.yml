@@ -904,11 +904,11 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 297294
+        page: 297294
 
 - webpage:
     domain: babymetal.com
-    id: 297294
+    page: 297294
     label: Announcement
     published-date: 2025-10-29
     url: 'https://babymetal.com/mob/news/diarKijiShw.php?id=297294'

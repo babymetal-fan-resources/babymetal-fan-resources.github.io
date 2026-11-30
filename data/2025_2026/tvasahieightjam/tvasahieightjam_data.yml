@@ -135,7 +135,7 @@
     part-of:
       webpage:
         domain: tv-asahi.co.jp
-        id: eightjam-next-20251026
+        page: eightjam-next-20251026
 
 - webimage:
     domain: tv-asahi.co.jp
@@ -152,7 +152,7 @@
     part-of:
       webpage:
         domain: tv-asahi.co.jp
-        id: eightjam-next-20251026
+        page: eightjam-next-20251026
 
 - webimage:
     domain: tv-asahi.co.jp
@@ -169,7 +169,7 @@
     part-of:
       webpage:
         domain: tv-asahi.co.jp
-        id: eightjam-next-20251026
+        page: eightjam-next-20251026
 
 - webimage:
     domain: tv-asahi.co.jp
@@ -185,7 +185,7 @@
     part-of:
       webpage:
         domain: tv-asahi.co.jp
-        id: eightjam-next-20251026
+        page: eightjam-next-20251026
 
 - webimage:
     domain: tv-asahi.co.jp
@@ -198,7 +198,7 @@
     part-of:
       webpage:
         domain: tv-asahi.co.jp
-        id: music-top
+        page: music-top
 
 - webimage:
     domain: tv-asahi.co.jp
@@ -215,7 +215,7 @@
     part-of:
       webpage:
         domain: tv-asahi.co.jp
-        id: post-592990
+        page: post-592990
 
 - webimage:
     domain: tv-asahi.co.jp
@@ -233,7 +233,7 @@
     part-of:
       webpage:
         domain: tv-asahi.co.jp
-        id: post-594736
+        page: post-594736
 
 - webimage:
     domain: tv-asahi.co.jp
@@ -251,7 +251,7 @@
     part-of:
       webpage:
         domain: tv-asahi.co.jp
-        id: post-594736
+        page: post-594736
 
 - webimage:
     domain: tv-asahi.co.jp
@@ -269,11 +269,11 @@
     part-of:
       webpage:
         domain: tv-asahi.co.jp
-        id: post-594736
+        page: post-594736
 
 - webpage:
     domain: tv-asahi.co.jp
-    id: eightjam-next-20251026
+    page: eightjam-next-20251026
     label: Eight Jam main page, with information about upcoming show with BABYMETAL
     published-date: 2025-10-19
     url: 'https://www.tv-asahi.co.jp/eightjam/'
@@ -290,7 +290,7 @@
 
 - webpage:
     domain: tv-asahi.co.jp
-    id: music-top
+    page: music-top
     label: music related content
     published-date: 2025-10-19
     url: 'https://www.tv-asahi.co.jp/music-top/'
@@ -303,7 +303,7 @@
 
 - webpage:
     domain: tv-asahi.co.jp
-    id: post-592990
+    page: post-592990
     label: Pre-broadcast article
     published-date: 2025-10-26
     url: 'https://post.tv-asahi.co.jp/post-592990/'
@@ -316,7 +316,7 @@
 
 - webpage:
     domain: tv-asahi.co.jp
-    id: post-594736
+    page: post-594736
     label: Post-broadcast article
     published-date: 2025-10-27
     url: 'https://post.tv-asahi.co.jp/post-594736/'

@@ -11,7 +11,7 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 299690
+        page: 299690
 
 - webimage:
     domain: babymetal.com
@@ -26,11 +26,11 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 299690
+        page: 299690
 
 - webpage:
     domain: babymetal.com
-    id: 299690
+    page: 299690
     label: Headbangeeeeerrrrr!!!!! 15th Night Ver.
     published-date: 2026-01-05
     url: 'https://babymetal.com/mob/news/diarKijiShw.php?id=299690'

@@ -70,11 +70,11 @@
     part-of:
       webpage:
         domain: tower.jp
-        id: 2012.08.28.n04
+        page: 2012.08.28.n04
 
 - webpage:
     domain: tower.jp
-    id: 2012.08.28.n04
+    page: 2012.08.28.n04
     label: Report
     published-date: 2012-08-28
     url: 'https://tower.jp/article/news/2012/08/28/n04'

@@ -181,11 +181,11 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 297146
+        page: 297146
 
 - webpage:
     domain: babymetal.com
-    id: 297146
+    page: 297146
     label: Announcement
     published-date: 2025-10-30
     url: 'https://babymetal.com/mob/news/diarKijiShw.php?id=297146'

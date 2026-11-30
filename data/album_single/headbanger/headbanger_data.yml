@@ -59,7 +59,7 @@
     part-of:
       webpage:
         domain: babymetal.jp
-        id: news.3046
+        page: news.3046
 
 - postfacebook:
     id: 399248880122384
@@ -232,7 +232,7 @@
 
 - webpage:
     domain: babymetal.jp
-    id: news.3046
+    page: news.3046
     label: Announcement store bonuses
     published-date: 2012-06-14
     url: 'https://web.archive.org/web/20141117063600/http://www.babymetal.jp/news/0/3046/'

@@ -10,11 +10,11 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 304860
+        page: 304860
 
 - webpage:
     domain: babymetal.com
-    id: 304860
+    page: 304860
     label: Merch
     published-date: 2026-05-30
     url: 'https://babymetal.com/mob/news/diarKijiShw.php?id=304860'

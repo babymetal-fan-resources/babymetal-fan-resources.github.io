@@ -657,7 +657,7 @@
     part-of:
       webpage:
         domain: rollingstonejapan.com
-        id: 45258
+        page: 45258
 
 - postx:
     id: 2091359785065030124
@@ -705,7 +705,7 @@
     part-of:
       webpage:
         domain: rollingstonejapan.com
-        id: 45260
+        page: 45260
 
 - postx:
     id: 2093971989010809050
@@ -1069,7 +1069,7 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 301498
+        page: 301498
 
 - webimage:
     domain: babymetal.com
@@ -1086,7 +1086,7 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 301498
+        page: 301498
 
 - webimage:
     domain: babymetal.com
@@ -1102,7 +1102,7 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 307413
+        page: 307413
 
 - webimage:
     domain: rollingstonejapan.com
@@ -1120,7 +1120,7 @@
     part-of:
       webpage:
         domain: rollingstonejapan.com
-        id: 45258
+        page: 45258
 
 - webimage:
     domain: rollingstonejapan.com
@@ -1138,7 +1138,7 @@
     part-of:
       webpage:
         domain: rollingstonejapan.com
-        id: 45258
+        page: 45258
 
 - webimage:
     domain: rollingstonejapan.com
@@ -1156,7 +1156,7 @@
     part-of:
       webpage:
         domain: rollingstonejapan.com
-        id: 45260
+        page: 45260
 
 - webimage:
     domain: rollingstonejapan.com
@@ -1174,7 +1174,7 @@
     part-of:
       webpage:
         domain: rollingstonejapan.com
-        id: 45260
+        page: 45260
 
 - webimage:
     domain: rollingstonejapan.com
@@ -1192,7 +1192,7 @@
     part-of:
       webpage:
         domain: rollingstonejapan.com
-        id: 45261
+        page: 45261
 
 - webimage:
     domain: rollingstonejapan.com
@@ -1210,7 +1210,7 @@
     part-of:
       webpage:
         domain: rollingstonejapan.com
-        id: 45261
+        page: 45261
 
 - webimage:
     domain: summersonic.com
@@ -1228,7 +1228,7 @@
     part-of:
       webpage:
         domain: summersonic.com
-        id: 2026live.detail.babymetal-2
+        page: 2026live.detail.babymetal-2
 
 - webimage:
     domain: summersonic.com
@@ -1244,7 +1244,7 @@
     part-of:
       webpage:
         domain: summersonic.com
-        id: 2026live.detail.babymetal-2
+        page: 2026live.detail.babymetal-2
 
 - webimage:
     domain: summersonic.com
@@ -1261,7 +1261,7 @@
     part-of:
       webpage:
         domain: summersonic.com
-        id: 2026live.detail.babymetal-2
+        page: 2026live.detail.babymetal-2
 
 - webimage:
     domain: summersonic.com
@@ -1278,7 +1278,7 @@
     part-of:
       webpage:
         domain: summersonic.com
-        id: 2026live.detail.babymetal-2
+        page: 2026live.detail.babymetal-2
 
 - webimage:
     domain: summersonic.com
@@ -1295,7 +1295,7 @@
     part-of:
       webpage:
         domain: summersonic.com
-        id: 2026live.detail.babymetal-2
+        page: 2026live.detail.babymetal-2
 
 - webimage:
     domain: summersonic.com
@@ -1312,7 +1312,7 @@
     part-of:
       webpage:
         domain: summersonic.com
-        id: 2026live.detail.babymetal-2
+        page: 2026live.detail.babymetal-2
 
 - webimage:
     domain: summersonic.com
@@ -1329,7 +1329,7 @@
     part-of:
       webpage:
         domain: summersonic.com
-        id: 2026live.detail.babymetal-2
+        page: 2026live.detail.babymetal-2
 
 - webimage:
     domain: summersonic.com
@@ -1346,7 +1346,7 @@
     part-of:
       webpage:
         domain: summersonic.com
-        id: 2026live.detail.babymetal-2
+        page: 2026live.detail.babymetal-2
 
 - webimage:
     domain: summersonic.com
@@ -1363,7 +1363,7 @@
     part-of:
       webpage:
         domain: summersonic.com
-        id: 2026live.detail.babymetal-2
+        page: 2026live.detail.babymetal-2
 
 - webimage:
     domain: summersonic.com
@@ -1379,11 +1379,11 @@
     part-of:
       webpage:
         domain: summersonic.com
-        id: 2026live.detail.babymetal-2
+        page: 2026live.detail.babymetal-2
 
 - webpage:
     domain: babymetal.com
-    id: 301498
+    page: 301498
     label: Announcement
     published-date: 2026-02-19
     url: 'https://babymetal.com/mob/news/diarKijiShw.php?id=301498'
@@ -1401,7 +1401,7 @@
 
 - webpage:
     domain: babymetal.com
-    id: 307413
+    page: 307413
     label: Merch announcement
     published-date: 2026-08-10
     url: 'https://babymetal.com/mob/news/diarKijiShw.php?id=307413'
@@ -1414,7 +1414,7 @@
 
 - webpage:
     domain: rollingstonejapan.com
-    id: 45258
+    page: 45258
     label: Interview BABYMETAL×South Arcade
     published-date: 2026-08-22
     url: 'https://rollingstonejapan.com/articles/detail/45258'
@@ -1428,7 +1428,7 @@
 
 - webpage:
     domain: rollingstonejapan.com
-    id: 45260
+    page: 45260
     label: Interview BABYMETAL×The Warning
     published-date: 2026-08-23
     url: 'https://rollingstonejapan.com/articles/detail/45260'
@@ -1442,7 +1442,7 @@
 
 - webpage:
     domain: rollingstonejapan.com
-    id: 45261
+    page: 45261
     label: Interview BABYMETAL×METALVERSE
     published-date: 2026-08-24
     url: 'https://rollingstonejapan.com/articles/detail/45261'
@@ -1456,7 +1456,7 @@
 
 - webpage:
     domain: summersonic.com
-    id: 2026live.detail.babymetal-2
+    page: 2026live.detail.babymetal-2
     label: Gallery
     published-date: 2026-08-17
     url: 'https://www.summersonic.com/2026live/detail/babymetal-2'

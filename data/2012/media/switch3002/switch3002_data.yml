@@ -119,11 +119,11 @@
     part-of:
       webpage:
         domain: switch-store.net
-        id: SW3002
+        page: SW3002
 
 - webpage:
     domain: switch-store.net
-    id: SW3002
+    page: SW3002
     label: Back issue
     published-date: 2012-01-20
     url: 'https://www.switch-store.net/SHOP/SW3002.html'

@@ -275,7 +275,7 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 301738
+        page: 301738
 
 - webimage:
     domain: babymetal.com
@@ -292,7 +292,7 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 301738
+        page: 301738
 
 - webimage:
     domain: babymetal.com
@@ -308,11 +308,11 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 302869
+        page: 302869
 
 - webpage:
     domain: babymetal.com
-    id: 301738
+    page: 301738
     label: Announcement
     published-date: 2026-02-26
     url: 'https://babymetal.com/mob/news/diarKijiShw.php?id=301738'
@@ -326,7 +326,7 @@
 
 - webpage:
     domain: babymetal.com
-    id: 302869
+    page: 302869
     label: Merch
     published-date: 2026-03-30
     url: 'https://babymetal.com/mob/news/diarKijiShw.php?id=302869'

@@ -103,7 +103,7 @@
     part-of:
       webpage:
         domain: babymetal.jp
-        id: news.1968
+        page: news.1968
 
 - postfacebookimage:
     post: 291914084189198
@@ -288,11 +288,11 @@
     part-of:
       webpage:
         domain: babymetal.jp
-        id: news.1969
+        page: news.1969
 
 - webpage:
     domain: babymetal.jp
-    id: news.1968
+    page: news.1968
     label: Bonuses
     published-date: 2012-03-06
     url: 'https://web.archive.org/web/20141117063319/http://www.babymetal.jp/news/0/1968/'
@@ -305,7 +305,7 @@
 
 - webpage:
     domain: babymetal.jp
-    id: news.1969
+    page: news.1969
     label: T-shirt giveaway
     published-date: 2012-03-07
     url: 'https://web.archive.org/web/20141117063318/http://www.babymetal.jp/news/0/1969/'

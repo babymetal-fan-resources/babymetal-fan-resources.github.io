@@ -236,11 +236,11 @@
     part-of:
       webpage:
         domain: onepunchman-anime.net
-        id: goods.cd.op3
+        page: goods.cd.op3
 
 - webpage:
     domain: onepunchman-anime.net
-    id: goods.cd.op3
+    page: goods.cd.op3
     label: Get No Satisfied! description page
     published-date: 2025-10-03
     url: 'https://onepunchman-anime.net/goods/cd/op3/'

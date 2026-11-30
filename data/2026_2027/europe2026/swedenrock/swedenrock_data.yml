@@ -259,7 +259,7 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 296975
+        page: 296975
 
 - webimage:
     domain: rockbladet.se
@@ -276,7 +276,7 @@
     part-of:
       webpage:
         domain: rockbladet.se
-        id: 2026.06.babymetal
+        page: 2026.06.babymetal
 
 - webimage:
     domain: rockbladet.se
@@ -292,7 +292,7 @@
     part-of:
       webpage:
         domain: rockbladet.se
-        id: 2026.06.babymetal
+        page: 2026.06.babymetal
 
 - webimage:
     domain: rockbladet.se
@@ -309,11 +309,11 @@
     part-of:
       webpage:
         domain: rockbladet.se
-        id: 2026.06.babymetal
+        page: 2026.06.babymetal
 
 - webpage:
     domain: babymetal.com
-    id: 296975
+    page: 296975
     label: Announcement
     published-date: 2025-10-21
     url: 'https://babymetal.com/mob/news/diarKijiShw.php?id=296975'
@@ -326,7 +326,7 @@
 
 - webpage:
     domain: rockbladet.se
-    id: 2026.06.babymetal
+    page: 2026.06.babymetal
     label: Show report
     published-date: 2026-06-04
     url: 'https://www.rockbladet.se/2026/06/babymetal-trollbinder-sweden-rock-med-sin-galna-show/'

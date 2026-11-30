@@ -35,11 +35,11 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 300952
+        page: 300952
 
 - webpage:
     domain: babymetal.com
-    id: 300952
+    page: 300952
     label: Record Store Day announcement
     published-date: 2026-02-05
     url: 'https://babymetal.com/mob/news/diarKijiShw.php?id=300952'

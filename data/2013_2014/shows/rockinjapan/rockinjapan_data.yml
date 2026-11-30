@@ -13,11 +13,11 @@
     part-of:
       webpage:
         domain: rijfes.jp
-        id: 2013
+        page: 2013
 
 - webpage:
     domain: rijfes.jp
-    id: 2013
+    page: 2013
     label: Festival page
     published-date: 2013-01-01
     url: 'https://rijfes.jp/2013/'

@@ -13,11 +13,11 @@
     part-of:
       webpage:
         domain: summersonic.com
-        id: history_2013
+        page: history_2013
 
 - webpage:
     domain: summersonic.com
-    id: history_2013
+    page: history_2013
     label: Festival page
     published-date: 2013-01-01
     url: 'https://www.summersonic.com/history/2013.html'

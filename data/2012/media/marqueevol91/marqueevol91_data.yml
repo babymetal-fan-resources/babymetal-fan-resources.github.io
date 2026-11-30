@@ -13,11 +13,11 @@
     part-of:
       webpage:
         domain: amazon.co.jp
-        id: marqueevol91
+        page: marqueevol91
 
 - webpage:
     domain: amazon.co.jp
-    id: marqueevol91
+    page: marqueevol91
     label: Magazine product page
     published-date: 2012-06-08
     url: 'https://www.amazon.co.jp/-/en/MARQUEE-Vol-91-%E3%83%9E%E3%83%BC%E3%82%AD%E3%83%BC91%E5%8F%B7/dp/4434167596'

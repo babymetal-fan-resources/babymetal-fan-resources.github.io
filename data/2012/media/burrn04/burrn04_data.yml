@@ -12,7 +12,7 @@
     part-of:
       webpage:
         domain: babymetal.jp
-        id: news.1988
+        page: news.1988
 
 - postximage:
     post: 177317219099877377
@@ -28,7 +28,7 @@
 
 - webpage:
     domain: babymetal.jp
-    id: news.1988
+    page: news.1988
     label: Announcement
     published-date: 2012-03-07
     url: 'https://web.archive.org/web/20141117063319/http://www.babymetal.jp/news/0/1988/'

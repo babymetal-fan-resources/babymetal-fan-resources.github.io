@@ -306,11 +306,11 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 301636
+        page: 301636
 
 - webpage:
     domain: babymetal.com
-    id: 301636
+    page: 301636
     label: Announcement
     published-date: 2026-02-24
     url: 'https://babymetal.com/mob/news/diarKijiShw.php?id=301636'

@@ -13,11 +13,11 @@
     part-of:
       webpage:
         domain: m2cc.co.jp
-        id: rbc-02
+        page: rbc-02
 
 - webpage:
     domain: m2cc.co.jp
-    id: rbc-02
+    page: rbc-02
     label: Show page
     published-date: 2013-05-09
     url: 'https://www.m2cc.co.jp/rbc/02/'

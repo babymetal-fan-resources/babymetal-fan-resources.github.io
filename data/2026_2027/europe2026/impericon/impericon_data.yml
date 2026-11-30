@@ -121,7 +121,7 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 298220
+        page: 298220
 
 - webimage:
     domain: impericon.com
@@ -137,11 +137,11 @@
     part-of:
       webpage:
         domain: impericon.com
-        id: babymetal2026
+        page: babymetal2026
 
 - webpage:
     domain: babymetal.com
-    id: 298220
+    page: 298220
     label: Announcement
     published-date: 2025-11-21
     url: 'https://babymetal.com/mob/news/diarKijiShw.php?id=298220'
@@ -154,7 +154,7 @@
 
 - webpage:
     domain: impericon.com
-    id: babymetal2026
+    page: babymetal2026
     label: Announcement
     published-date: 2025-11-21
     url: 'https://www.impericon.com/de/blogs/festival/babymetal-will-be-headlining-the-impericon-festival-2026'

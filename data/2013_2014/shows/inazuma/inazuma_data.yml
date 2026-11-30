@@ -13,11 +13,11 @@
     part-of:
       webpage:
         domain: rockinon.com
-        id: 88463
+        page: 88463
 
 - webpage:
     domain: rockinon.com
-    id: 88463
+    page: 88463
     label: Timetable
     published-date: 2013-09-06
     url: 'https://rockinon.com/news/detail/88463'

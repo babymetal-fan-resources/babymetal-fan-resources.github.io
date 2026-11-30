@@ -251,7 +251,7 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 295976
+        page: 295976
 
 - postx:
     id: 2063225425724080458
@@ -396,11 +396,11 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 295976
+        page: 295976
 
 - webpage:
     domain: babymetal.com
-    id: 295976
+    page: 295976
     label: Announcement
     published-date: 2025-09-25
     url: 'https://babymetal.com/mob/news/diarKijiShw.php?id=295976'
@@ -425,5 +425,5 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 295976
+        page: 295976
 

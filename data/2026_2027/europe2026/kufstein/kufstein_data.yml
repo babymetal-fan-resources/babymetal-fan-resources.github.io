@@ -103,7 +103,7 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 300492
+        page: 300492
 
 - webimage:
     domain: babymetal.com
@@ -120,11 +120,11 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 300492
+        page: 300492
 
 - webpage:
     domain: babymetal.com
-    id: 300492
+    page: 300492
     label: Headline show in Austria and Hanover
     published-date: 2026-01-20
     url: 'https://babymetal.com/mob/news/diarKijiShw.php?id=300492'

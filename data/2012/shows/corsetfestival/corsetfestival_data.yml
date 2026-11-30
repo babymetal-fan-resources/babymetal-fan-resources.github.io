@@ -202,7 +202,7 @@
     part-of:
       webpage:
         domain: babymetal.jp
-        id: news.3478
+        page: news.3478
 
 - webimage:
     domain: natalie.mu
@@ -219,7 +219,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: 73330
+        page: 73330
 
 - webimage:
     domain: natalie.mu
@@ -237,7 +237,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: 73330
+        page: 73330
 
 - webimage:
     domain: natalie.mu
@@ -254,7 +254,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: 73330
+        page: 73330
 
 - webimage:
     domain: natalie.mu
@@ -272,7 +272,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: 73330
+        page: 73330
 
 - webimage:
     domain: natalie.mu
@@ -290,7 +290,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: 73330
+        page: 73330
 
 - webimage:
     domain: natalie.mu
@@ -308,7 +308,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: 73330
+        page: 73330
 
 - webimage:
     domain: natalie.mu
@@ -325,11 +325,11 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: 73330
+        page: 73330
 
 - webpage:
     domain: babymetal.jp
-    id: news.3478
+    page: news.3478
     label: Merch information
     published-date: 2012-07-19
     url: 'https://web.archive.org/web/20141117063532/http://www.babymetal.jp/news/0/3478/'
@@ -342,7 +342,7 @@
 
 - webpage:
     domain: natalie.mu
-    id: 73330
+    page: 73330
     label: Show report
     published-date: 2012-07-22
     url: 'https://natalie.mu/music/news/73330'

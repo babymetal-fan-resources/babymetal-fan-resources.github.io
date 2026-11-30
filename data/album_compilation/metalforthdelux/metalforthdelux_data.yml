@@ -155,7 +155,7 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 302816
+        page: 302816
 
 - webimage:
     domain: babymetal.com
@@ -170,7 +170,7 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 302816
+        page: 302816
 
 - webimage:
     domain: babymetal.com
@@ -184,7 +184,7 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 304787
+        page: 304787
 
 - webimage:
     domain: babymetal.com
@@ -198,11 +198,11 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 305764
+        page: 305764
 
 - webpage:
     domain: babymetal.com
-    id: 302816
+    page: 302816
     label: Announcement
     published-date: 2026-03-31
     url: 'https://babymetal.com/mob/news/diarKijiShw.php?id=302816'
@@ -214,7 +214,7 @@
 
 - webpage:
     domain: babymetal.com
-    id: 304787
+    page: 304787
     label: Announcement Deluxe Japan
     published-date: 2026-05-29
     url: 'https://babymetal.com/mob/news/diarKijiShw.php?id=304787&lang=ja'
@@ -225,7 +225,7 @@
 
 - webpage:
     domain: babymetal.com
-    id: 305764
+    page: 305764
     label: Announcement Japan bonuses
     published-date: 2026-06-27
     url: 'https://babymetal.com/mob/news/diarKijiShw.php?id=305764&lang=ja'

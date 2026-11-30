@@ -104,11 +104,11 @@
     part-of:
       webpage:
         domain: ameblo.jp.sakuragakuin
-        id: entry-10719087116
+        page: entry-10719087116
 
 - webpage:
     domain: ameblo.jp.sakuragakuin
-    id: entry-10719087116
+    page: entry-10719087116
     label: Secret information about club activities★☆
     published-date: 2025-11-26
     url: 'https://ameblo.jp/sakuragakuin/entry-10719087116.html'

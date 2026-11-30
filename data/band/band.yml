@@ -16,7 +16,7 @@
     part-of:
       webpage:
         domain: babymetal.jp
-        id: news.4709
+        page: news.4709
 
 - postximage:
     post: 259241931786305536
@@ -28,7 +28,7 @@
 
 - webpage:
     domain: babymetal.jp
-    id: news.4709
+    page: news.4709
     label: New artist visual, media schedule
     published-date: 2026-11-26
     url: 'https://web.archive.org/web/20141117063418/http://www.babymetal.jp/news/0/4709/'

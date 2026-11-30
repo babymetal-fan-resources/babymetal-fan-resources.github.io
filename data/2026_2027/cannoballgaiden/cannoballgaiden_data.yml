@@ -319,7 +319,7 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 307292
+        page: 307292
 
 - webimage:
     domain: cannonball-live.jp
@@ -336,11 +336,11 @@
     part-of:
       webpage:
         domain: cannonball-live.jp
-        id: index
+        page: index
 
 - webpage:
     domain: babymetal.com
-    id: 307292
+    page: 307292
     label: Merch announcement
     published-date: 2026-08-04
     url: 'https://babymetal.com/mob/news/diarKijiShw.php?id=307292'
@@ -353,7 +353,7 @@
 
 - webpage:
     domain: cannonball-live.jp
-    id: index
+    page: index
     label: Show page
     published-date: 2026-06-02
     url: 'https://cannonball-live.jp/'

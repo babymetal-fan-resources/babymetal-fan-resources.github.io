@@ -13,11 +13,11 @@
     part-of:
       webpage:
         domain: tower.jp
-        id: 2013.10.11.n05
+        page: 2013.10.11.n05
 
 - webpage:
     domain: tower.jp
-    id: 2013.10.11.n05
+    page: 2013.10.11.n05
     label: DJ'TEKINA announcement
     published-date: 2013-10-11
     url: 'https://tower.jp/article/news/2013/10/11/n05'

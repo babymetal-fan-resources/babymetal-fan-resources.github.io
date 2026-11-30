@@ -138,7 +138,7 @@
     part-of:
       webpage:
         domain: babymetal.jp
-        id: news.3146
+        page: news.3146
 
 - webimage:
     domain: tower.jp
@@ -155,7 +155,7 @@
     part-of:
       webpage:
         domain: tower.jp
-        id: 2012.06.25.n07
+        page: 2012.06.25.n07
 
 - webimage:
     domain: tower.jp
@@ -171,11 +171,11 @@
     part-of:
       webpage:
         domain: tower.jp
-        id: 2012.06.25.n07
+        page: 2012.06.25.n07
 
 - webpage:
     domain: babymetal.jp
-    id: news.3146
+    page: news.3146
     label: Merch
     published-date: 2012-06-22
     url: 'https://web.archive.org/web/20141117063901/http://www.babymetal.jp/news/0/3146/'
@@ -189,7 +189,7 @@
 
 - webpage:
     domain: tower.jp
-    id: 2012.06.25.n07
+    page: 2012.06.25.n07
     label: Report
     published-date: 2012-06-25
     url: 'https://tower.jp/article/news/2012/06/25/n07'

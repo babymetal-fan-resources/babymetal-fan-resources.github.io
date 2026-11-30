@@ -84,11 +84,11 @@
     part-of:
       webpage:
         domain: babymetal.com
-        id: 295292
+        page: 295292
 
 - webpage:
     domain: babymetal.com
-    id: 295292
+    page: 295292
     label: Merch available in store
     published-date: 2025-09-24
     url: 'https://babymetal.com/mob/news/diarKijiShw.php?id=295292'

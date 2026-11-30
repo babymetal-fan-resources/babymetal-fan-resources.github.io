@@ -13,11 +13,11 @@
     part-of:
       webpage:
         domain: metrock.jp
-        id: 2013
+        page: 2013
 
 - webpage:
     domain: metrock.jp
-    id: 2013
+    page: 2013
     label: Festival page
     published-date: 2013-05-25
     url: 'https://metrock.jp/backnumber/2013/'

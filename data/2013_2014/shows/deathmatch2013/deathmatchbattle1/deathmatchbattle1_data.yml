@@ -12,11 +12,11 @@
     part-of:
       webpage:
         domain: bigcat-live.com
-        id: 201305
+        page: 201305
 
 - webpage:
     domain: bigcat-live.com
-    id: 201305
+    page: 201305
     label: 2013-05 schedule
     published-date: 2013-05-01
     url: 'https://bigcat-live.com/2013/5'

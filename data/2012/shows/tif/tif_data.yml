@@ -126,11 +126,11 @@
     part-of:
       webpage:
         domain: idolfes.com
-        id: 2012
+        page: 2012
 
 - webpage:
     domain: idolfes.com
-    id: 2012
+    page: 2012
     label: Tokyo Idol Festival
     published-date: 2012-08-04
     url: 'https://www.idolfes.com/2012/'

@@ -193,7 +193,7 @@
     part-of:
       webpage:
         domain: summersonic.com
-        id: 2026live.detail.babymetal
+        page: 2026live.detail.babymetal
 
 - webimage:
     domain: summersonic.com
@@ -210,7 +210,7 @@
     part-of:
       webpage:
         domain: summersonic.com
-        id: 2026live.detail.babymetal
+        page: 2026live.detail.babymetal
 
 - webimage:
     domain: summersonic.com
@@ -227,7 +227,7 @@
     part-of:
       webpage:
         domain: summersonic.com
-        id: 2026live.detail.babymetal
+        page: 2026live.detail.babymetal
 
 - webimage:
     domain: summersonic.com
@@ -244,7 +244,7 @@
     part-of:
       webpage:
         domain: summersonic.com
-        id: 2026live.detail.babymetal
+        page: 2026live.detail.babymetal
 
 - webimage:
     domain: summersonic.com
@@ -261,7 +261,7 @@
     part-of:
       webpage:
         domain: summersonic.com
-        id: 2026live.detail.babymetal
+        page: 2026live.detail.babymetal
 
 - webimage:
     domain: summersonic.com
@@ -279,7 +279,7 @@
     part-of:
       webpage:
         domain: summersonic.com
-        id: 2026live.detail.babymetal
+        page: 2026live.detail.babymetal
 
 - webimage:
     domain: summersonic.com
@@ -296,7 +296,7 @@
     part-of:
       webpage:
         domain: summersonic.com
-        id: 2026live.detail.babymetal
+        page: 2026live.detail.babymetal
 
 - webimage:
     domain: summersonic.com
@@ -313,7 +313,7 @@
     part-of:
       webpage:
         domain: summersonic.com
-        id: 2026live.detail.babymetal
+        page: 2026live.detail.babymetal
 
 - webimage:
     domain: summersonic.com
@@ -330,7 +330,7 @@
     part-of:
       webpage:
         domain: summersonic.com
-        id: 2026live.detail.babymetal
+        page: 2026live.detail.babymetal
 
 - webimage:
     domain: summersonic.com
@@ -347,7 +347,7 @@
     part-of:
       webpage:
         domain: summersonic.com
-        id: 2026live.detail.babymetal
+        page: 2026live.detail.babymetal
 
 - webimage:
     domain: summersonic.com
@@ -365,7 +365,7 @@
     part-of:
       webpage:
         domain: summersonic.com
-        id: 2026live.detail.babymetal
+        page: 2026live.detail.babymetal
 
 - webimage:
     domain: summersonic.com
@@ -382,11 +382,11 @@
     part-of:
       webpage:
         domain: summersonic.com
-        id: 2026live.detail.babymetal
+        page: 2026live.detail.babymetal
 
 - webpage:
     domain: summersonic.com
-    id: 2026live.detail.babymetal
+    page: 2026live.detail.babymetal
     label: Gallery
     published-date: 2026-08-14
     url: 'https://www.summersonic.com/2026live/detail/babymetal/'
