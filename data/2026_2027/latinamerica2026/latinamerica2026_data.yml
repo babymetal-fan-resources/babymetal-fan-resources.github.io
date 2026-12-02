@@ -1,3 +1,24 @@
+- postinstagram:
+    id: DgKMXo1SxfS
+    account: babymetal_official
+    label: Tour is starting
+    published-date: 2026-11-25
+    text: |-
+      Onto Brazil🇧🇷Argentina🇦🇷Chile🇨🇱Peru🇵🇪Mexico🇲🇽 Latin America Tour 2026 start from this weekend🔥
+    video:
+    - 1
+    part-of:
+      tour: latinamerica2026
+
+- postinstagramvideo:
+    post: DgKMXo1SxfS
+    id: 1
+    label: Tour is starting
+    context:
+    - tour: latinamerica2026
+    part-of:
+      postinstagram: DgKMXo1SxfS
+
 - postx:
     id: 2047707142438707472
     account: BABYMETAL_JAPAN

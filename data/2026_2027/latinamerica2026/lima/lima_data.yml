@@ -1,0 +1,31 @@
+- postinstagram:
+    id: DgNUdAJhugs
+    account: elcomercio
+    label: Pre-show interview
+    published-date: 2026-11-26
+    text: |-
+      Su-Metal, Moametal y Momometal, las artistas detrás de la banda japonesa que une el mundo ‘idol’ con el metal, aterrizarán en Lima en diciembre. Pero antes conversaron con Luces sobre los prejuicios que enfrentaron y sus recuerdos del Perú.
+      
+      (✍️: Mario Zapata/ @mzn.photo)
+    translation: |-
+      Su-Metal, Moametal, and Momometal, the artists behind the Japanese band that unites the ‘idol’ world with metal, will land in Lima in December. Beforehand, however, they spoke with Luces about the prejudices they faced and their memories of Peru.
+      
+      (✍️: Mario Zapata/ @mzn.photo)
+    video:
+    - 1
+    part-of:
+      show:
+        year: 2026
+        id: lima
+
+- postinstagramvideo:
+    post: DgNUdAJhugs
+    id: 1
+    label: Pre-show interview
+    context:
+    - show:
+        year: 2026
+        id: lima
+    part-of:
+      postinstagram: DgNUdAJhugs
+

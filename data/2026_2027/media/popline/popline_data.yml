@@ -1,0 +1,38 @@
+- update:
+    media:
+      year: 2026
+      id: popline
+    date: 2026-12-01
+    text:
+    - Added the interview
+    part-of:
+      media:
+        year: 2026
+        id: popline
+
+- webimage:
+    domain: portalpopline.com.br
+    page: babymetal-indicado-grammy-show-esgotado-brasil-entrevista
+    id: logo
+    label: Logo
+    published-date: 2026-11-24
+    url: 'https://uploads.portalpopline.com.br/2026/07/logo-header0.png'
+    local-copy: true
+    part-of:
+      webpage:
+        domain: portalpopline.com.br
+        page: babymetal-indicado-grammy-show-esgotado-brasil-entrevista
+
+- webpage:
+    domain: portalpopline.com.br
+    page: babymetal-indicado-grammy-show-esgotado-brasil-entrevista
+    label: Interview
+    published-date: 2026-11-24
+    url: 'https://portalpopline.com.br/babymetal-indicado-grammy-show-esgotado-brasil-entrevista/'
+    image:
+    - logo
+    part-of:
+      media:
+        year: 2026
+        id: popline
+

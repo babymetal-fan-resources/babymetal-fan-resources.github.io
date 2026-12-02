@@ -1,0 +1,38 @@
+- update:
+    media:
+      year: 2026
+      id: elcomercio
+    date: 2026-12-01
+    text:
+    - Added the interview
+    part-of:
+      media:
+        year: 2026
+        id: elcomercio
+
+- webimage:
+    domain: elcomercio.pe
+    page: babymetal-regresa-a-lima-peru
+    id: logo
+    label: Logo
+    published-date: 2026-11-26
+    url: 'https://elcomercio.pe/'
+    local-copy: true
+    part-of:
+      webpage:
+        domain: elcomercio.pe
+        page: babymetal-regresa-a-lima-peru
+
+- webpage:
+    domain: elcomercio.pe
+    page: babymetal-regresa-a-lima-peru
+    label: Interview
+    published-date: 2026-11-26
+    url: 'https://elcomercio.pe/luces/musica/babymetal-regresa-a-lima-peru-ocupa-un-lugar-aun-mas-especial-en-mi-corazon-entrevista-noticia/'
+    image:
+    - logo
+    part-of:
+      media:
+        year: 2026
+        id: elcomercio
+

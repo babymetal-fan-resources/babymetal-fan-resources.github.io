@@ -1,0 +1,260 @@
+- display:
+    show:
+      year: 2026
+      id: buenosaires
+    blocks:
+    - basicblock:
+        id: main
+        label: main
+        sections:
+        - basicsection:
+            label: At the show
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - postinstagramvideo:
+                    post: DgcnBCepVgm
+                    video: 1
+            - multimediasubsection:
+                label: Image
+                multimedia:
+                - postinstagramimage:
+                    post: DgcYs0lpYBa
+                    image: 3
+                - postinstagramimage:
+                    post: DgcYs0lpYBa
+                    image: 6
+                - postinstagramimage:
+                    post: DgcYs0lpYBa
+                    image: 4
+            - multimediasubsection:
+                multimedia:
+                - postximage:
+                    post: 2128079075923108178
+                    image: HYhzUuyWwAIQTCe
+            - multimediasubsection:
+                multimedia:
+                - postximage:
+                    post: 2128079075923108178
+                    image: HYgjWyeXYAAGZpv
+            - multimediasubsection:
+                multimedia:
+                - postximage:
+                    post: 2128079075923108178
+                    image: HYgjQrgWAAAMFx2
+    - basicblock:
+        id: merch
+        label: Merch
+        sections:
+        - basicsection:
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - postximage:
+                    post: 2127232669096505555
+                    image: HYVwhXHWwAAd1d7
+                - postximage:
+                    post: 2127232669096505555
+                    image: HYVwi5iXIAArn6N
+    part-of:
+      show:
+        year: 2026
+        id: buenosaires
+
+- postinstagram:
+    id: DgcYs0lpYBa
+    account: babymetal_official
+    label: Thank you
+    published-date: 2026-12-02
+    text: |-
+      Thank you for coming to BABYMETAL WORLD TOUR 2026 LATIN AMERICA in Buenos Aires, Argentine🇦🇷🧉
+      #BABYMETAL #ARGENTINE
+    image:
+    - 3
+    - 4
+    - 6
+    part-of:
+      show:
+        year: 2026
+        id: buenosaires
+    reference:
+    - postximage:
+        post: 2128079075923108178
+        image: HYgjQrgWAAAMFx2
+    - postximage:
+        post: 2128079075923108178
+        image: HYhzUuyWwAIQTCe
+    - postximage:
+        post: 2128079075923108178
+        image: HYgjWyeXYAAGZpv
+
+- postinstagram:
+    id: DgcnBCepVgm
+    account: movistararenaar
+    label: Crowd RATATATA
+    published-date: 2026-12-02
+    text: |-
+      Cuando suena “RATATATA” nadie se queda en su lugar @babymetal_official 🦊🤘🏼
+    translation: |-
+      When “RATATATA” plays, nobody stays in their seat @babymetal_official 🦊🤘🏼
+    video:
+    - 1
+    part-of:
+      show:
+        year: 2026
+        id: buenosaires
+
+- postinstagramimage:
+    post: DgcYs0lpYBa
+    id: 3
+    label: On stage
+    context:
+    - show:
+        year: 2026
+        id: buenosaires
+    - song: monochrome
+    part-of:
+      postinstagram: DgcYs0lpYBa
+
+- postinstagramimage:
+    post: DgcYs0lpYBa
+    id: 4
+    label: On stage
+    context:
+    - show:
+        year: 2026
+        id: buenosaires
+    todo: RoR ?
+    part-of:
+      postinstagram: DgcYs0lpYBa
+
+- postinstagramimage:
+    post: DgcYs0lpYBa
+    id: 6
+    label: On stage
+    context:
+    - show:
+        year: 2026
+        id: buenosaires
+    todo: we aaa ?
+    part-of:
+      postinstagram: DgcYs0lpYBa
+
+- postinstagramvideo:
+    post: DgcnBCepVgm
+    id: 1
+    label: Crowd
+    context:
+    - show:
+        year: 2026
+        id: buenosaires
+    - song: ratatata
+    part-of:
+      postinstagram: DgcnBCepVgm
+
+- postx:
+    id: 2127232669096505555
+    account: BABYMETAL_JAPAN
+    label: Merch announcement
+    published-date: 2026-11-30
+    text: |-
+      "BABYMETAL WORLD TOUR 2026 LATIN AMERICA IN BUENOS AIRES" Merchandise Announcement🪩
+      https://babymetal.com/2026BuenosAiresMerch/
+      #BABYMETAL
+    image:
+    - HYVwhXHWwAAd1d7
+    - HYVwi5iXIAArn6N
+    part-of:
+      show:
+        year: 2026
+        id: buenosaires
+
+- postx:
+    id: 2128079075923108178
+    account: BABYMETAL_JAPAN
+    label: Thank you
+    published-date: 2026-12-02
+    text: |-
+      Thank you for coming to BABYMETAL WORLD TOUR 2026 LATIN AMERICA in Buenos Aires, Argentine🇦🇷🧉
+      #BABYMETAL #ARGENTINE
+    image:
+    - HYgjQrgWAAAMFx2
+    - HYgjWyeXYAAGZpv
+    - HYhzUuyWwAIQTCe
+    part-of:
+      show:
+        year: 2026
+        id: buenosaires
+
+- postximage:
+    post: 2127232669096505555
+    id: HYVwhXHWwAAd1d7
+    index: 1
+    label: Merch
+    context:
+    - show:
+        year: 2026
+        id: buenosaires
+    part-of:
+      postx: 2127232669096505555
+
+- postximage:
+    post: 2127232669096505555
+    id: HYVwi5iXIAArn6N
+    index: 2
+    label: Merch
+    context:
+    - show:
+        year: 2026
+        id: buenosaires
+    part-of:
+      postx: 2127232669096505555
+
+- postximage:
+    post: 2128079075923108178
+    id: HYgjQrgWAAAMFx2
+    index: 1
+    label: Backstage
+    context:
+    - show:
+        year: 2026
+        id: buenosaires
+    part-of:
+      postx: 2128079075923108178
+
+- postximage:
+    post: 2128079075923108178
+    id: HYgjWyeXYAAGZpv
+    index: 2
+    label: Venue
+    context:
+    - show:
+        year: 2026
+        id: buenosaires
+    part-of:
+      postx: 2128079075923108178
+
+- postximage:
+    post: 2128079075923108178
+    id: HYhzUuyWwAIQTCe
+    index: 3
+    label: Crowd
+    context:
+    - show:
+        year: 2026
+        id: buenosaires
+    part-of:
+      postx: 2128079075923108178
+
+- update:
+    show:
+      year: 2026
+      id: buenosaires
+    date: 2026-12-02
+    text:
+    - First pictures from the show
+    part-of:
+      show:
+        year: 2026
+        id: buenosaires
+

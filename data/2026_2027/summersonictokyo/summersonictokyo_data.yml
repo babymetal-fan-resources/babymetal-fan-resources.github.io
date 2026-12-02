@@ -747,6 +747,47 @@
         year: 2026
         id: summersonictokyo
 
+- postx:
+    id: 2115383076906029408
+    account: wowow_mj
+    label: Comment video wowow
+    published-date: 2026-10-28
+    text: |-
+      #サマソニ コメント動画
+      ─────────
+      「BABYMETAL」
+      
+      Q.注目してほしいポイント
+      Q.海外フェスで交流した来日アーティスト
+      Q.今後の活動について
+      
+      SUMMER SONIC 2026 DAY-3
+      📅10/31(土)午後3:00～
+      
+      #BABYMETAL @BABYMETAL_JAPAN
+      @summer_sonic
+    translation: |-
+      #SummerSonic Comment Video
+      ─────────
+      "BABYMETAL"
+      
+      Q. Highlights to look out for
+      Q. Visiting artists you interacted with at overseas festivals
+      Q. Future activities
+      
+      SUMMER SONIC 2026 DAY-3
+      📅 10/31 (Sat) 3:00 PM–
+      
+      #BABYMETAL @BABYMETAL_JAPAN
+      @summer_sonic
+    video:
+    - 1
+    todo: Check where when (before show ?)
+    part-of:
+      show:
+        year: 2026
+        id: summersonictokyo
+
 - postximage:
     post: 2032293499216011385
     id: HDQoIAoa4AA6MPp
@@ -1042,6 +1083,18 @@
         id: summersonictokyo
     part-of:
       postx: 2093971989010809050
+
+- postxvideo:
+    post: 2115383076906029408
+    id: 1
+    label: WOWOW comments
+    cover: HVs_7_YawAAFiVh.jpg
+    context:
+    - show:
+        year: 2026
+        id: summersonictokyo
+    part-of:
+      postx: 2115383076906029408
 
 - update:
     show:

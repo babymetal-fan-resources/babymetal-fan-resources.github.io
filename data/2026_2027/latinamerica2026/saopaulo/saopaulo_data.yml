@@ -1,3 +1,294 @@
+- display:
+    show:
+      year: 2026
+      id: saopaulo
+    blocks:
+    - basicblock:
+        id: main
+        label: main
+        sections:
+        - basicsection:
+            label: At the show
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - postinstagramvideo:
+                    post: DgTcng-geEA
+                    video: 1
+            - multimediasubsection:
+                label: Images
+                multimedia:
+                - postinstagramimage:
+                    post: DgXhdlJFUjM
+                    image: 1
+                - postinstagramimage:
+                    post: DgXhdlJFUjM
+                    image: 7
+                - postinstagramimage:
+                    post: DgXhdlJFUjM
+                    image: 2
+            - multimediasubsection:
+                multimedia:
+                - webimage:
+                    domain: omelete.com.br
+                    page: babymetal-entrevista-show-sao-paulo
+                    id: 01
+            - multimediasubsection:
+                multimedia:
+                - postinstagramimage:
+                    post: DgXhdlJFUjM
+                    image: 5
+            - multimediasubsection:
+                multimedia:
+                - postinstagramimage:
+                    post: DgXhdlJFUjM
+                    image: 3
+                - postinstagramimage:
+                    post: DgXhdlJFUjM
+                    image: 6
+                - postximage:
+                    post: 2127228120231026769
+                    image: HYVuoCZWsAEwbGQ
+            - multimediasubsection:
+                multimedia:
+                - postinstagramimage:
+                    post: DgXhdlJFUjM
+                    image: 4
+            - multimediasubsection:
+                multimedia:
+                - postinstagramimage:
+                    post: DgXwKjKzb0x
+                    image: 1
+            - multimediasubsection:
+                multimedia:
+                - postximage:
+                    post: 2127228120231026769
+                    image: HYVuZnpXkAAv_73
+    - basicblock:
+        id: merch
+        label: merch
+        sections:
+        - basicsection:
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - postximage:
+                    post: 2126360797412835614
+                    image: HYJNmnIWkAA3HHy
+                - postximage:
+                    post: 2126360797412835614
+                    image: HYJNnzHW4AAKo1J
+    part-of:
+      show:
+        year: 2026
+        id: saopaulo
+
+- postinstagram:
+    id: DgTcng-geEA
+    account: 30ebr
+    label: Fans pre-show
+    published-date: 2026-11-29
+    text: |-
+      @itau apresenta: BABYMETAL WORLD TOUR 2026
+      
+      Portões abertos! 🔥 A espera acabou e os fãs já estão entrando no Espaço Unimed para a noite do BABYMETAL em São Paulo.
+      
+      Quem aí já garantiu o seu lugar? 🦊🤘
+      
+      Itaú Live. Fã feito você.
+      
+      📸: @nativacontent
+      #BABYMETALnoBrasil
+    translation: |-
+      @itau presents: BABYMETAL WORLD TOUR 2026
+      
+      Gates open! 🔥 The wait is over and fans are already entering Espaço Unimed for BABYMETAL's night in São Paulo.
+      
+      Who out there has already secured their spot? 🦊🤘
+      
+      Itaú Live. A fan just like you.
+      
+      📸: @nativacontent
+      #BABYMETALinBrazil
+    video:
+    - 1
+    part-of:
+      show:
+        year: 2026
+        id: saopaulo
+
+- postinstagram:
+    id: DgXhdlJFUjM
+    account: 30ebr
+    label: Photos
+    published-date: 2026-11-30
+    text: |-
+      São Paulo cantou junto do começo ao fim. 🦊🖤 O BABYMETAL voltou ao Brasil e transformou o Espaço Unimed numa noite de riffs pesados, coreografias precisas e refrões em coro.
+      
+      Arrasta pro lado e revive o show. Qual foi o seu momento favorito? 🤘
+      
+      📸: @pridiabr
+      #BABYMETALnoBrasil
+    translation: |-
+      São Paulo sang along from start to finish. 🦊🖤 BABYMETAL returned to Brazil and transformed Espaço Unimed into a night of heavy riffs, precise choreography, and sing-along choruses.
+      
+      Swipe to relive the show. What was your favorite moment? 🤘
+      
+      📸: @pridiabr
+      #BABYMETALinBrazil
+    image:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    part-of:
+      show:
+        year: 2026
+        id: saopaulo
+
+- postinstagram:
+    id: DgXwKjKzb0x
+    account: themonicband
+    label: Thank you BABYMETAL
+    published-date: 2026-11-30
+    text: |-
+      Thank you @babymetal_official 🦊🖤⚡️ Foi um dos momentos mais especiais da nossa carreira. Dividir o palco com as maiores divas e ser tão bem recebidas pelo fandom mais massa do mundão foi tipo coisa de cinema, tá?
+      
+      A todos The Ones @babymetalbrazil_ valeu por elevarem essa experiência a milésima potência. E @30ebr por esse convite incrível.
+      
+      .
+      ❤️‍🔥 Essa quarta (2) tem o último show do ano! 
+      No @hangar110 (prox. metrô Bom Retiro).
+      
+      Cola na bio ou fica de olho no Canal de Transmissão que vai rolar sorteio de ingresso.
+      
+      ⚡️
+    translation: |-
+      Thank you @babymetal_official 🦊🖤⚡️ It was one of the most special moments of our career. Sharing the stage with the biggest divas and being so warmly welcomed by the coolest fandom in the whole world was straight out of a movie, you know?
+      
+      To all The Ones @babymetalbrazil_ thanks for elevating this experience to the thousandth power. And @30ebr for this incredible invitation.
+      
+      .
+      ❤️‍🔥 This Wednesday (2nd) is the last show of the year! 
+      At @hangar110 (near Bom Retiro metro station).
+      
+      Check the link in bio or keep an eye on the Broadcast Channel because there's going to be a ticket giveaway.
+      
+      ⚡️
+    image:
+    - 1
+    part-of:
+      show:
+        year: 2026
+        id: saopaulo
+
+- postinstagramimage:
+    post: DgXhdlJFUjM
+    id: 1
+    label: On stage
+    info: wee aaaa !!!
+    context:
+    - show:
+        year: 2026
+        id: saopaulo
+    part-of:
+      postinstagram: DgXhdlJFUjM
+
+- postinstagramimage:
+    post: DgXhdlJFUjM
+    id: 2
+    label: On stage
+    context:
+    - show:
+        year: 2026
+        id: saopaulo
+    part-of:
+      postinstagram: DgXhdlJFUjM
+
+- postinstagramimage:
+    post: DgXhdlJFUjM
+    id: 3
+    label: Venue
+    context:
+    - show:
+        year: 2026
+        id: saopaulo
+    part-of:
+      postinstagram: DgXhdlJFUjM
+
+- postinstagramimage:
+    post: DgXhdlJFUjM
+    id: 4
+    label: Crowd
+    context:
+    - show:
+        year: 2026
+        id: saopaulo
+    part-of:
+      postinstagram: DgXhdlJFUjM
+
+- postinstagramimage:
+    post: DgXhdlJFUjM
+    id: 5
+    label: On stage
+    info: MOAMETAL
+    context:
+    - show:
+        year: 2026
+        id: saopaulo
+    part-of:
+      postinstagram: DgXhdlJFUjM
+
+- postinstagramimage:
+    post: DgXhdlJFUjM
+    id: 6
+    label: Venue
+    info: MOAMETAL
+    context:
+    - show:
+        year: 2026
+        id: saopaulo
+    part-of:
+      postinstagram: DgXhdlJFUjM
+
+- postinstagramimage:
+    post: DgXhdlJFUjM
+    id: 7
+    label: On stage
+    context:
+    - show:
+        year: 2026
+        id: saopaulo
+    todo: feels like RoR
+    part-of:
+      postinstagram: DgXhdlJFUjM
+
+- postinstagramimage:
+    post: DgXwKjKzb0x
+    id: 1
+    label: Backstage
+    info: The Mönic, BABYMETAL
+    context:
+    - show:
+        year: 2026
+        id: saopaulo
+    part-of:
+      postinstagram: DgXwKjKzb0x
+
+- postinstagramvideo:
+    post: DgTcng-geEA
+    id: 1
+    label: Fans pre-show
+    context:
+    - show:
+        year: 2026
+        id: saopaulo
+    part-of:
+      postinstagram: DgTcng-geEA
+
 - postx:
     id: 2053882835665093043
     account: BABYMETAL_JAPAN
@@ -7,6 +298,39 @@
       Sao Paulo is SOLD OUT! Thank you Brasil! Tickets for the rest of our 2026 World Tour are on-sale now at http://babymetal.com/tour !
     image:
     - HIDY2cWaQAQZ4iC
+    part-of:
+      show:
+        year: 2026
+        id: saopaulo
+
+- postx:
+    id: 2126360797412835614
+    account: BABYMETAL_JAPAN
+    label: Merch announcement
+    published-date: 2026-11-27
+    text: |-
+      "BABYMETAL WORLD TOUR 2026 LATIN AMERICA in São Paulo" Merchandise Announcement🪩
+      https://babymetal.com/2026SaoPauloMerch/
+      #BABYMETAL
+    image:
+    - HYJNmnIWkAA3HHy
+    - HYJNnzHW4AAKo1J
+    part-of:
+      show:
+        year: 2026
+        id: saopaulo
+
+- postx:
+    id: 2127228120231026769
+    account: BABYMETAL_JAPAN
+    label: Thank you
+    published-date: 2026-11-30
+    text: |-
+      Thank you for coming to BABYMETAL WORLD TOUR 2026 LATIN AMERICA in São Paulo, Brazil🇧🇷
+      #BABYMETAL #BRAZIL
+    image:
+    - HYVuZnpXkAAv_73
+    - HYVuoCZWsAEwbGQ
     part-of:
       show:
         year: 2026
@@ -23,4 +347,93 @@
         id: saopaulo
     part-of:
       postx: 2053882835665093043
+
+- postximage:
+    post: 2126360797412835614
+    id: HYJNmnIWkAA3HHy
+    index: 1
+    label: Merch
+    context:
+    - show:
+        year: 2026
+        id: saopaulo
+    part-of:
+      postx: 2126360797412835614
+
+- postximage:
+    post: 2126360797412835614
+    id: HYJNnzHW4AAKo1J
+    index: 2
+    label: Merch
+    context:
+    - show:
+        year: 2026
+        id: saopaulo
+    part-of:
+      postx: 2126360797412835614
+
+- postximage:
+    post: 2127228120231026769
+    id: HYVuZnpXkAAv_73
+    index: 1
+    label: Backstage
+    context:
+    - show:
+        year: 2026
+        id: saopaulo
+    part-of:
+      postx: 2127228120231026769
+
+- postximage:
+    post: 2127228120231026769
+    id: HYVuoCZWsAEwbGQ
+    index: 2
+    label: Venue
+    context:
+    - show:
+        year: 2026
+        id: saopaulo
+    part-of:
+      postx: 2127228120231026769
+
+- update:
+    show:
+      year: 2026
+      id: saopaulo
+    date: 2026-12-01
+    text:
+    - First pictures from the show
+    part-of:
+      show:
+        year: 2026
+        id: saopaulo
+
+- webimage:
+    domain: omelete.com.br
+    page: babymetal-entrevista-show-sao-paulo
+    id: 01
+    label: On stage
+    published-date: 2026-11-29
+    url: 'https://igormiranda.com.br/wp-content/uploads/2026/11/Babymetal-SP-2026-LB-01.jpg'
+    context:
+    - show:
+        year: 2026
+        id: saopaulo
+    part-of:
+      webpage:
+        domain: omelete.com.br
+        page: babymetal-entrevista-show-sao-paulo
+
+- webpage:
+    domain: omelete.com.br
+    page: babymetal-entrevista-show-sao-paulo
+    label: Show report
+    published-date: 2026-11-29
+    url: 'https://www.omelete.com.br/musica/babymetal-entrevista-show-sao-paulo'
+    image:
+    - 01
+    part-of:
+      show:
+        year: 2026
+        id: saopaulo
 

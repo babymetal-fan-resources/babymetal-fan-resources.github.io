@@ -65,6 +65,12 @@ contentpage:
         year: 2026
         id: saopaulo
     - tour: latinamerica2026
+    - media:
+        year: 2026
+        id: elcomercio
+    - media:
+        year: 2026
+        id: popline
     - multimedia-event: myqueenlivev
     - show:
         year: 2026

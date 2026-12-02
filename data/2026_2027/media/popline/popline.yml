@@ -1,0 +1,20 @@
+mediawritten:
+  year: 2026
+  id: popline
+  cover-image:
+    webimage:
+      domain: portalpopline.com.br
+      page: babymetal-indicado-grammy-show-esgotado-brasil-entrevista
+      id: logo
+  publication: POPline
+  issue: Interview
+  designation: Interview
+  member:
+  - BABYMETAL
+  published-date: 2026-11-24
+  journalist: Bruna Cora
+  webpage: 'https://portalpopline.com.br/babymetal-indicado-grammy-show-esgotado-brasil-entrevista/'
+  part-of:
+    group:
+      id: media
+      group: 2026_2027

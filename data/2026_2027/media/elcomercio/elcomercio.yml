@@ -1,0 +1,20 @@
+mediawritten:
+  year: 2026
+  id: elcomercio
+  cover-image:
+    webimage:
+      domain: elcomercio.pe
+      page: babymetal-regresa-a-lima-peru
+      id: logo
+  publication: El Comercio
+  issue: Interview
+  designation: Interview
+  member:
+  - BABYMETAL
+  published-date: 2026-11-26
+  journalist: Mario Zapata
+  webpage: 'https://elcomercio.pe/luces/musica/babymetal-regresa-a-lima-peru-ocupa-un-lugar-aun-mas-especial-en-mi-corazon-entrevista-noticia/'
+  part-of:
+    group:
+      id: media
+      group: 2026_2027
