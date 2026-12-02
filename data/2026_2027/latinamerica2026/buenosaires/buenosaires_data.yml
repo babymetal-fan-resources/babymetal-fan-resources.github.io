@@ -15,6 +15,9 @@
                 - postinstagramvideo:
                     post: DgcnBCepVgm
                     video: 1
+                - postinstagramvideo:
+                    post: Dgc6jRFB2Sl
+                    video: 1
             - multimediasubsection:
                 label: Image
                 multimedia:
@@ -56,6 +59,22 @@
                 - postximage:
                     post: 2127232669096505555
                     image: HYVwi5iXIAArn6N
+    part-of:
+      show:
+        year: 2026
+        id: buenosaires
+
+- postinstagram:
+    id: Dgc6jRFB2Sl
+    account: danielamilagros
+    label: Thank you BABYMETAL
+    published-date: 2026-12-02
+    text: |-
+      Qué honor compartir escenario con @babymetal_official !!
+    translation: |-
+      What an honor to share the stage with @babymetal_official !!
+    video:
+    - 1
     part-of:
       show:
         year: 2026
@@ -139,6 +158,19 @@
     todo: we aaa ?
     part-of:
       postinstagram: DgcYs0lpYBa
+
+- postinstagramvideo:
+    post: Dgc6jRFB2Sl
+    id: 1
+    label: Backstage
+    info: Daniela Milagros, BABYMETAL
+    context:
+    - show:
+        year: 2026
+        id: buenosaires
+    - song: gimichoko
+    part-of:
+      postinstagram: Dgc6jRFB2Sl
 
 - postinstagramvideo:
     post: DgcnBCepVgm
