@@ -10,6 +10,7 @@ categoriespage:
   description: Media, interviews, shows featuring BABYMETAL.
   id-prefix:
   - media
+  compressed: true
   isSmallMarker:
   - audiomedia
   - videomedia

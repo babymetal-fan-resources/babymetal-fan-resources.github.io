@@ -16,3 +16,8 @@ show:
     group:
       id: shows
       group: 2012
+  multimedia:
+    main:
+      postfacebookimage:
+        post: 442684462445492
+        image: 442684462445492

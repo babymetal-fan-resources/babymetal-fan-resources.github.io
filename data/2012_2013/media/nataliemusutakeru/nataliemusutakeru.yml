@@ -19,3 +19,9 @@ mediawritten:
     group:
       id: media
       group: 2012_2013
+  multimedia:
+    main:
+      webimage:
+        domain: natalie.mu
+        page: pp.babymetal02
+        id: 13

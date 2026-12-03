@@ -1,0 +1,298 @@
+- display:
+    media:
+      year: 2012
+      id: nataliemubabymetalpierrenakamo
+    blocks:
+    - basicblock:
+        id: main
+        label: main
+        sections:
+        - basicsection:
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - webimage:
+                    domain: natalie.mu
+                    page: 80711
+                    id: 01
+            - multimediasubsection:
+                label: Interview
+                multimedia:
+                - webimage:
+                    domain: natalie.mu
+                    page: pp.babymetal03
+                    id: 01
+                - webimage:
+                    domain: natalie.mu
+                    page: pp.babymetal03
+                    id: 02
+                - webimage:
+                    domain: natalie.mu
+                    page: pp.babymetal03
+                    id: 03
+            - multimediasubsection:
+                multimedia:
+                - webimage:
+                    domain: natalie.mu
+                    page: pp.babymetal03
+                    id: 04
+                - webimage:
+                    domain: natalie.mu
+                    page: pp.babymetal03
+                    id: 05
+                - webimage:
+                    domain: natalie.mu
+                    page: pp.babymetal03
+                    id: 06
+            - multimediasubsection:
+                multimedia:
+                - webimage:
+                    domain: natalie.mu
+                    page: pp.babymetal03
+                    id: 07
+                - webimage:
+                    domain: natalie.mu
+                    page: pp.babymetal03
+                    id: 08
+                - webimage:
+                    domain: natalie.mu
+                    page: pp.babymetal03
+                    id: 09
+                - webimage:
+                    domain: natalie.mu
+                    page: pp.babymetal03
+                    id: 10
+    part-of:
+      media:
+        year: 2012
+        id: nataliemubabymetalpierrenakamo
+
+- webimage:
+    domain: natalie.mu
+    page: 80711
+    id: 01
+    label: Interview
+    info: BABYMETAL, ピエール中野 (凛として時雨)
+    published-date: 2012-11-28
+    url: 'https://ogre.natalie.mu/media/news/music/2012/1128/babymetal__pierrenakano_PP.jpg'
+    context:
+    - media:
+        year: 2012
+        id: nataliemubabymetalpierrenakamo
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: 80711
+
+- webimage:
+    domain: natalie.mu
+    page: pp.babymetal03
+    id: 01
+    label: Interview
+    info: BABYMETAL, ピエール中野 (凛として時雨)
+    published-date: 2012-11-28
+    url: 'https://ogre.natalie.mu/media/pp/static/music/babymetal03/photo01.jpg'
+    context:
+    - media:
+        year: 2012
+        id: nataliemubabymetalpierrenakamo
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: pp.babymetal03
+
+- webimage:
+    domain: natalie.mu
+    page: pp.babymetal03
+    id: 02
+    label: Interview
+    info: YUIMETAL
+    published-date: 2012-11-28
+    url: 'https://ogre.natalie.mu/media/pp/static/music/babymetal03/photo02.jpg'
+    context:
+    - media:
+        year: 2012
+        id: nataliemubabymetalpierrenakamo
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: pp.babymetal03
+
+- webimage:
+    domain: natalie.mu
+    page: pp.babymetal03
+    id: 03
+    label: Interview
+    info: YUIMETAL
+    published-date: 2012-11-28
+    url: 'https://ogre.natalie.mu/media/pp/static/music/babymetal03/photo03.jpg'
+    context:
+    - media:
+        year: 2012
+        id: nataliemubabymetalpierrenakamo
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: pp.babymetal03
+
+- webimage:
+    domain: natalie.mu
+    page: pp.babymetal03
+    id: 04
+    label: Interview
+    info: SU-METAL
+    published-date: 2012-11-28
+    url: 'https://ogre.natalie.mu/media/pp/static/music/babymetal03/photo04.jpg'
+    page-url: 'https://natalie.mu/music/pp/babymetal03/page/2'
+    context:
+    - media:
+        year: 2012
+        id: nataliemubabymetalpierrenakamo
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: pp.babymetal03
+
+- webimage:
+    domain: natalie.mu
+    page: pp.babymetal03
+    id: 05
+    label: Interview
+    info: ピエール中野 (凛として時雨)
+    published-date: 2012-11-28
+    url: 'https://ogre.natalie.mu/media/pp/static/music/babymetal03/photo05.jpg'
+    page-url: 'https://natalie.mu/music/pp/babymetal03/page/2'
+    context:
+    - media:
+        year: 2012
+        id: nataliemubabymetalpierrenakamo
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: pp.babymetal03
+
+- webimage:
+    domain: natalie.mu
+    page: pp.babymetal03
+    id: 06
+    label: Interview
+    info: MOAMETAL
+    published-date: 2012-11-28
+    url: 'https://ogre.natalie.mu/media/pp/static/music/babymetal03/photo06.jpg'
+    page-url: 'https://natalie.mu/music/pp/babymetal03/page/2'
+    context:
+    - media:
+        year: 2012
+        id: nataliemubabymetalpierrenakamo
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: pp.babymetal03
+
+- webimage:
+    domain: natalie.mu
+    page: pp.babymetal03
+    id: 07
+    label: Interview
+    info: BABYMETAL
+    published-date: 2012-11-28
+    url: 'https://ogre.natalie.mu/media/pp/static/music/babymetal03/photo07.jpg'
+    page-url: 'https://natalie.mu/music/pp/babymetal03/page/3'
+    context:
+    - media:
+        year: 2012
+        id: nataliemubabymetalpierrenakamo
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: pp.babymetal03
+
+- webimage:
+    domain: natalie.mu
+    page: pp.babymetal03
+    id: 08
+    label: Interview
+    info: MOAMETAL
+    published-date: 2012-11-28
+    url: 'https://ogre.natalie.mu/media/pp/static/music/babymetal03/photo08.jpg'
+    page-url: 'https://natalie.mu/music/pp/babymetal03/page/3'
+    context:
+    - media:
+        year: 2012
+        id: nataliemubabymetalpierrenakamo
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: pp.babymetal03
+
+- webimage:
+    domain: natalie.mu
+    page: pp.babymetal03
+    id: 09
+    label: Interview
+    info: SU-METAL
+    published-date: 2012-11-28
+    url: 'https://ogre.natalie.mu/media/pp/static/music/babymetal03/photo09.jpg'
+    page-url: 'https://natalie.mu/music/pp/babymetal03/page/3'
+    context:
+    - media:
+        year: 2012
+        id: nataliemubabymetalpierrenakamo
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: pp.babymetal03
+
+- webimage:
+    domain: natalie.mu
+    page: pp.babymetal03
+    id: 10
+    label: Interview
+    info: ピエール中野 (凛として時雨)
+    published-date: 2012-11-28
+    url: 'https://ogre.natalie.mu/media/pp/static/music/babymetal03/photo10.jpg'
+    page-url: 'https://natalie.mu/music/pp/babymetal03/page/3'
+    context:
+    - media:
+        year: 2012
+        id: nataliemubabymetalpierrenakamo
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: pp.babymetal03
+
+- webpage:
+    domain: natalie.mu
+    page: 80711
+    label: News article
+    published-date: 2012-11-28
+    url: 'https://natalie.mu/music/news/80711'
+    image:
+    - 01
+    part-of:
+      media:
+        year: 2012
+        id: nataliemubabymetalpierrenakamo
+
+- webpage:
+    domain: natalie.mu
+    page: pp.babymetal03
+    label: Interview
+    published-date: 2012-11-28
+    url: 'https://natalie.mu/music/pp/babymetal03'
+    image:
+    - 01
+    - 02
+    - 03
+    - 04
+    - 05
+    - 06
+    - 07
+    - 08
+    - 09
+    - 10
+    part-of:
+      media:
+        year: 2012
+        id: nataliemubabymetalpierrenakamo
+

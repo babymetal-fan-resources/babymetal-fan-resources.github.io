@@ -1,3 +1,51 @@
+- display:
+    show:
+      year: 2012
+      id: afa2012
+    blocks:
+    - basicblock:
+        id: main
+        label: main
+        sections:
+        - basicsection:
+            label: At the show
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - youtubevideo: 6StPqvDIOu4
+            - multimediasubsection:
+                label: Images
+                multimedia:
+                - postximage:
+                    post: 267224400426840064
+                    image: A7VfLScCMAAde_R
+                - postximage:
+                    post: 267200588809375744
+                    image: A7VJhRQCEAAWujJ
+                - postximage:
+                    post: 267183775828553728
+                    image: A7U6OoBCMAAu-Vz
+            - multimediasubsection:
+                multimedia:
+                - postfacebookimage:
+                    post: 442871549093450
+                    image: 442871549093450
+                - postfacebookimage:
+                    post: 442684462445492
+                    image: 442684462445492
+        - basicsection:
+            label: In Singapore
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - postfacebookimage:
+                    post: 442237319156873
+                    image: 442237319156873
+    part-of:
+      show:
+        year: 2012
+        id: afa2012
+
 - postfacebook:
     id: 10151078204631022
     account: animefestivalasia
@@ -137,6 +185,59 @@
         year: 2012
         id: afa2012
 
+- postfacebook:
+    id: 442237319156873
+    account: BABYMETAL.jp
+    label: Arrived in Singapore
+    published-date: 2012-11-09
+    text: |-
+      BABYMETALシンガポールに到着DEATH！！
+      We arrived in Singapore!!
+      See U sooonnn!!!
+    translation: |-
+      BABYMETAL has arrived in Singapore DEATH!!
+      We arrived in Singapore!!
+      See U sooonnn!!!
+    image:
+    - 442237319156873
+    part-of:
+      show:
+        year: 2012
+        id: afa2012
+
+- postfacebook:
+    id: 442684462445492
+    account: BABYMETAL.jp
+    label: Thank you
+    published-date: 2012-11-11
+    text: |-
+      Thank you for enjoying BABYMETAL's show!! We love AFA and Singapore!! See U sssooonnn!!!
+    image:
+    - 442684462445492
+    part-of:
+      show:
+        year: 2012
+        id: afa2012
+
+- postfacebook:
+    id: 442871549093450
+    account: BABYMETAL.jp
+    label: Thank you
+    published-date: 2012-11-11
+    text: |-
+      The performance of AFA2012 finished!!
+      The first performances in foreign countries, it was so excited!!
+      It is because many fans were waiting for BABYMETAL.
+      We hope to return to Singapore again.
+      Pic with FLOW!!
+      See U \m/
+    image:
+    - 442871549093450
+    part-of:
+      show:
+        year: 2012
+        id: afa2012
+
 - postfacebookimage:
     post: 10151078204631022
     id: 10151078204631022
@@ -155,6 +256,141 @@
     todo: which show ?
     part-of:
       postfacebook: 415576861822919
+
+- postfacebookimage:
+    post: 442237319156873
+    id: 442237319156873
+    label: In Singapore
+    info: Arrived in Singapore
+    context:
+    - show:
+        year: 2012
+        id: afa2012
+    part-of:
+      postfacebook: 442237319156873
+
+- postfacebookimage:
+    post: 442684462445492
+    id: 442684462445492
+    label: Backstage
+    info: BABYBONES, BABYMETAL
+    context:
+    - show:
+        year: 2012
+        id: afa2012
+    part-of:
+      postfacebook: 442684462445492
+
+- postfacebookimage:
+    post: 442871549093450
+    id: 442871549093450
+    label: Backstage
+    info: FLOW, BABYMETAL
+    context:
+    - show:
+        year: 2012
+        id: afa2012
+    part-of:
+      postfacebook: 442871549093450
+
+- postx:
+    id: 267183775828553728
+    account: BABYMETAL_JAPAN
+    label: Bringing up a storm
+    published-date: 2012-11-10
+    text: |-
+      シンガポール！！今は晴れてるけどBABYMETALが嵐をおこしちゃうぞぉ！！MOAMETAL
+    translation: |-
+      Singapore!! It's sunny right now, but BABYMETAL is gonna whip up a storm!! MOAMETAL
+    image:
+    - A7U6OoBCMAAu-Vz
+    part-of:
+      show:
+        year: 2012
+        id: afa2012
+
+- postx:
+    id: 267200588809375744
+    account: BABYMETAL_JAPAN
+    label: mosh'sh together happily
+    published-date: 2012-11-10
+    text: |-
+      会場みんなで楽しく仲良くもっしゅっしゅーしちゃうよ☆きつねだおっ(=^x^=)YUIMETAL
+    translation: |-
+      Everyone at the venue is going to mosh'sh together happily and peacefully☆ Kitsune da o! (=^x^=) YUIMETAL
+    image:
+    - A7VJhRQCEAAWujJ
+    part-of:
+      show:
+        year: 2012
+        id: afa2012
+
+- postx:
+    id: 267224400426840064
+    account: BABYMETAL_JAPAN
+    label: Super excited for the live show
+    published-date: 2012-11-10
+    text: |-
+      ずっと楽しみにしていたシンガポール！！ライブがとっても楽しみDEATH！！
+    translation: |-
+      Singapore, which I've been looking forward to for so long!! I'm super excited for the live show DEATH!!
+    image:
+    - A7VfLScCMAAde_R
+    part-of:
+      show:
+        year: 2012
+        id: afa2012
+
+- postximage:
+    post: 267183775828553728
+    id: A7U6OoBCMAAu-Vz
+    index: 1
+    label: Backstage
+    info: MOAMETAL
+    context:
+    - show:
+        year: 2012
+        id: afa2012
+    part-of:
+      postx: 267183775828553728
+
+- postximage:
+    post: 267200588809375744
+    id: A7VJhRQCEAAWujJ
+    index: 1
+    label: Backstage
+    info: YUIMETAL
+    context:
+    - show:
+        year: 2012
+        id: afa2012
+    part-of:
+      postx: 267200588809375744
+
+- postximage:
+    post: 267224400426840064
+    id: A7VfLScCMAAde_R
+    index: 1
+    label: Backstage
+    info: SU-METAL
+    context:
+    - show:
+        year: 2012
+        id: afa2012
+    part-of:
+      postx: 267224400426840064
+
+- update:
+    show:
+      year: 2012
+      id: afa2012
+    date: 2026-12-02
+    text:
+    - Added the images and videos from the show
+    part-of:
+      show:
+        year: 2012
+        id: afa2012
 
 - webimage:
     domain: animefestival.asia
@@ -181,6 +417,20 @@
     url: 'https://animefestival.asia/afa12/index.html'
     image:
     - logo
+    part-of:
+      show:
+        year: 2012
+        id: afa2012
+
+- youtubevideo:
+    id: 6StPqvDIOu4
+    label: Message
+    info: After the show
+    published-date: 2012-11-27
+    context:
+    - show:
+        year: 2012
+        id: afa2012
     part-of:
       show:
         year: 2012
