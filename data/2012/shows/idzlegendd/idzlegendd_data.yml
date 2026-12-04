@@ -40,8 +40,16 @@
                     domain: natalie.mu
                     page: 82148
                     id: 12
+                - webimage:
+                    domain: billboard-japan.com
+                    page: 9178
+                    id: 05
             - multimediasubsection:
                 multimedia:
+                - webimage:
+                    domain: billboard-japan.com
+                    page: 9178
+                    id: 06
                 - webimage:
                     domain: kawaii-girl.jp
                     page: 32317
@@ -63,12 +71,22 @@
             - multimediasubsection:
                 multimedia:
                 - webimage:
-                    domain: natalie.mu
-                    page: 82148
-                    id: 02
+                    domain: billboard-japan.com
+                    page: 9178
+                    id: 03
                 - webimage:
                     domain: natalie.mu
                     page: 82148
+                    id: 02
+            - multimediasubsection:
+                multimedia:
+                - webimage:
+                    domain: natalie.mu
+                    page: 82148
+                    id: 04
+                - webimage:
+                    domain: billboard-japan.com
+                    page: 9178
                     id: 04
             - multimediasubsection:
                 multimedia:
@@ -298,6 +316,74 @@
         page: news.5514
 
 - webimage:
+    domain: billboard-japan.com
+    page: 9178
+    id: 03
+    label: On stage
+    info: SU-METAL
+    published-date: 2012-12-25
+    url: 'https://www.billboard-japan.com/common/sys/img/news/00000009/9178/sub_image9503.jpg'
+    context:
+    - show:
+        year: 2012
+        id: idzlegendd
+    part-of:
+      webpage:
+        domain: billboard-japan.com
+        page: 9178
+
+- webimage:
+    domain: billboard-japan.com
+    page: 9178
+    id: 04
+    label: On stage
+    info: SU-METAL
+    published-date: 2012-12-25
+    url: 'https://www.billboard-japan.com/common/sys/img/news/00000009/9178/sub_image9504.jpg'
+    context:
+    - show:
+        year: 2012
+        id: idzlegendd
+    part-of:
+      webpage:
+        domain: billboard-japan.com
+        page: 9178
+
+- webimage:
+    domain: billboard-japan.com
+    page: 9178
+    id: 05
+    label: On stage
+    published-date: 2012-12-25
+    url: 'https://www.billboard-japan.com/common/sys/img/news/00000009/9178/sub_image9505.jpg'
+    context:
+    - show:
+        year: 2012
+        id: idzlegendd
+    - song: ijimedamezettai
+    part-of:
+      webpage:
+        domain: billboard-japan.com
+        page: 9178
+
+- webimage:
+    domain: billboard-japan.com
+    page: 9178
+    id: 06
+    label: On stage
+    published-date: 2012-12-25
+    url: 'https://www.billboard-japan.com/common/sys/img/news/00000009/9178/sub_image9506.jpg'
+    context:
+    - show:
+        year: 2012
+        id: idzlegendd
+    todo: likely headbanger
+    part-of:
+      webpage:
+        domain: billboard-japan.com
+        page: 9178
+
+- webimage:
     domain: kawaii-girl.jp
     page: 32317
     id: 03
@@ -521,6 +607,43 @@
       show:
         year: 2012
         id: idzlegendd
+
+- webpage:
+    domain: billboard-japan.com
+    page: 9178
+    label: Show report
+    published-date: 2012-12-25
+    url: 'https://www.billboard-japan.com/d_news/detail/9178/2'
+    image:
+    - 03
+    - 04
+    - 05
+    - 06
+    part-of:
+      show:
+        year: 2012
+        id: idzlegendd
+    reference:
+    - webimage:
+        domain: natalie.mu
+        page: 82148
+        id: 11
+    - webimage:
+        domain: natalie.mu
+        page: 82148
+        id: 12
+    - webimage:
+        domain: natalie.mu
+        page: 82148
+        id: 13
+    - webimage:
+        domain: kawaii-girl.jp
+        page: 32317
+        id: 03
+    - webimage:
+        domain: kawaii-girl.jp
+        page: 32317
+        id: 04
 
 - webpage:
     domain: kawaii-girl.jp
