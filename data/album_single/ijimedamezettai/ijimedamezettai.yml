@@ -1,8 +1,9 @@
 album:
   id: ijimedamezettai
   cover-image:
-    localimage:
-      album: ijimedamezettai
+    webimage:
+      domain: toysfactory.co.jp
+      page: babymetal.951
       id: cover
   fullname: イジメ、ダメ、ゼッタイ
   alt-name: Ijime, Dame, Zettai
@@ -11,5 +12,6 @@ album:
   songs:
   - ijimedamezettai
   - catchmeifyoucan
+  - babymetaldeath
   part-of:
     group: album_single

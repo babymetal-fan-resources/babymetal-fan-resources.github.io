@@ -1,4 +1,38 @@
 - postx:
+    id: 282122506108801024
+    account: BABYMETAL_JAPAN
+    label: 1st lottery started
+    published-date: 2012-12-21
+    text: |-
+      BABYMETALワンマンライブ第三弾！！2013年2月1日（金）ZEPP TOKYO「LEGEND"Z"」チケット先行予約受付中！！→http://t.co/npJfkMyy
+      バックカバーに登場の「MARQUEE」発売中DEATH！！
+    translation: |-
+      BABYMETAL's third solo live show!! Advance ticket reservations are now open for "LEGEND"Z"" on Friday, February 1, 2013 at ZEPP TOKYO!! → http://t.co/npJfkMyy
+      "MARQUEE," featuring them on the back cover, is on sale now DEATH!!
+    image:
+    - A-pM7LCCEAIBJbh
+    part-of:
+      show:
+        year: 2013
+        id: idzlegendz
+
+- postx:
+    id: 283050343435223040
+    account: BABYMETAL_JAPAN
+    label: 1st lottery last day
+    published-date: 2012-12-24
+    text: |-
+      メリークリスマス \m/「SU-METAL聖誕祭」に続くHoly Nightは2月1日（金）ZEPP TOKYO！BABYMETALワンマンライブの先行予約受付→ http://t.co/npJfkMyy は本日24日23時59分まで！！
+    translation: |-
+      Merry Christmas \m/ The Holy Night following "SU-METAL Seitansai" is Friday, February 1 at ZEPP TOKYO! Advance ticket reservations for BABYMETAL's solo live show → http://t.co/npJfkMyy are open until 11:59 PM tonight, the 24th!!
+    image:
+    - A-2YyaaCQAAogRG
+    part-of:
+      show:
+        year: 2013
+        id: idzlegendz
+
+- postx:
     id: 292465238354325504
     account: BABYMETAL_JAPAN
     label: Sold out
@@ -15,6 +49,30 @@
       show:
         year: 2013
         id: idzlegendz
+
+- postximage:
+    post: 282122506108801024
+    id: A-pM7LCCEAIBJbh
+    index: 1
+    label: Backstage
+    context:
+    - show:
+        year: 2012
+        id: idzlegendd
+    - media:
+        year: 2012
+        id: marqueevol94
+    part-of:
+      postx: 282122506108801024
+
+- postximage:
+    post: 283050343435223040
+    id: A-2YyaaCQAAogRG
+    index: 1
+    label: Merry Christmas
+    todo: dup ?
+    part-of:
+      postx: 283050343435223040
 
 - postximage:
     post: 292465238354325504

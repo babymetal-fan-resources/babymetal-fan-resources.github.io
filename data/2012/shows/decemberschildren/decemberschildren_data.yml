@@ -1,18 +1,47 @@
-localimage:
-  show:
-    year: 2012
-    id: decemberschildren
-  id: logo
-  label: Logo
-  published-date: 2012-12-27
-  source:
-    description: event webpage
-    url: 'https://www.decemberschildren.jp/2012/'
-  context:
-  - show:
-      year: 2012
-      id: decemberschildren
-  part-of:
+- localimage:
     show:
       year: 2012
       id: decemberschildren
+    id: logo
+    label: Logo
+    published-date: 2012-12-27
+    source:
+      description: event webpage
+      url: 'https://www.decemberschildren.jp/2012/'
+    context:
+    - show:
+        year: 2012
+        id: decemberschildren
+    part-of:
+      show:
+        year: 2012
+        id: decemberschildren
+
+- postx:
+    id: 284183471662964738
+    account: BABYMETAL_JAPAN
+    label: Today
+    published-date: 2012-12-27
+    text: |-
+      BABYMETAL in 武道館DEATH！！普段とは違ってたくさんのバンドさんが出演するイベント「DECEMBER'S CHILDREN」今から楽しみDEATH！！皆さん！ヘドバンの準備は出来ていますか！？
+    translation: |-
+      BABYMETAL at Budokan DEATH!! Unlike usual, it's an event featuring many bands, "DECEMBER'S CHILDREN," and we're already excited DEATH!! Everyone! Are you ready for headbanging!?
+    image:
+    - A_GfXKACIAAPwMP
+    part-of:
+      show:
+        year: 2012
+        id: decemberschildren
+
+- postximage:
+    post: 284183471662964738
+    id: A_GfXKACIAAPwMP
+    index: 1
+    label: Venue
+    context:
+    - show:
+        year: 2012
+        id: decemberschildren
+    part-of:
+      postx: 284183471662964738
+

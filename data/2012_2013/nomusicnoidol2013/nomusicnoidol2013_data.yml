@@ -1,0 +1,36 @@
+- postx:
+    id: 278695725238468609
+    account: BABYMETAL_JAPAN
+    label: News post
+    published-date: 2012-12-12
+    text: |-
+      BABYMETAL、タワーレコードpresents「NO MUSIC,NO IDOL?」に“世直しコス”で登場DEATH！！「イジメ、ダメ、ゼッタイ」リリースイベント情報も発表！！詳しくはコチラ http://t.co/x7Et6dlZ
+    translation: |-
+      BABYMETAL appears in Tower Records presents "NO MUSIC, NO IDOL?" in "World-Reforming Costumes" DEATH!! Release event info for "Ijime, Dame, Zettai" has also been announced!! Click here for details http://t.co/x7Et6dlZ
+    image:
+    - A94gSReCQAETMTx
+    part-of:
+      webpage:
+        domain: babymetal.jp
+        page: news.5392
+
+- postximage:
+    post: 278695725238468609
+    id: A94gSReCQAETMTx
+    index: 1
+    label: Posters
+    local-copy: true
+    context:
+    - event: nomusicnoidol2013
+    part-of:
+      postx: 278695725238468609
+
+- webpage:
+    domain: babymetal.jp
+    page: news.5392
+    label: Details
+    published-date: 2012-12-12
+    url: 'https://web.archive.org/web/20141117063650/http://www.babymetal.jp/news/0/5392/'
+    part-of:
+      event: nomusicnoidol2013
+

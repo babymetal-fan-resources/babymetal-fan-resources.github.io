@@ -1,0 +1,17 @@
+mediavideo:
+  year: 2013
+  id: nhkmusicjapan
+  cover-image:
+    localimage:
+      event: siteimages
+      id: kitsune_cover
+  channel: NHK
+  show: MUSIC JAPAN
+  designation: TV
+  member:
+  - BABYMETAL
+  published-date: 2013-01-06
+  part-of:
+    group:
+      id: media
+      group: 2012_2013

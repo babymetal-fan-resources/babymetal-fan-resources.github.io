@@ -2064,7 +2064,8 @@ contentpage:
     - show:
         year: 2013
         id: afaviewing
-    - album: ijimedamezettailimitededition
+    - event: nomusicnoidol2013
+    - event: worldreformationsquad
     - album: ijimedamezettai
     - show:
         year: 2013
@@ -2072,6 +2073,9 @@ contentpage:
     - show:
         year: 2012
         id: decemberschildren
+    - show:
+        year: 2012
+        id: christmassafety
     - show:
         year: 2012
         id: idzlegendd

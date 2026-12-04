@@ -1,10 +1,144 @@
-localimage:
-  album: ijimedamezettai
-  id: cover
-  label: Cover
-  published-date: 2013-01-09
-  source:
-    description: TOY'S FACTORY item page
-    url: 'https://www.toysfactory.co.jp/artist/babymetal/disco/951'
-  part-of:
+- display:
     album: ijimedamezettai
+    blocks:
+    - basicblock:
+        id: main
+        label: main
+        sections:
+        - basicsection:
+            label: Covers
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - webimage:
+                    domain: toysfactory.co.jp
+                    page: babymetal.951
+                    id: cover
+                - webimage:
+                    domain: toysfactory.co.jp
+                    page: babymetal.946
+                    id: cover
+                - webimage:
+                    domain: toysfactory.co.jp
+                    page: babymetal.948
+                    id: cover
+                - webimage:
+                    domain: toysfactory.co.jp
+                    page: babymetal.949
+                    id: cover
+        - subschronologysection:
+            label: Songs
+            compressed: true
+            isMediumMarker:
+            - song
+    part-of:
+      album: ijimedamezettai
+
+- webimage:
+    domain: toysfactory.co.jp
+    page: babymetal.946
+    id: cover
+    label: Cover
+    info: “I”盤 ("I" Edition), SU-METAL
+    published-date: 2012-12-03
+    url: 'https://www.toysfactory.co.jp/disco_images/004860_Eyd_gkqf0wYrNw6f4vWcOv8OgKGg5e.jpg'
+    local-copy: true
+    context:
+    - album: ijimedamezettai
+    part-of:
+      webpage:
+        domain: toysfactory.co.jp
+        page: babymetal.946
+
+- webimage:
+    domain: toysfactory.co.jp
+    page: babymetal.948
+    id: cover
+    label: Cover
+    info: “D”盤 ("D" Edition), YUIMETAL
+    published-date: 2012-12-03
+    url: 'https://www.toysfactory.co.jp/disco_images/004861_bzT8NzMcrOqKtJ5cRL5bEkidGNEcxn.jpg'
+    local-copy: true
+    context:
+    - album: ijimedamezettai
+    part-of:
+      webpage:
+        domain: toysfactory.co.jp
+        page: babymetal.948
+
+- webimage:
+    domain: toysfactory.co.jp
+    page: babymetal.949
+    id: cover
+    label: Cover
+    info: “Z”盤 ("Z" Edition), MOAMETAL
+    published-date: 2012-12-03
+    url: 'https://www.toysfactory.co.jp/disco_images/004862_NGJIr4m4Jo64ddFcsvtomUR3gVYRmT.jpg'
+    local-copy: true
+    context:
+    - album: ijimedamezettai
+    part-of:
+      webpage:
+        domain: toysfactory.co.jp
+        page: babymetal.949
+
+- webimage:
+    domain: toysfactory.co.jp
+    page: babymetal.951
+    id: cover
+    label: Cover
+    info: regular edition
+    published-date: 2012-12-03
+    url: 'https://www.toysfactory.co.jp/disco_images/004863_TeeBCX7eihBJ0b0mhPHxvWyvzdaE5s.jpg'
+    local-copy: true
+    context:
+    - album: ijimedamezettai
+    part-of:
+      webpage:
+        domain: toysfactory.co.jp
+        page: babymetal.951
+
+- webpage:
+    domain: toysfactory.co.jp
+    page: babymetal.946
+    label: '"I" edition'
+    published-date: 2013-01-09
+    url: 'https://www.toysfactory.co.jp/artist/babymetal/disco/946'
+    image:
+    - cover
+    part-of:
+      album: ijimedamezettai
+
+- webpage:
+    domain: toysfactory.co.jp
+    page: babymetal.948
+    label: '"D" edition'
+    published-date: 2013-01-09
+    url: 'https://www.toysfactory.co.jp/artist/babymetal/disco/948'
+    image:
+    - cover
+    part-of:
+      album: ijimedamezettai
+
+- webpage:
+    domain: toysfactory.co.jp
+    page: babymetal.949
+    label: '"Z" edition'
+    published-date: 2013-01-09
+    url: 'https://www.toysfactory.co.jp/artist/babymetal/disco/949'
+    image:
+    - cover
+    part-of:
+      album: ijimedamezettai
+
+- webpage:
+    domain: toysfactory.co.jp
+    page: babymetal.951
+    label: Regular edition
+    published-date: 2013-01-09
+    url: 'https://www.toysfactory.co.jp/artist/babymetal/disco/951'
+    image:
+    - cover
+    part-of:
+      album: ijimedamezettai
+

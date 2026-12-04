@@ -1,9 +1,10 @@
 song:
   id: babymetaldeath
   cover-image:
-    localimage:
-      album: ijimedamezettailimitededition
-      id: coveri
+    webimage:
+      domain: toysfactory.co.jp
+      page: babymetal.946
+      id: cover
   fullname: BABYMETAL DEATH
   album: babymetal
   release-date: 2013-01-09

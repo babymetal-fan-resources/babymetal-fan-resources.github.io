@@ -1,3 +1,32 @@
+- postx:
+    id: 284601299062902785
+    account: BABYMETAL_JAPAN
+    label: Merch info
+    published-date: 2012-12-28
+    text: |-
+      2013年“初降臨”となる1月7日渋谷クラブクアトロにあの“BBM”が登場決定！！FACTなどを手掛けるT.EGAWA氏デザインのイベント初売り「キツネ様Tシャツ」も完成！！イベント詳細はコチラ→ http://t.co/aPFNZPQe
+    translation: |-
+      That "BBM" is confirmed to appear at the January 7 Shibuya CLUB QUATTRO event, which will be their "first descent" of 2013!! The event-debut "Fox God T-shirt," designed by T.EGAWA, who has worked with FACT and others, is also complete!! Click here for event details → http://t.co/aPFNZPQe
+    image:
+    - A_MbX6YCUAAyRRY
+    part-of:
+      show:
+        year: 2013
+        id: newyear
+
+- postximage:
+    post: 284601299062902785
+    id: A_MbX6YCUAAyRRY
+    index: 1
+    label: Merch
+    info: T-shirt
+    context:
+    - show:
+        year: 2013
+        id: newyear
+    part-of:
+      postx: 284601299062902785
+
 - webimage:
     domain: hmv.co.jp
     page: 1212110080

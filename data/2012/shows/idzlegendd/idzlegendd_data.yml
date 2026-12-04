@@ -1,3 +1,190 @@
+- display:
+    show:
+      year: 2012
+      id: idzlegendd
+    blocks:
+    - basicblock:
+        id: main
+        label: main
+        sections:
+        - basicsection:
+            label: At the show
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - webimage:
+                    domain: natalie.mu
+                    page: 82148
+                    id: 07
+                - webimage:
+                    domain: natalie.mu
+                    page: 82148
+                    id: 03
+            - multimediasubsection:
+                multimedia:
+                - webimage:
+                    domain: kawaii-girl.jp
+                    page: 32317
+                    id: 03
+                - webimage:
+                    domain: natalie.mu
+                    page: 82148
+                    id: 01
+                - webimage:
+                    domain: natalie.mu
+                    page: 82148
+                    id: 05
+            - multimediasubsection:
+                multimedia:
+                - webimage:
+                    domain: natalie.mu
+                    page: 82148
+                    id: 12
+            - multimediasubsection:
+                multimedia:
+                - webimage:
+                    domain: kawaii-girl.jp
+                    page: 32317
+                    id: 04
+                - webimage:
+                    domain: natalie.mu
+                    page: 82148
+                    id: 06
+                - webimage:
+                    domain: natalie.mu
+                    page: 82148
+                    id: 13
+            - multimediasubsection:
+                multimedia:
+                - webimage:
+                    domain: natalie.mu
+                    page: 82148
+                    id: 11
+            - multimediasubsection:
+                multimedia:
+                - webimage:
+                    domain: natalie.mu
+                    page: 82148
+                    id: 02
+                - webimage:
+                    domain: natalie.mu
+                    page: 82148
+                    id: 04
+            - multimediasubsection:
+                multimedia:
+                - postximage:
+                    post: 281750437051375617
+                    image: A-j6h5xCIAAjOPz
+                - postximage:
+                    post: 282122506108801024
+                    image: A-pM7LCCEAIBJbh
+        - basicsection:
+            label: At the event
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - postximage:
+                    post: 281765979057434627
+                    image: A-kIqkRCMAEd6ai
+            - multimediasubsection:
+                multimedia:
+                - postximage:
+                    post: 281023669973692417
+                    image: A-ZlifbCMAAuJGJ
+    - basicblock:
+        id: merch
+        label: Merch
+        sections:
+        - basicsection:
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - postximage:
+                    post: 280886661380976640
+                    image: A-Xo7ipCMAALkA9
+                - postximage:
+                    post: 281232061912727552
+                    image: A-cjEf5CQAAHfkp
+                - postximage:
+                    post: 280625098594074625
+                    image: A-T7ClVCQAAVf4D
+            - multimediasubsection:
+                multimedia:
+                - webimage:
+                    domain: babymetal.jp
+                    page: news.5514
+                    id: merch
+    part-of:
+      show:
+        year: 2012
+        id: idzlegendd
+
+- postx:
+    id: 280625098594074625
+    account: BABYMETAL_JAPAN
+    label: Merch info
+    published-date: 2012-12-17
+    text: |-
+      12月20日「LEGEND"D" SU-METAL聖誕祭」グッズ情報DEATH！！まず第一弾は新登場となる「骨」パーカー！！「BLACK BABYMETAL」に変身できてしまう！？というウワサのAngel Of Death仕様！！
+    translation: |-
+      December 20 "LEGEND"D" SU-METAL Seitansai" merch info DEATH!! First up is the newly debuting "Bone" Hoodie!! Rumored to let you transform into "BLACK BABYMETAL"!? Angel Of Death edition!!
+    image:
+    - A-T7ClVCQAAVf4D
+    part-of:
+      show:
+        year: 2012
+        id: idzlegendd
+
+- postx:
+    id: 280886661380976640
+    account: BABYMETAL_JAPAN
+    label: Merch info
+    published-date: 2012-12-18
+    text: |-
+      BABYMETAL、12月20日「LEGEND "D" SU-METAL聖誕祭」グッズ情報第二弾DEATH！！LEGEND "I"で好評だったポーランドのあのバンドモチーフが再び！！「15の夜」のワンシーンをイメージしたブルータル仕様！！
+    translation: |-
+      BABYMETAL, December 20 "LEGEND "D" SU-METAL Seitansai" merch info part two DEATH!! That Polish band motif that was popular at LEGEND "I" returns!! A brutal edition inspired by a scene from "15 no Yoru"!!
+    image:
+    - A-Xo7ipCMAALkA9
+    part-of:
+      show:
+        year: 2012
+        id: idzlegendd
+
+- postx:
+    id: 281023669973692417
+    account: BABYMETAL_JAPAN
+    label: Commemorative photo panel "Altar"
+    published-date: 2012-12-18
+    text: |-
+      12月20日「LEGEND "D" 」情報DEATH！！SU-METALの聖誕を記念して会場内ロビーに記念撮影もできる記念パネル「祭壇」をご用意しました！！祝い品やメンバーへのクリスマスプレゼントはこちらまで。骨が大切にお預かりします！！
+    translation: |-
+      December 20 "LEGEND "D" " info DEATH!! To celebrate SU-METAL's birthday, we have prepared a commemorative photo panel "Altar" in the venue lobby!! Please bring celebratory gifts and Christmas presents for the members here. The Bones will take good care of them!!
+    image:
+    - A-ZlifbCMAAuJGJ
+    part-of:
+      show:
+        year: 2012
+        id: idzlegendd
+
+- postx:
+    id: 281232061912727552
+    account: BABYMETAL_JAPAN
+    label: Merch info
+    published-date: 2012-12-19
+    text: |-
+      BABYMETAL12月20日グッズ販売情報DEATH！！16時30分から先行販売スタート！！記念グッズは皆さんに購入して頂けるように準備していますので当日配布されるチラシをご覧下さい！！
+      詳細は→http://t.co/XW28qVDN
+    translation: |-
+      BABYMETAL December 20 merch sales info DEATH!! Pre-sales start from 4:30 PM!! We have prepared commemorative merch so that everyone will be able to purchase it, so please check the flyer distributed on the day!!
+      Details → http://t.co/XW28qVDN
+    image:
+    - A-cjEf5CQAAHfkp
+    part-of:
+      show:
+        year: 2012
+        id: idzlegendd
+
 - postx:
     id: 281750437051375617
     account: BABYMETAL_JAPAN
@@ -18,10 +205,61 @@
         id: idzlegendd
 
 - postximage:
+    post: 280625098594074625
+    id: A-T7ClVCQAAVf4D
+    index: 1
+    label: Merch
+    info: '"bones" hoodie, YUIMETAL'
+    context:
+    - show:
+        year: 2012
+        id: idzlegendd
+    part-of:
+      postx: 280625098594074625
+
+- postximage:
+    post: 280886661380976640
+    id: A-Xo7ipCMAALkA9
+    index: 1
+    label: Merch
+    info: t-shirt
+    context:
+    - show:
+        year: 2012
+        id: idzlegendd
+    part-of:
+      postx: 280886661380976640
+
+- postximage:
+    post: 281023669973692417
+    id: A-ZlifbCMAAuJGJ
+    index: 1
+    label: Commemorative photo panel "Altar"
+    context:
+    - show:
+        year: 2012
+        id: idzlegendd
+    part-of:
+      postx: 281023669973692417
+
+- postximage:
+    post: 281232061912727552
+    id: A-cjEf5CQAAHfkp
+    index: 1
+    label: Merch
+    info: towel
+    context:
+    - show:
+        year: 2012
+        id: idzlegendd
+    part-of:
+      postx: 281232061912727552
+
+- postximage:
     post: 281750437051375617
     id: A-j6h5xCIAAjOPz
     index: 1
-    label: At the venue
+    label: Backstage
     local-copy: true
     context:
     - show:
@@ -29,4 +267,303 @@
         id: idzlegendd
     part-of:
       postx: 281750437051375617
+
+- update:
+    show:
+      year: 2012
+      id: idzlegendd
+    date: 2026-12-03
+    text:
+    - Added the images from the show
+    part-of:
+      show:
+        year: 2012
+        id: idzlegendd
+
+- webimage:
+    domain: babymetal.jp
+    page: news.5514
+    id: merch
+    label: Merch
+    published-date: 2012-12-20
+    url: 'https://web.archive.org/web/20141117064008im_/http://babymetal.jp/images/news/22720121220224323.jpg'
+    local-copy: true
+    context:
+    - show:
+        year: 2012
+        id: idzlegendd
+    part-of:
+      webpage:
+        domain: babymetal.jp
+        page: news.5514
+
+- webimage:
+    domain: kawaii-girl.jp
+    page: 32317
+    id: 03
+    label: On stage
+    published-date: 2012-12-28
+    url: 'https://web.archive.org/web/20130129075515im_/http://www.kawaii-girl.jp/wp-content/uploads/2012/12/7e0080d25e5915115f9973eb9aa995a3.jpg'
+    local-copy: true
+    context:
+    - show:
+        year: 2012
+        id: idzlegendd
+    part-of:
+      webpage:
+        domain: kawaii-girl.jp
+        page: 32317
+
+- webimage:
+    domain: kawaii-girl.jp
+    page: 32317
+    id: 04
+    label: On stage
+    published-date: 2012-12-28
+    url: 'https://web.archive.org/web/20130129075501im_/http://www.kawaii-girl.jp/wp-content/uploads/2012/12/0924d7434501ecb16ade9e0ad7d9867c.jpg'
+    local-copy: true
+    context:
+    - show:
+        year: 2012
+        id: idzlegendd
+    - song: headbanger
+    todo: double check song
+    part-of:
+      webpage:
+        domain: kawaii-girl.jp
+        page: 32317
+
+- webimage:
+    domain: natalie.mu
+    page: 82148
+    id: 01
+    label: On stage
+    published-date: 2012-12-28
+    url: 'https://ogre.natalie.mu/media/news/music/2012/1228/babymetal01.jpg'
+    page-url: 'https://natalie.mu/music/gallery/news/82148/152425'
+    context:
+    - show:
+        year: 2012
+        id: idzlegendd
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: 82148
+
+- webimage:
+    domain: natalie.mu
+    page: 82148
+    id: 02
+    label: On stage
+    info: SU-METAL
+    published-date: 2012-12-28
+    url: 'https://ogre.natalie.mu/media/news/music/2012/1228/babymetal02.jpg'
+    page-url: 'https://natalie.mu/music/gallery/news/82148/152430'
+    context:
+    - show:
+        year: 2012
+        id: idzlegendd
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: 82148
+
+- webimage:
+    domain: natalie.mu
+    page: 82148
+    id: 03
+    label: On stage
+    published-date: 2012-12-28
+    url: 'https://ogre.natalie.mu/media/news/music/2012/1228/babymetal03.jpg'
+    page-url: 'https://natalie.mu/music/gallery/news/82148/152431'
+    context:
+    - show:
+        year: 2012
+        id: idzlegendd
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: 82148
+
+- webimage:
+    domain: natalie.mu
+    page: 82148
+    id: 04
+    label: On stage
+    info: SU-METAL
+    published-date: 2012-12-28
+    url: 'https://ogre.natalie.mu/media/news/music/2012/1228/babymetal04.jpg'
+    page-url: 'https://natalie.mu/music/gallery/news/82148/152432'
+    context:
+    - show:
+        year: 2012
+        id: idzlegendd
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: 82148
+
+- webimage:
+    domain: natalie.mu
+    page: 82148
+    id: 05
+    label: On stage
+    published-date: 2012-12-28
+    url: 'https://ogre.natalie.mu/media/news/music/2012/1228/babymetal05.jpg'
+    page-url: 'https://natalie.mu/music/gallery/news/82148/152426'
+    context:
+    - show:
+        year: 2012
+        id: idzlegendd
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: 82148
+
+- webimage:
+    domain: natalie.mu
+    page: 82148
+    id: 06
+    label: On stage
+    published-date: 2012-12-28
+    url: 'https://ogre.natalie.mu/media/news/music/2012/1228/babymetal06.jpg'
+    page-url: 'https://natalie.mu/music/gallery/news/82148/152434'
+    context:
+    - show:
+        year: 2012
+        id: idzlegendd
+    - song: headbanger
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: 82148
+
+- webimage:
+    domain: natalie.mu
+    page: 82148
+    id: 07
+    label: On stage
+    published-date: 2012-12-28
+    url: 'https://ogre.natalie.mu/media/news/music/2012/1228/babymetal07.jpg'
+    page-url: 'https://natalie.mu/music/gallery/news/82148/152433'
+    context:
+    - show:
+        year: 2012
+        id: idzlegendd
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: 82148
+
+- webimage:
+    domain: natalie.mu
+    page: 82148
+    id: 11
+    label: On stage
+    published-date: 2012-12-28
+    url: 'https://ogre.natalie.mu/media/news/music/2012/1225/babymetal01.jpg?impolicy=hq'
+    page-url: 'https://natalie.mu/music/gallery/news/82148/152427'
+    context:
+    - show:
+        year: 2012
+        id: idzlegendd
+    - song: babymetaldeath
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: 82148
+
+- webimage:
+    domain: natalie.mu
+    page: 82148
+    id: 12
+    label: On stage
+    published-date: 2012-12-28
+    url: 'https://ogre.natalie.mu/media/news/music/2012/1225/babymetal02.jpg?impolicy=hq'
+    page-url: 'https://natalie.mu/music/gallery/news/82148/152428'
+    context:
+    - show:
+        year: 2012
+        id: idzlegendd
+    - song: ijimedamezettai
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: 82148
+
+- webimage:
+    domain: natalie.mu
+    page: 82148
+    id: 13
+    label: On stage
+    published-date: 2012-12-28
+    url: 'https://ogre.natalie.mu/media/news/music/2012/1225/babymetal03.jpg?impolicy=hq'
+    page-url: 'https://natalie.mu/music/gallery/news/82148/152429'
+    context:
+    - show:
+        year: 2012
+        id: idzlegendd
+    - song: headbanger
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: 82148
+
+- webpage:
+    domain: babymetal.jp
+    page: news.5514
+    label: Merch online sale
+    published-date: 2012-12-20
+    url: 'https://web.archive.org/web/20141117064019/http://www.babymetal.jp/news/0/5514/'
+    image:
+    - merch
+    part-of:
+      show:
+        year: 2012
+        id: idzlegendd
+
+- webpage:
+    domain: kawaii-girl.jp
+    page: 32317
+    label: Show report
+    published-date: 2012-12-28
+    url: 'https://web.archive.org/web/20130103001318/https://kawaii-girl.jp/feature/32317'
+    image:
+    - 03
+    - 04
+    part-of:
+      show:
+        year: 2012
+        id: idzlegendd
+    reference:
+    - webimage:
+        domain: natalie.mu
+        page: 82148
+        id: 12
+    - webimage:
+        domain: natalie.mu
+        page: 82148
+        id: 13
+
+- webpage:
+    domain: natalie.mu
+    page: 82148
+    label: Show report
+    published-date: 2012-12-28
+    url: 'https://natalie.mu/music/news/82148'
+    image:
+    - 01
+    - 02
+    - 03
+    - 04
+    - 05
+    - 06
+    - 07
+    - 11
+    - 12
+    - 13
+    part-of:
+      show:
+        year: 2012
+        id: idzlegendd
 

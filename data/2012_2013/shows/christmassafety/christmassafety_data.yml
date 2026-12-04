@@ -1,0 +1,160 @@
+- display:
+    show:
+      year: 2012
+      id: christmassafety
+    blocks:
+    - basicblock:
+        id: main
+        label: main
+        sections:
+        - basicsection:
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - webimage:
+                    domain: natalie.mu
+                    page: 82208
+                    id: 02
+            - multimediasubsection:
+                multimedia:
+                - webimage:
+                    domain: natalie.mu
+                    page: 82208
+                    id: 01
+                - webimage:
+                    domain: natalie.mu
+                    page: 82208
+                    id: 04
+                - webimage:
+                    domain: natalie.mu
+                    page: 82208
+                    id: 03
+            - multimediasubsection:
+                multimedia:
+                - webimage:
+                    domain: natalie.mu
+                    page: 82208
+                    id: 05
+    part-of:
+      show:
+        year: 2012
+        id: christmassafety
+
+- update:
+    show:
+      year: 2012
+      id: christmassafety
+    date: 2026-12-03
+    text:
+    - Added the show
+    - Added the images from the show
+    part-of:
+      show:
+        year: 2012
+        id: christmassafety
+
+- webimage:
+    domain: natalie.mu
+    page: 82208
+    id: 01
+    label: On stage
+    info: BABYMETAL, ピーポくん (Pipo-kun)
+    published-date: 2012-12-25
+    url: 'https://ogre.natalie.mu/media/news/music/2012/1225/BABYMETAL01.jpg'
+    page-url: 'https://natalie.mu/music/gallery/news/82208/152085'
+    local-copy: true
+    context:
+    - show:
+        year: 2012
+        id: christmassafety
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: 82208
+
+- webimage:
+    domain: natalie.mu
+    page: 82208
+    id: 02
+    label: On stage
+    published-date: 2012-12-25
+    url: 'https://ogre.natalie.mu/media/news/music/2012/1225/BABYMETAL02.jpg'
+    page-url: 'https://natalie.mu/music/gallery/news/82208/152087'
+    context:
+    - show:
+        year: 2012
+        id: christmassafety
+    - song: ijimedamezettai
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: 82208
+
+- webimage:
+    domain: natalie.mu
+    page: 82208
+    id: 03
+    label: On stage
+    published-date: 2012-12-25
+    url: 'https://ogre.natalie.mu/media/news/music/2012/1225/BABYMETAL03.jpg'
+    page-url: 'https://natalie.mu/music/gallery/news/82208/152086'
+    context:
+    - show:
+        year: 2012
+        id: christmassafety
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: 82208
+
+- webimage:
+    domain: natalie.mu
+    page: 82208
+    id: 04
+    label: On stage
+    published-date: 2012-12-25
+    url: 'https://ogre.natalie.mu/media/news/music/2012/1225/BABYMETAL04.jpg'
+    page-url: 'https://natalie.mu/music/gallery/news/82208/152088'
+    context:
+    - show:
+        year: 2012
+        id: christmassafety
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: 82208
+
+- webimage:
+    domain: natalie.mu
+    page: 82208
+    id: 05
+    label: On stage
+    published-date: 2012-12-25
+    url: 'https://ogre.natalie.mu/media/news/music/2012/1225/BABYMETAL05.jpg'
+    page-url: 'https://natalie.mu/music/gallery/news/82208/15208 9'
+    context:
+    - show:
+        year: 2012
+        id: christmassafety
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: 82208
+
+- webpage:
+    domain: natalie.mu
+    page: 82208
+    label: Report
+    published-date: 2012-12-25
+    url: 'https://natalie.mu/music/news/82208'
+    image:
+    - 01
+    - 02
+    - 03
+    - 04
+    - 05
+    part-of:
+      show:
+        year: 2012
+        id: christmassafety
+

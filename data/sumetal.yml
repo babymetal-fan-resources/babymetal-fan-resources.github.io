@@ -1,0 +1,31 @@
+- group:
+    id: sumetal
+    label: SU-METAL
+
+- postx:
+    id: 281765979057434627
+    account: BABYMETAL_JAPAN
+    label: Happy birthday SU-METAL
+    published-date: 2012-12-20
+    text: |-
+      Happy birthday SU-METAL！！「LEGEND」三部作のファイナル公演「LEGEND"Z"」が2013年2月1日（金）ZEPP TOKYOで決定！！チケット先行予約スタート！！→ http://t.co/npJfkMyy
+    translation: |-
+      Happy birthday SU-METAL!! The final show of the "LEGEND" trilogy, "LEGEND"Z"," has been decided for Friday, February 1, 2013 at ZEPP TOKYO!! Advance ticket reservations start now!! → http://t.co/npJfkMyy
+    image:
+    - A-kIqkRCMAEd6ai
+    part-of:
+      group: sumetal
+
+- postximage:
+    post: 281765979057434627
+    id: A-kIqkRCMAEd6ai
+    index: 1
+    label: Birthday cake
+    info: SU-METAL
+    context:
+    - show:
+        year: 2012
+        id: idzlegendd
+    part-of:
+      postx: 281765979057434627
+
