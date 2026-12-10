@@ -1,4 +1,36 @@
 - postx:
+    id: 289653905464369152
+    account: toysfactory
+    label: Tomorrow
+    published-date: 2013-01-11
+    text: |-
+      【BABYMETAL】\おさらい/ 明日12日(土)のタワーレコード渋谷店にて、「AFA2012上映会」開催DEATH !1曲ライブと"シンガポールお土産"が当たる抽選会、"直筆サイン入り告知ポスター"が当たる抽選会も実施DEATH！！
+    translation: |-
+      [BABYMETAL] \Recap/ The "AFA2012 Screening Event" will be held tomorrow, Saturday the 12th, at Tower Records Shibuya DEATH! There will also be a 1-song live performance, a lottery to win "Singapore souvenirs," and a lottery to win "autographed promotional posters" DEATH!!
+    image:
+    - BAUOsT_CIAAx_El
+    part-of:
+      show:
+        year: 2013
+        id: afaviewing
+
+- postx:
+    id: 289726390717280256
+    account: BABYMETAL_JAPAN
+    label: Tomorrow
+    published-date: 2013-01-11
+    text: |-
+      明日12日（土）はタワレコ渋谷店さんで上映会＆ミニライブ！！シンガポール遠征に密着したドキュメンタリー！！メンバーが選んだお土産プレゼント抽選会も！当日でも入場予備券GET出来れば参加可能です！→ http://t.co/zDrZS4kO
+    translation: |-
+      Tomorrow, Saturday the 12th, is the screening event & mini-live at Tower Records Shibuya!! A documentary closely following our Singapore expedition!! There's also a lottery to win souvenirs chosen by the members! Even on the day of the event, you can still attend if you get a standby admission ticket!! → http://t.co/zDrZS4kO
+    image:
+    - BAVQnglCcAEjErE
+    part-of:
+      show:
+        year: 2013
+        id: afaviewing
+
+- postx:
     id: 290066569453793280
     account: BABYMETAL_JAPAN
     label: Thank you
@@ -16,6 +48,28 @@
       show:
         year: 2013
         id: afaviewing
+
+- postximage:
+    post: 289653905464369152
+    id: BAUOsT_CIAAx_El
+    index: 1
+    label: Poster
+    context:
+    - album: ijimedamezettai
+    part-of:
+      postx: 289653905464369152
+
+- postximage:
+    post: 289726390717280256
+    id: BAVQnglCcAEjErE
+    index: 1
+    label: In Singapore
+    context:
+    - show:
+        year: 2012
+        id: afa2012
+    part-of:
+      postx: 289726390717280256
 
 - postximage:
     post: 290066569453793280

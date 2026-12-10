@@ -1,3 +1,27 @@
+- display:
+    media:
+      year: 2013
+      id: nhkmusicjapan
+    blocks:
+    - basicblock:
+        id: main
+        label: main
+        sections:
+        - basicsection:
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - postximage:
+                    post: 275592494073401344
+                    image: A9MZ6ciCUAAe6OV
+                - postximage:
+                    post: 287788372817223680
+                    image: A_5uABTCIAAjouP
+    part-of:
+      media:
+        year: 2013
+        id: nhkmusicjapan
+
 - postx:
     id: 275592494073401344
     account: BABYMETAL_JAPAN
@@ -9,6 +33,22 @@
       BABYMETAL's first descent onto NHK, the "MJ" taping, has wrapped up DEATH!! Thank you very much!! Today the full picture of "Ijime, Dame, Zettai" has been unveiled—it's a work poured with all the heart and soul of the members and the Metal Gods DEATH!! http://t.co/x7Et6dlZ
     image:
     - A9MZ6ciCUAAe6OV
+    part-of:
+      media:
+        year: 2013
+        id: nhkmusicjapan
+
+- postx:
+    id: 287788372817223680
+    account: BABYMETAL_JAPAN
+    label: Today
+    published-date: 2013-01-06
+    text: |-
+      本日6日（日）18時10分〜NHK「MUSIC JAPAN」にBABYMETALが初出演DEATH！！明日7日（月）は渋谷クラブクアトロで「キツネ様」初詣ライブ！！当日会場予約でも入場可能！！→ http://t.co/aPFNZPQe
+    translation: |-
+      BABYMETAL will make their first appearance on NHK's "MUSIC JAPAN" today, Sunday the 6th, starting at 18:10 (6:10 PM) DEATH!! Tomorrow, Monday the 7th, is the "Kitsune-sama" Hatsumode live show at Shibuya Club Quattro!! Admission is also available via on-site reservations on the day of the show!! → http://t.co/aPFNZPQe
+    image:
+    - A_5uABTCIAAjouP
     part-of:
       media:
         year: 2013
@@ -26,4 +66,28 @@
     todo: check label
     part-of:
       postx: 275592494073401344
+
+- postximage:
+    post: 287788372817223680
+    id: A_5uABTCIAAjouP
+    index: 1
+    label: On set
+    context:
+    - media:
+        year: 2013
+        id: nhkmusicjapan
+    part-of:
+      postx: 287788372817223680
+
+- update:
+    media:
+      year: 2013
+      id: nhkmusicjapan
+    date: 2026-12-09
+    text:
+    - Added the images from the show
+    part-of:
+      media:
+        year: 2013
+        id: nhkmusicjapan
 

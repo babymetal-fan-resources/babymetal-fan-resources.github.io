@@ -1,0 +1,29 @@
+mediawritten:
+  year: 2013
+  id: nataliemuijimedamezettai
+  cover-image:
+    webimage:
+      domain: natalie.mu
+      page: music
+      id: logo
+  publication: Natalie Music
+  issue: イジメ、ダメ、ゼッタイ
+  designation: Interview
+  member:
+  - BABYMETAL
+  - NARASAKI
+  - ゆよゆっぺ
+  - KOBAMETAL
+  published-date: 2013-01-09
+  journalist: ' 成松哲 (Tetsuya Narimatsu)'
+  article-page: 'https://natalie.mu/music/pp/babymetal04'
+  part-of:
+    group:
+      id: media
+      group: 2012_2013
+  multimedia:
+    main:
+      webimage:
+        domain: natalie.mu
+        page: pp.babymetal04
+        id: header

@@ -11,7 +11,13 @@ show:
   date: 2013-01-14
   venue: FANJtwice, Osaka
   setlistfm: 'https://www.setlist.fm/setlist/babymetal/2013/fanj-twice-osaka-japan-7bcab690.html'
+  todo: split in 2 shows ?
   part-of:
     group:
       id: shows
       group: 2012_2013
+  multimedia:
+    main:
+      postximage:
+        post: 290704265096347648
+        image: BAjJ_ShCQAAcI1w

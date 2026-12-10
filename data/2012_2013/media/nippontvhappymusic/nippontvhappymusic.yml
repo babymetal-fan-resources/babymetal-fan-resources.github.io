@@ -1,0 +1,22 @@
+mediavideo:
+  year: 2013
+  id: nippontvhappymusic
+  cover-image:
+    localimage:
+      event: siteimages
+      id: kitsune_cover
+  channel: Nippon TV
+  show: ハッピーMusic
+  designation: TV show
+  member:
+  - BABYMETAL
+  published-date: 2013-01-04
+  part-of:
+    group:
+      id: media
+      group: 2012_2013
+  multimedia:
+    main:
+      postximage:
+        post: 287071449552932864
+        image: A_vh9mBCUAAeZS-

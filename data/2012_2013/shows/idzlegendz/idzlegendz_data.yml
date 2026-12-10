@@ -33,6 +33,22 @@
         id: idzlegendz
 
 - postx:
+    id: 292267088259739648
+    account: BABYMETAL_JAPAN
+    label: General ticket sales starts tomorrow
+    published-date: 2013-01-18
+    text: |-
+      ラストチャンス！！明日19日（土）午前10時からワンマンライブ・2月1日（金）ZEPP TOKYO「LEGEND"Z"」チケット一般発売DEATH！！ZEPP TOKYOに大集合！！コチラ→ http://t.co/2TAQK3e4
+    translation: |-
+      Last chance!! General ticket sales for the solo live show "LEGEND "Z"" at ZEPP TOKYO on Friday, February 1st start tomorrow, Saturday the 19th at 10:00 AM DEATH!! Let's all gather at ZEPP TOKYO!! Here → http://t.co/2TAQK3e4
+    image:
+    - BA5XXkgCcAAxLyL
+    part-of:
+      show:
+        year: 2013
+        id: idzlegendz
+
+- postx:
     id: 292465238354325504
     account: BABYMETAL_JAPAN
     label: Sold out
@@ -45,6 +61,70 @@
       The "I, D, Z ~ LEGEND" series final performance, let's witness the birth of a new "LEGEND" together!!
     image:
     - BA8LlbHCcAAEZMO
+    part-of:
+      show:
+        year: 2013
+        id: idzlegendz
+
+- postx:
+    id: 294724947165724672
+    account: BABYMETAL_JAPAN
+    label: Merch design
+    published-date: 2013-01-25
+    text: |-
+      「LEGEND”Z”」まであと一週間！！マキシマム ザ ホルモンさんなどのデザインを手掛けるローリングクレイドルさんデザイン第二弾のTシャツとパーカーが完成！！本日よりWEB先行予約スタート！！http://t.co/hp9w3nEa
+    translation: |-
+      One week left until "LEGEND "Z""!! The second collaboration T-shirt and hoodie designed by ROLLING CRADLE, who also handle designs for artists like MAXIMUM THE HORMONE, are complete!! Online pre-orders start today!! http://t.co/hp9w3nEa
+    image:
+    - BBcSxybCQAEj__7
+    part-of:
+      show:
+        year: 2013
+        id: idzlegendz
+
+- postx:
+    id: 296094933885001729
+    account: BABYMETAL_JAPAN
+    label: Merch
+    published-date: 2013-01-29
+    text: |-
+      2月1日「LEGEND"Z"」グッズ情報DEATH！！女性にもオススメのカラフルキツネさんTシャツはFear, and Loathing in Las Vegasなどを手掛けるYuttyさんデザインのSCREAM&DANCE仕様！！
+    translation: |-
+      February 1st "LEGEND "Z"" merch info DEATH!! Recommended for women too, the Colorful Kitsune-san T-shirt features a SCREAM&DANCE design by Yutty, who also works on designs for artists like Fear, and Loathing in Las Vegas!!
+    image:
+    - BBvwxgqCIAMHn1U
+    part-of:
+      show:
+        year: 2013
+        id: idzlegendz
+
+- postx:
+    id: 296538173209731072
+    account: BABYMETAL_JAPAN
+    label: Merch info
+    published-date: 2013-01-30
+    text: |-
+      グッズ情報第二弾！！LEGEND"Z"だけの限定グッズはTシャツ&タオル&ステッカー！！デザインは「LEGEND」シリーズを担当するKAgaMIさん！！最後のメタルレジスタンスに向かうBABYMETALをイメージしたブルータル仕様！！
+    translation: |-
+      Merch info Part 2!! The exclusive merch available only at LEGEND "Z" includes a T-shirt, towel, and sticker!! Designed by KAgaMI, who handles the "LEGEND" series!! A brutal design inspired by BABYMETAL heading toward their final Metal Resistance!!
+    image:
+    - BB2D5bzCYAE0_pc
+    part-of:
+      show:
+        year: 2013
+        id: idzlegendz
+
+- postx:
+    id: 296810461079416833
+    account: BABYMETAL_JAPAN
+    label: Tomorrow
+    published-date: 2013-01-31
+    text: |-
+      いよいよ明日！！LEGEND"Z"グッズ販売情報DEATH！！15時からグッズ先行販売スタートDEATH！！詳細はコチラ→ http://t.co/zkyYEhor
+    translation: |-
+      Finally tomorrow!! LEGEND "Z" merch sales info DEATH!! Advance merch sales start at 15:00 (3:00 PM) DEATH!! Details here → http://t.co/zkyYEhor
+    image:
+    - BB57irLCMAEMQxo
     part-of:
       show:
         year: 2013
@@ -75,6 +155,15 @@
       postx: 283050343435223040
 
 - postximage:
+    post: 292267088259739648
+    id: BA5XXkgCcAAxLyL
+    index: 1
+    label: Backstage
+    todo: which show?
+    part-of:
+      postx: 292267088259739648
+
+- postximage:
     post: 292465238354325504
     id: BA8LlbHCcAAEZMO
     index: 1
@@ -86,4 +175,83 @@
         id: idzlegendz
     part-of:
       postx: 292465238354325504
+
+- postximage:
+    post: 294724947165724672
+    id: BBcSxybCQAEj__7
+    index: 1
+    label: Merch
+    info: design
+    context:
+    - show:
+        year: 2013
+        id: idzlegendz
+    part-of:
+      postx: 294724947165724672
+
+- postximage:
+    post: 296094933885001729
+    id: BBvwxgqCIAMHn1U
+    index: 1
+    label: Merch
+    info: t-shirt, towel
+    context:
+    - show:
+        year: 2013
+        id: idzlegendz
+    part-of:
+      postx: 296094933885001729
+
+- postximage:
+    post: 296538173209731072
+    id: BB2D5bzCYAE0_pc
+    index: 1
+    label: Merch
+    info: t-shirt, towel
+    context:
+    - show:
+        year: 2013
+        id: idzlegendz
+    part-of:
+      postx: 296538173209731072
+
+- postximage:
+    post: 296810461079416833
+    id: BB57irLCMAEMQxo
+    index: 1
+    label: Merch
+    info: t-shirts
+    context:
+    - show:
+        year: 2013
+        id: idzlegendz
+    part-of:
+      postx: 296810461079416833
+
+- webimage:
+    domain: babymetal.jp
+    page: news.6130
+    id: wristband
+    label: Merch
+    info: wristband
+    published-date: 2013-01-31
+    url: 'https://web.archive.org/web/20141117063612im_/http://babymetal.jp/images/news/22720130131011746.jpg'
+    local-copy: true
+    part-of:
+      webpage:
+        domain: babymetal.jp
+        page: news.6130
+
+- webpage:
+    domain: babymetal.jp
+    page: news.6130
+    label: Merch info
+    published-date: 2013-01-31
+    url: 'https://web.archive.org/web/20141117063614/http://www.babymetal.jp/news/0/6130/'
+    image:
+    - wristband
+    part-of:
+      show:
+        year: 2013
+        id: idzlegendz
 

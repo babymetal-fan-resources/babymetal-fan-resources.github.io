@@ -2061,15 +2061,27 @@ contentpage:
     - show:
         year: 2013
         id: releaseosaka
+    - media:
+        year: 2013
+        id: nack5idolshowcase
     - show:
         year: 2013
         id: afaviewing
     - event: nomusicnoidol2013
     - event: worldreformationsquad
+    - media:
+        year: 2013
+        id: nataliemuijimedamezettai
     - album: ijimedamezettai
     - show:
         year: 2013
         id: newyear
+    - media:
+        year: 2013
+        id: nhkmusicjapan
+    - media:
+        year: 2013
+        id: nippontvhappymusic
     - show:
         year: 2012
         id: decemberschildren

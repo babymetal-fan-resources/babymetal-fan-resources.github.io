@@ -1,0 +1,17 @@
+mediaaudio:
+  year: 2013
+  id: nack5idolshowcase
+  cover-image:
+    localimage:
+      event: siteimages
+      id: kitsune_cover
+  radio: NACK5
+  show: ~IDOL SHOWCASE~ i-BAN!!
+  designation: radio show
+  member:
+  - BABYMETAL
+  published-date: 2013-01-13
+  part-of:
+    group:
+      id: media
+      group: 2012_2013

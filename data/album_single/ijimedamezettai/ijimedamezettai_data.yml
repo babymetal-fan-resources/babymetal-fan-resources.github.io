@@ -26,13 +26,175 @@
                     domain: toysfactory.co.jp
                     page: babymetal.949
                     id: cover
+        - basicsection:
+            label: Posters
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - postximage:
+                    post: 289653905464369152
+                    image: BAUOsT_CIAAx_El
+                - postximage:
+                    post: 290803098564321280
+                    image: BAkj4J4CYAAl3fk
         - subschronologysection:
             label: Songs
             compressed: true
             isMediumMarker:
             - song
+    - basicblock:
+        id: display
+        label: In-store display
+        sections:
+        - basicsection:
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - postximage:
+                    post: 290803098564321280
+                    image: BAkj4J4CYAAl3fk
+            - multimediasubsection:
+                multimedia:
+                - postximage:
+                    post: 290294485303316481
+                    image: BAdVS91CUAAFHAw
+            - multimediasubsection:
+                multimedia:
+                - postinstagramimage:
+                    post: UYO-bpJWcz
+                    image: 1
     part-of:
       album: ijimedamezettai
+
+- postfacebook:
+    id: 467012286679376
+    account: BABYMETAL.jp
+    label: Available on iTunes
+    published-date: 2013-01-11
+    text: |-
+      "イジメ、ダメ、ゼッタイ" - Ijime,Dame,Zettai (No more bullying) available at at iTunes Store now!!
+      https://itunes.apple.com/us/artist/babymetal/id477101776
+    image:
+    - 467012286679376
+    part-of:
+      album: ijimedamezettai
+
+- postfacebookimage:
+    post: 467012286679376
+    id: 467012286679376
+    label: Backstage
+    context:
+    - event: worldreformationsquad
+    part-of:
+      postfacebook: 467012286679376
+
+- postinstagram:
+    id: UYO-bpJWcz
+    account: mikiko_san
+    label: Good shot
+    published-date: 2013-01-12
+    text: |-
+      いいの撮れたw BABYMETALとMIKIKOMETAL
+    translation: |-
+      Got a good shot lol BABYMETAL and MIKIKOMETAL
+    image:
+    - 1
+    part-of:
+      album: ijimedamezettai
+
+- postinstagramimage:
+    post: UYO-bpJWcz
+    id: 1
+    label: Billboard
+    info: MIKIKO
+    context:
+    - album: ijimedamezettai
+    part-of:
+      postinstagram: UYO-bpJWcz
+
+- postx:
+    id: 290294485303316481
+    account: BABYMETAL_JAPAN
+    label: '#1 at Tower Record Shibuya'
+    published-date: 2013-01-13
+    text: |-
+      「イジメ、ダメ、ゼッタイ」昨日イベントを行ったタワレコ渋谷店さんでは1位！！本日は12時55分から生放送のNACK5「～IDOL SHOWCASE～ i-BAN!!」に出演DEATH！！番組詳細→ http://t.co/8ucAN3Go
+    translation: |-
+      "Ijime, Dame, Zettai" is #1 at Tower Records Shibuya, where we held an event yesterday!! Today we'll be appearing live on NACK5's "~IDOL SHOWCASE~ i-BAN!!" starting at 12:55 PM DEATH!! Program details → http://t.co/8ucAN3Go
+    image:
+    - BAdVS91CUAAFHAw
+    todo: Media appearance ?
+    part-of:
+      album: ijimedamezettai
+
+- postx:
+    id: 291122548387753984
+    account: BABYMETAL_JAPAN
+    label: '#6 on the Oricon Weekly Chart'
+    published-date: 2013-01-15
+    text: |-
+      デビューシングル「イジメ、ダメ、ゼッタイ」がオリコンウィークリーチャート第6位！！皆様の応援届いています！！今後もBABYMETALにしかできない「オンリーワン」目指してメタルレジスタンスは続きます！！We are BABYMETAL！！
+    translation: |-
+      Our debut single "Ijime, Dame, Zettai" ranked #6 on the Oricon Weekly Chart!! Everyone's support has reached us!! Moving forward, the Metal Resistance will continue as we aim to be the "only one" that only BABYMETAL can be!! We are BABYMETAL!!
+    image:
+    - BApGalNCMAADrEn
+    part-of:
+      album: ijimedamezettai
+
+- postx:
+    id: 291374228828221440
+    account: BABYMETAL_JAPAN
+    label: '#7 on the daily chart again'
+    published-date: 2013-01-16
+    text: |-
+      「イジメ、ダメ、ゼッタイ」本日もデイリーチャート7位！！発売日以降、毎日連続してベスト10内にランクイン！！「メタルレジスタンス」拡大中DEATH！！メディア出演情報を更新しました コチラ→ http://t.co/zkyYEhor
+    translation: |-
+      "Ijime, Dame, Zettai" is #7 on the daily chart again today!! Ranked inside the Top 10 every single day consecutively since its release date!! The "Metal Resistance" is expanding DEATH!! We've updated our media appearance info here → http://t.co/zkyYEhor
+    image:
+    - BAsrUT6CcAEgk2B
+    part-of:
+      album: ijimedamezettai
+
+- postximage:
+    post: 290294485303316481
+    id: BAdVS91CUAAFHAw
+    index: 1
+    label: Top 10 Display
+    info: Tower Records Shibuya
+    context:
+    - album: ijimedamezettai
+    part-of:
+      postx: 290294485303316481
+
+- postximage:
+    post: 291122548387753984
+    id: BApGalNCMAADrEn
+    index: 1
+    label: Band
+    todo: Check if dup
+    part-of:
+      postx: 291122548387753984
+
+- postximage:
+    post: 291374228828221440
+    id: BAsrUT6CcAEgk2B
+    index: 1
+    label: Band
+    todo: Check if dup
+    part-of:
+      postx: 291374228828221440
+
+- webimage:
+    domain: babymetal.jp
+    page: news.5757
+    id: 01
+    label: ???
+    published-date: 2013-01-09
+    url: 'https://web.archive.org/web/20141117063612im_/http://babymetal.jp/images/news/22720130109005627.jpg'
+    part-of:
+      webpage:
+        domain: babymetal.jp
+        page: news.5757
 
 - webimage:
     domain: toysfactory.co.jp
@@ -97,6 +259,17 @@
       webpage:
         domain: toysfactory.co.jp
         page: babymetal.951
+
+- webpage:
+    domain: babymetal.jp
+    page: news.5757
+    label: Release day
+    published-date: 2013-01-09
+    url: 'https://web.archive.org/web/20141117063614/http://www.babymetal.jp/news/0/5757/'
+    image:
+    - 01
+    part-of:
+      album: ijimedamezettai
 
 - webpage:
     domain: toysfactory.co.jp

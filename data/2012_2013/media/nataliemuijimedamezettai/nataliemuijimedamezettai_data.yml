@@ -1,0 +1,309 @@
+- display:
+    media:
+      year: 2013
+      id: nataliemuijimedamezettai
+    blocks:
+    - basicblock:
+        id: main
+        label: main
+        sections:
+        - basicsection:
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - webimage:
+                    domain: natalie.mu
+                    page: pp.babymetal04
+                    id: header
+            - multimediasubsection:
+                multimedia:
+                - webimage:
+                    domain: natalie.mu
+                    page: pp.babymetal04
+                    id: 01
+                - webimage:
+                    domain: natalie.mu
+                    page: pp.babymetal04
+                    id: 02
+            - multimediasubsection:
+                multimedia:
+                - webimage:
+                    domain: natalie.mu
+                    page: pp.babymetal04
+                    id: 03
+                - webimage:
+                    domain: natalie.mu
+                    page: pp.babymetal04
+                    id: 04
+            - multimediasubsection:
+                multimedia:
+                - webimage:
+                    domain: natalie.mu
+                    page: pp.babymetal04
+                    id: 05
+                - webimage:
+                    domain: natalie.mu
+                    page: pp.babymetal04
+                    id: 06
+    part-of:
+      media:
+        year: 2013
+        id: nataliemuijimedamezettai
+
+- update:
+    media:
+      year: 2013
+      id: nataliemuijimedamezettai
+    date: 2026-12-09
+    text:
+    - Added the images from the interview
+    part-of:
+      media:
+        year: 2013
+        id: nataliemuijimedamezettai
+
+- webimage:
+    domain: natalie.mu
+    page: pp.babymetal04
+    id: 01
+    label: Interview
+    info: SU-METAL
+    published-date: 2013-01-09
+    url: 'https://ogre.natalie.mu/media/pp/static/music/babymetal04/photo01.jpg'
+    page-url: 'https://natalie.mu/music/pp/babymetal04/page/2'
+    context:
+    - media:
+        year: 2013
+        id: nataliemuijimedamezettai
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: pp.babymetal04
+
+- webimage:
+    domain: natalie.mu
+    page: pp.babymetal04
+    id: 02
+    label: Interview
+    info: SU-METAL
+    published-date: 2013-01-09
+    url: 'https://ogre.natalie.mu/media/pp/static/music/babymetal04/photo02.jpg'
+    page-url: 'https://natalie.mu/music/pp/babymetal04/page/2'
+    context:
+    - media:
+        year: 2013
+        id: nataliemuijimedamezettai
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: pp.babymetal04
+
+- webimage:
+    domain: natalie.mu
+    page: pp.babymetal04
+    id: 03
+    label: Interview
+    info: YUIMETAL
+    published-date: 2013-01-09
+    url: 'https://ogre.natalie.mu/media/pp/static/music/babymetal04/photo03.jpg'
+    page-url: 'https://natalie.mu/music/pp/babymetal04/page/3'
+    context:
+    - media:
+        year: 2013
+        id: nataliemuijimedamezettai
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: pp.babymetal04
+
+- webimage:
+    domain: natalie.mu
+    page: pp.babymetal04
+    id: 04
+    label: Interview
+    info: YUIMETAL
+    published-date: 2013-01-09
+    url: 'https://ogre.natalie.mu/media/pp/static/music/babymetal04/photo04.jpg'
+    page-url: 'https://natalie.mu/music/pp/babymetal04/page/3'
+    context:
+    - media:
+        year: 2013
+        id: nataliemuijimedamezettai
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: pp.babymetal04
+
+- webimage:
+    domain: natalie.mu
+    page: pp.babymetal04
+    id: 05
+    label: Interview
+    info: MOAMETAL
+    published-date: 2013-01-09
+    url: 'https://ogre.natalie.mu/media/pp/static/music/babymetal04/photo05.jpg'
+    page-url: 'https://natalie.mu/music/pp/babymetal04/page/4'
+    context:
+    - media:
+        year: 2013
+        id: nataliemuijimedamezettai
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: pp.babymetal04
+
+- webimage:
+    domain: natalie.mu
+    page: pp.babymetal04
+    id: 06
+    label: Interview
+    info: MOAMETAL
+    published-date: 2013-01-09
+    url: 'https://ogre.natalie.mu/media/pp/static/music/babymetal04/photo06.jpg'
+    page-url: 'https://natalie.mu/music/pp/babymetal04/page/4'
+    context:
+    - media:
+        year: 2013
+        id: nataliemuijimedamezettai
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: pp.babymetal04
+
+- webimage:
+    domain: natalie.mu
+    page: pp.babymetal04
+    id: header
+    label: Header
+    published-date: 2013-01-09
+    url: 'https://ogre.natalie.mu/media/pp/static/music/babymetal04/header-bg.jpg'
+    context:
+    - media:
+        year: 2013
+        id: nataliemuijimedamezettai
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: pp.babymetal04
+
+- webimage:
+    domain: natalie.mu
+    page: pp.babymetal04
+    id: kobali
+    label: KOBAMETAL
+    published-date: 2013-01-09
+    url: 'https://ogre.natalie.mu/media/pp/static/music/babymetal04/li_kobametal.jpg'
+    context:
+    - media:
+        year: 2013
+        id: nataliemuijimedamezettai
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: pp.babymetal04
+
+- webimage:
+    domain: natalie.mu
+    page: pp.babymetal04
+    id: moali
+    label: MOAMETAL
+    published-date: 2013-01-09
+    url: 'https://ogre.natalie.mu/media/pp/static/music/babymetal04/li_moametal.jpg'
+    context:
+    - media:
+        year: 2013
+        id: nataliemuijimedamezettai
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: pp.babymetal04
+
+- webimage:
+    domain: natalie.mu
+    page: pp.babymetal04
+    id: narasakili
+    label: NARASAKI
+    published-date: 2013-01-09
+    url: 'https://ogre.natalie.mu/media/pp/static/music/babymetal04/li_narasaki.jpg'
+    context:
+    - media:
+        year: 2013
+        id: nataliemuijimedamezettai
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: pp.babymetal04
+
+- webimage:
+    domain: natalie.mu
+    page: pp.babymetal04
+    id: suli
+    label: SU-METAL
+    published-date: 2013-01-09
+    url: 'https://ogre.natalie.mu/media/pp/static/music/babymetal04/li_su-metal.jpg'
+    context:
+    - media:
+        year: 2013
+        id: nataliemuijimedamezettai
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: pp.babymetal04
+
+- webimage:
+    domain: natalie.mu
+    page: pp.babymetal04
+    id: yoyuyoppeli
+    label: ゆよゆっぺ
+    published-date: 2013-01-09
+    url: 'https://ogre.natalie.mu/media/pp/static/music/babymetal04/li_yuyoyuppe.jpg'
+    context:
+    - media:
+        year: 2013
+        id: nataliemuijimedamezettai
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: pp.babymetal04
+
+- webimage:
+    domain: natalie.mu
+    page: pp.babymetal04
+    id: yuili
+    label: YUIMETAL
+    published-date: 2013-01-09
+    url: 'https://ogre.natalie.mu/media/pp/static/music/babymetal04/li_yuimetal.jpg'
+    context:
+    - media:
+        year: 2013
+        id: nataliemuijimedamezettai
+    part-of:
+      webpage:
+        domain: natalie.mu
+        page: pp.babymetal04
+
+- webpage:
+    domain: natalie.mu
+    page: pp.babymetal04
+    label: Interview
+    published-date: 2013-01-09
+    url: 'https://natalie.mu/music/pp/babymetal04'
+    image:
+    - 01
+    - 02
+    - 03
+    - 04
+    - 05
+    - 06
+    - header
+    - suli
+    - yuili
+    - moali
+    - narasakili
+    - yoyuyoppeli
+    - kobali
+    part-of:
+      media:
+        year: 2013
+        id: nataliemuijimedamezettai
+

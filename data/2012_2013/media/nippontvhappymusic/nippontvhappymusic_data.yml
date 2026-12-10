@@ -1,0 +1,61 @@
+- display:
+    media:
+      year: 2013
+      id: nippontvhappymusic
+    blocks:
+    - basicblock:
+        id: main
+        label: main
+        sections:
+        - basicsection:
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - postximage:
+                    post: 287071449552932864
+                    image: A_vh9mBCUAAeZS-
+    part-of:
+      media:
+        year: 2013
+        id: nippontvhappymusic
+
+- postx:
+    id: 287071449552932864
+    account: BABYMETAL_JAPAN
+    label: Announcement
+    published-date: 2013-01-04
+    text: |-
+      本日1月4日（金）深夜25:33～26:28放送の日本テレビ「ハッピーMusic」にBABYMETALが出演DEATH！！通常より放送時間が変更になったみたいなので要チェック！！→ http://t.co/4LQ6MOn3
+    translation: |-
+      BABYMETAL will appear on Nippon TV's "Happy Music" airing late tonight, Friday, January 4th from 25:33 to 26:28 (1:33 AM – 2:28 AM) DEATH!! It looks like the broadcast time has changed from its usual slot, so be sure to check it out!! → http://t.co/4LQ6MOn3
+    image:
+    - A_vh9mBCUAAeZS-
+    part-of:
+      media:
+        year: 2013
+        id: nippontvhappymusic
+
+- postximage:
+    post: 287071449552932864
+    id: A_vh9mBCUAAeZS-
+    index: 1
+    label: On set
+    context:
+    - media:
+        year: 2013
+        id: nippontvhappymusic
+    part-of:
+      postx: 287071449552932864
+
+- update:
+    media:
+      year: 2013
+      id: nippontvhappymusic
+    date: 2026-12-09
+    text:
+    - Added the images from the show
+    part-of:
+      media:
+        year: 2013
+        id: nippontvhappymusic
+

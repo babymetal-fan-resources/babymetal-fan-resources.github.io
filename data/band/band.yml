@@ -18,6 +18,20 @@
         domain: babymetal.jp
         page: news.4709
 
+- postx:
+    id: 285981899590094849
+    account: BABYMETAL_JAPAN
+    label: Happy New Year
+    published-date: 2013-01-01
+    text: |-
+      HAPPY NEW YEAR！！2013年はヘビじゃなくてキツネだお！！そしてワンチャン！！2月1日（金）ZEPP TOKYOのぴあプレリザーブ受付が1月3日（木）昼12時からはっじまっるよ〜！！ http://t.co/eIxM4Gl7
+    translation: |-
+      HAPPY NEW YEAR!! 2013 is not the year of the snake, it's the year of the fox!! And one more chance!! Ticket Pia pre-reserve applications for ZEPP TOKYO on Friday, February 1st start on Thursday, January 3rd at 12:00 PM!! http://t.co/eIxM4Gl7
+    image:
+    - A_gDBcHCUAAYQIN
+    part-of:
+      group: band
+
 - postximage:
     post: 259241931786305536
     id: A5kDKddCQAAF22a
@@ -25,6 +39,14 @@
     label: Artist visual
     part-of:
       postx: 259241931786305536
+
+- postximage:
+    post: 285981899590094849
+    id: A_gDBcHCUAAYQIN
+    index: 1
+    label: Happy New Year
+    part-of:
+      postx: 285981899590094849
 
 - webpage:
     domain: babymetal.jp

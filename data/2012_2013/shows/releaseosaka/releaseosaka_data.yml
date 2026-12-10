@@ -1,3 +1,68 @@
+- display:
+    show:
+      year: 2013
+      id: releaseosaka
+    blocks:
+    - basicblock:
+        id: main
+        label: main
+        sections:
+        - basicsection:
+            label: At the show
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - postximage:
+                    post: 290704265096347648
+                    image: BAjJ_ShCQAAcI1w
+        - basicsection:
+            label: At the event
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - postximage:
+                    post: 290375722411909122
+                    image: BAefLlpCYAAdbMq
+                - postximage:
+                    post: 290803098564321280
+                    image: BAkj4J4CYAAl3fk
+    part-of:
+      show:
+        year: 2013
+        id: releaseosaka
+
+- postx:
+    id: 290375722411909122
+    account: BABYMETAL_JAPAN
+    label: Tomorrow
+    published-date: 2013-01-13
+    text: |-
+      明日14日（月･祝）は久しぶりの大阪ライブ！！成人式の後はベビメタでモッシュッシュ！！本日13日（日）まで対象CD店で入場券を配布中！！まだ間に合うかも！？お問い合わせは各CD店へ！！詳しくは→ http://t.co/zkyYEhor
+    translation: |-
+      Tomorrow, Monday the 14th (National Holiday), is our first Osaka live show in a long time!! After the Coming of Age Ceremony, let's mosh'sh with BABYMETAL!! Admission tickets are being distributed at participating CD stores until today, Sunday the 13th!! You might still make it in time!? Please contact each CD store for inquiries!! Details → http://t.co/zkyYEhor
+    image:
+    - BAefLlpCYAAdbMq
+    part-of:
+      show:
+        year: 2013
+        id: releaseosaka
+
+- postx:
+    id: 290704265096347648
+    account: BABYMETAL_JAPAN
+    label: Part 1 done
+    published-date: 2013-01-14
+    text: |-
+      BABYMETAL in 大阪ライブ！！第一部終了DEATH！！激アツな盛り上がりで皆さん汗ダクだと思うので風邪ひかない様に気を付けて下さい！！第二部も間も無くスタートDEATH！！
+    translation: |-
+      BABYMETAL in Osaka live!! Part 1 has ended DEATH!! Since the excitement was super intense and everyone must be drenched in sweat, please be careful not to catch a cold!! Part 2 will also start shortly DEATH!!
+    image:
+    - BAjJ_ShCQAAcI1w
+    part-of:
+      show:
+        year: 2013
+        id: releaseosaka
+
 - postx:
     id: 290803098564321280
     account: BABYMETAL_JAPAN
@@ -18,15 +83,53 @@
         id: releaseosaka
 
 - postximage:
-    post: 290803098564321280
-    id: BAkj4J4CYAAl3fk
+    post: 290375722411909122
+    id: BAefLlpCYAAdbMq
     index: 1
-    label: Poster
-    local-copy: true
+    label: In store
     context:
     - show:
         year: 2013
         id: releaseosaka
     part-of:
+      postx: 290375722411909122
+
+- postximage:
+    post: 290704265096347648
+    id: BAjJ_ShCQAAcI1w
+    index: 1
+    label: Backstage
+    context:
+    - show:
+        year: 2013
+        id: releaseosaka
+    part-of:
+      postx: 290704265096347648
+
+- postximage:
+    post: 290803098564321280
+    id: BAkj4J4CYAAl3fk
+    index: 1
+    label: Signed poster
+    info: Tower Records Umeda NU Chayamachi
+    local-copy: true
+    context:
+    - show:
+        year: 2013
+        id: releaseosaka
+    - album: ijimedamezettai
+    part-of:
       postx: 290803098564321280
+
+- update:
+    show:
+      year: 2013
+      id: releaseosaka
+    date: 2026-12-09
+    text:
+    - Added the images from the show
+    part-of:
+      show:
+        year: 2013
+        id: releaseosaka
 

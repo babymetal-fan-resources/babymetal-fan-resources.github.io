@@ -1,9 +1,9 @@
 event:
   id: worldreformationsquad
   cover-image:
-    localimage:
-      event: siteimages
-      id: kitsune_cover
+    postfacebookimage:
+      post: 467012286679376
+      image: 467012286679376
   label: 「世直し隊」任命式記者発表会
   date: 2013-01-09
   part-of:

@@ -17,6 +17,30 @@
     part-of:
       postfacebook: 434118539968751
 
+- postx:
+    id: 289703401305026560
+    account: toysfactory
+    label: Guitar display
+    published-date: 2013-01-11
+    text: |-
+      【BABYMETAL】\ メタルレジスタンス大阪篇/ ディスクピア日本橋店ではMOAMETAL使用のギターも展示中DEATH!! #babymetal
+    translation: |-
+      [BABYMETAL] \Metal Resistance Osaka Chapter/ At Disc Pier Nipponbashi, the guitar used by MOAMETAL is also on display DEATH!! #babymetal
+    image:
+    - BAU7tWVCMAAgm-U
+    part-of:
+      song: ijimedamezettai
+
+- postximage:
+    post: 289703401305026560
+    id: BAU7tWVCMAAgm-U
+    index: 1
+    label: Guitar display
+    context:
+    - song: ijimedamezettai
+    part-of:
+      postx: 289703401305026560
+
 - youtubevideo:
     id: nDqaTXqCN-Q
     label: Official Music Video

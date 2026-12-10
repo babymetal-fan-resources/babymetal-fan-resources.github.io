@@ -1,0 +1,40 @@
+- webimage:
+    domain: barks.jp
+    page: 688200
+    id: 01
+    label: On stage
+    published-date: 2012-01-10
+    url: 'https://new-img.barks.jp/image/review/1000086329/news_photo1.jpg'
+    context:
+    - event: worldreformationsquad
+    part-of:
+      webpage:
+        domain: barks.jp
+        page: 688200
+
+- webimage:
+    domain: barks.jp
+    page: 688200
+    id: 02
+    label: On stage
+    published-date: 2012-01-10
+    url: 'https://new-img.barks.jp/image/review/1000086329/news_photo2.jpg'
+    context:
+    - event: worldreformationsquad
+    part-of:
+      webpage:
+        domain: barks.jp
+        page: 688200
+
+- webpage:
+    domain: barks.jp
+    page: 688200
+    label: Event report
+    published-date: 2013-01-10
+    url: 'https://barks.jp/news/688200/'
+    image:
+    - 01
+    - 02
+    part-of:
+      event: worldreformationsquad
+
