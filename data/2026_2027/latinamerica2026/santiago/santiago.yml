@@ -9,5 +9,11 @@ show:
   date: 2026-12-03
   tour: latinamerica2026
   venue: Movistar Arena, Santiago, Chile
+  setlistfm: 'https://www.setlist.fm/setlist/babymetal/2026/santander-arena-santiago-chile-3b769868.html'
   part-of:
     tour: latinamerica2026
+  multimedia:
+    main:
+      postinstagramimage:
+        post: DgkgSXiJaan
+        image: 1

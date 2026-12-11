@@ -1,0 +1,13 @@
+multimedia-event:
+  id: sunsetkisslivev
+  cover-image:
+    localimage:
+      multimedia-event: sunsetkisslivev
+      id: cover
+  youtubevideo: KnwVlxHnmAc
+  parent:
+    song: sunsetkiss
+  categories:
+  - video
+  part-of:
+    song: sunsetkiss

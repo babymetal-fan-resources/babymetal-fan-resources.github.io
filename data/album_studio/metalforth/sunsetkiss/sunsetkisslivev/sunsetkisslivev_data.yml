@@ -1,0 +1,9 @@
+localimage:
+  multimedia-event: sunsetkisslivev
+  id: cover
+  label: Cover
+  published-date: 2026-12-08
+  source:
+    description: YouTube video
+  part-of:
+    multimedia-event: sunsetkisslivev

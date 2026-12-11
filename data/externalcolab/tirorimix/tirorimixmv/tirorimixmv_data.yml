@@ -1,0 +1,9 @@
+localimage:
+  multimedia-event: tirorimixmv
+  id: covermv
+  label: Cover
+  published-date: 2026-12-11
+  source:
+    description: YouTube video
+  part-of:
+    multimedia-event: tirorimixmv

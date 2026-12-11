@@ -1,0 +1,13 @@
+multimedia-event:
+  id: tirorimixmv
+  cover-image:
+    localimage:
+      multimedia-event: tirorimixmv
+      id: covermv
+  youtubevideo: OkpKkRuGopo
+  parent:
+    song: tirorimix
+  categories:
+  - video
+  part-of:
+    song: tirorimix

@@ -1,0 +1,48 @@
+- display:
+    song: tirorimix
+    blocks:
+    - basicblock:
+        id: main
+        label: main
+        sections:
+        - basicsection:
+            subsections:
+            - textsubsection:
+                lines:
+                - line:
+                  - text: ティロリミックス (Tirori Mix) is an annual music and animation project by McDonald's Japan.
+                - line:
+                  - text: 'For 2026, the 4 mashup songs are:'
+                  - list:
+                      lines:
+                      - line:
+                        - text: FRUITS ZIPPER『わたしの一番かわいいところ』(Watashi no Ichiban Kawaii Tokoro)
+                      - line:
+                        - text: BABYMETAL『メギツネ』(Megitsune)
+                      - line:
+                        - text: ピノキオピー feat. 初音ミク『神っぽいな』(PinocchioP feat. Hatsune Miku "God-ish")
+                      - line:
+                        - text: みきとP feat. 清春『ロキ』(mikitoP feat. Kiyoharu "Roki")
+            - multimediasubsection:
+                multimedia:
+                - youtubevideo: OkpKkRuGopo
+    part-of:
+      song: tirorimix
+
+- update:
+    song: tirorimix
+    date: 2026-12-11
+    text:
+    - Added the song
+    part-of:
+      song: tirorimix
+
+- youtubevideo:
+    id: OkpKkRuGopo
+    label: Music Video
+    published-date: 2026-12-11
+    context:
+    - song: tirorimix
+    part-of:
+      song: tirorimix
+

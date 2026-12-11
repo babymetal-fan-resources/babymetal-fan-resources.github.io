@@ -1,0 +1,16 @@
+song:
+  id: tirorimix
+  cover-image:
+    localimage:
+      multimedia-event: tirorimixmv
+      id: covermv
+  fullname: ティロリミックス
+  fullname-en: FRUITS ZIPPER×BABYMETAL×初音ミク×清春
+  release-date: 2026-12-11
+  description:
+  - Mashup of 4 songs, created as a music and animation project by McDonalds Japan
+  part-of:
+    group: externalcolab
+  multimedia:
+    main:
+      youtubevideo: OkpKkRuGopo

@@ -52,6 +52,9 @@ contentpage:
     - show:
         year: 2026
         id: mexico
+    - song: tirorimix
+    - multimedia-event: tirorimixmv
+    - multimedia-event: sunsetkisslivev
     - show:
         year: 2026
         id: lima

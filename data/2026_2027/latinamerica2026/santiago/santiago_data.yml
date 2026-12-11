@@ -1,0 +1,360 @@
+- display:
+    show:
+      year: 2026
+      id: santiago
+    blocks:
+    - basicblock:
+        id: main
+        label: main
+        sections:
+        - basicsection:
+            label: At the show
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - postinstagramimage:
+                    post: DgkgSXiJaan
+                    image: 1
+            - multimediasubsection:
+                multimedia:
+                - postximage:
+                    post: 2129223657100861947
+                    image: HYyBJPVWkAA6TB4
+                - postximage:
+                    post: 2129223657100861947
+                    image: HYyBMShWMAAKHf0
+            - multimediasubsection:
+                multimedia:
+                - postinstagramimage:
+                    post: DgkgSXiJaan
+                    image: 4
+                - postinstagramimage:
+                    post: DgkgSXiJaan
+                    image: 5
+            - multimediasubsection:
+                multimedia:
+                - postinstagramimage:
+                    post: DgkgSXiJaan
+                    image: 3
+            - multimediasubsection:
+                multimedia:
+                - postinstagramimage:
+                    post: DgkgSXiJaan
+                    image: 2
+            - multimediasubsection:
+                multimedia:
+                - postinstagramimage:
+                    post: DgnQJBpnKCH
+                    image: 1
+                - postinstagramimage:
+                    post: DgnQJBpnKCH
+                    image: 2
+                - postinstagramvideo:
+                    post: DgnQJBpnKCH
+                    video: 3
+                - postinstagramvideo:
+                    post: DgnQJBpnKCH
+                    video: 4
+            - multimediasubsection:
+                multimedia:
+                - postinstagramimage:
+                    post: DgnQJBpnKCH
+                    image: 5
+            - multimediasubsection:
+                multimedia:
+                - postximage:
+                    post: 2129223657100861947
+                    image: HYyBRDeXMAAWs4P
+    - basicblock:
+        id: merch
+        label: Merch
+        sections:
+        - basicsection:
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - postximage:
+                    post: 2128280737204080798
+                    image: HYkr-u3XcAArJj8
+                - postximage:
+                    post: 2128280737204080798
+                    image: HYksAOMWAAAnV5g
+    part-of:
+      show:
+        year: 2026
+        id: santiago
+
+- postinstagram:
+    id: DgkgSXiJaan
+    account: babymetal_official
+    label: Thank you
+    published-date: 2026-12-05
+    text: |-
+      Thank you for coming to BABYMETAL WORLD TOUR 2026 LATIN AMERICA in Santiago, Chile🇨🇱🌶️
+      #BABYMETAL #CHILE
+      📸@santanderarena @chargolaprod @el.eme
+    image:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    part-of:
+      show:
+        year: 2026
+        id: santiago
+
+- postinstagram:
+    id: DgnQJBpnKCH
+    account: ignacia.fdez
+    label: Thank you BABYMETAL
+    published-date: 2026-12-06
+    text: |-
+      With the lovely @babymetal_official ! It was a pleasure sharing the stage at your show and getting to spend some time together with these lovely ladies 🫶
+       Thank you for the warm welcome. Much respect! ❤️
+      
+      📸 @shicolugo
+      
+      #BABYMETAL #DECESSUS
+    image:
+    - 1
+    - 2
+    - 5
+    video:
+    - 3
+    - 4
+    part-of:
+      show:
+        year: 2026
+        id: santiago
+
+- postinstagramimage:
+    post: DgkgSXiJaan
+    id: 1
+    label: On stage
+    context:
+    - show:
+        year: 2026
+        id: santiago
+    - song: babymetaldeath
+    part-of:
+      postinstagram: DgkgSXiJaan
+
+- postinstagramimage:
+    post: DgkgSXiJaan
+    id: 2
+    label: On stage
+    info: SU-METAL
+    context:
+    - show:
+        year: 2026
+        id: santiago
+    - song: megitsune
+    part-of:
+      postinstagram: DgkgSXiJaan
+
+- postinstagramimage:
+    post: DgkgSXiJaan
+    id: 3
+    label: On stage
+    info: MOAMETAL
+    context:
+    - show:
+        year: 2026
+        id: santiago
+    part-of:
+      postinstagram: DgkgSXiJaan
+
+- postinstagramimage:
+    post: DgkgSXiJaan
+    id: 4
+    label: On stage
+    info: MOMOMETAL
+    context:
+    - show:
+        year: 2026
+        id: santiago
+    - song: frommetou
+    part-of:
+      postinstagram: DgkgSXiJaan
+
+- postinstagramimage:
+    post: DgkgSXiJaan
+    id: 5
+    label: On stage
+    info: MOMOMETAL
+    context:
+    - show:
+        year: 2026
+        id: santiago
+    part-of:
+      postinstagram: DgkgSXiJaan
+
+- postinstagramimage:
+    post: DgnQJBpnKCH
+    id: 1
+    label: Backstage
+    info: Ignacia Fernández (Decessus), BABYMETAL
+    context:
+    - show:
+        year: 2026
+        id: santiago
+    part-of:
+      postinstagram: DgnQJBpnKCH
+
+- postinstagramimage:
+    post: DgnQJBpnKCH
+    id: 2
+    label: Backstage
+    info: Ignacia Fernández (Decessus), BABYMETAL
+    context:
+    - show:
+        year: 2026
+        id: santiago
+    part-of:
+      postinstagram: DgnQJBpnKCH
+
+- postinstagramimage:
+    post: DgnQJBpnKCH
+    id: 5
+    label: Backstage
+    info: Kami Band, Decessus
+    context:
+    - show:
+        year: 2026
+        id: santiago
+    part-of:
+      postinstagram: DgnQJBpnKCH
+
+- postinstagramvideo:
+    post: DgnQJBpnKCH
+    id: 3
+    label: Backstage
+    info: Ignacia Fernández (Decessus), BABYMETAL
+    context:
+    - show:
+        year: 2026
+        id: santiago
+    part-of:
+      postinstagram: DgnQJBpnKCH
+
+- postinstagramvideo:
+    post: DgnQJBpnKCH
+    id: 4
+    label: Backstage
+    info: Ignacia Fernández (Decessus), BABYMETAL
+    context:
+    - show:
+        year: 2026
+        id: santiago
+    part-of:
+      postinstagram: DgnQJBpnKCH
+
+- postx:
+    id: 2128280737204080798
+    account: BABYMETAL_JAPAN
+    label: Merch announcement
+    published-date: 2026-12-03
+    text: |-
+      "BABYMETAL WORLD TOUR 2026 LATIN AMERICA IN Santiago" Merchandise Announcement🪩
+      https://babymetal.com/2026SantiagoMerch/
+      #BABYMETAL
+    image:
+    - HYkr-u3XcAArJj8
+    - HYksAOMWAAAnV5g
+    part-of:
+      show:
+        year: 2026
+        id: santiago
+
+- postx:
+    id: 2129223657100861947
+    account: BABYMETAL_JAPAN
+    label: Thank you
+    published-date: 2026-12-05
+    text: |-
+      Thank you for coming to BABYMETAL WORLD TOUR 2026 LATIN AMERICA in Santiago, Chile🇨🇱🌶️
+      #BABYMETAL #CHILE
+    image:
+    - HYyBJPVWkAA6TB4
+    - HYyBMShWMAAKHf0
+    - HYyBRDeXMAAWs4P
+    part-of:
+      show:
+        year: 2026
+        id: santiago
+
+- postximage:
+    post: 2128280737204080798
+    id: HYkr-u3XcAArJj8
+    index: 1
+    label: Merch
+    info: t-shirts, hoodie
+    context:
+    - show:
+        year: 2026
+        id: santiago
+    part-of:
+      postx: 2128280737204080798
+
+- postximage:
+    post: 2128280737204080798
+    id: HYksAOMWAAAnV5g
+    index: 2
+    label: Merch
+    info: jersey, cap, bag
+    context:
+    - show:
+        year: 2026
+        id: santiago
+    part-of:
+      postx: 2128280737204080798
+
+- postximage:
+    post: 2129223657100861947
+    id: HYyBJPVWkAA6TB4
+    index: 1
+    label: Crowd
+    context:
+    - show:
+        year: 2026
+        id: santiago
+    part-of:
+      postx: 2129223657100861947
+
+- postximage:
+    post: 2129223657100861947
+    id: HYyBMShWMAAKHf0
+    index: 2
+    label: Venue
+    context:
+    - show:
+        year: 2026
+        id: santiago
+    part-of:
+      postx: 2129223657100861947
+
+- postximage:
+    post: 2129223657100861947
+    id: HYyBRDeXMAAWs4P
+    index: 3
+    label: Backstage
+    context:
+    - show:
+        year: 2026
+        id: santiago
+    part-of:
+      postx: 2129223657100861947
+
+- update:
+    show:
+      year: 2026
+      id: santiago
+    date: 2026-12-11
+    text:
+    - Added the images and videos from the show
+    part-of:
+      show:
+        year: 2026
+        id: santiago
+

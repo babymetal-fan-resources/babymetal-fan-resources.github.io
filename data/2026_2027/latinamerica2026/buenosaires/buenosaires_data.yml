@@ -13,6 +13,9 @@
             - multimediasubsection:
                 multimedia:
                 - postinstagramvideo:
+                    post: DgeBAImSi4s
+                    video: 1
+                - postinstagramvideo:
                     post: DgcnBCepVgm
                     video: 1
                 - postinstagramvideo:
@@ -42,9 +45,17 @@
                     image: HYgjWyeXYAAGZpv
             - multimediasubsection:
                 multimedia:
+                - postinstagramimage:
+                    post: DgdJNWsocCU
+                    image: 1
+            - multimediasubsection:
+                multimedia:
                 - postximage:
                     post: 2128079075923108178
                     image: HYgjQrgWAAAMFx2
+                - postinstagramimage:
+                    post: Dgdhq1gPgek
+                    image: 1
     - basicblock:
         id: merch
         label: Merch
@@ -123,6 +134,53 @@
         year: 2026
         id: buenosaires
 
+- postinstagram:
+    id: DgdJNWsocCU
+    account: rodrigo.demiguel
+    label: Thank you BABYMETAL
+    published-date: 2026-12-02
+    text: |-
+      Arigato @babymetal_official 🖤
+    image:
+    - 1
+    part-of:
+      show:
+        year: 2026
+        id: buenosaires
+
+- postinstagram:
+    id: Dgdhq1gPgek
+    account: umargentina
+    label: We love you
+    published-date: 2026-12-02
+    text: |-
+      No les podemos explicar lo que las queremos @babymetal_official 💖🧉✨
+      Vuelvan rápido que ya las extraño.
+    translation: |-
+      We can't explain how much we love you @babymetal_official 💖🧉✨
+      Come back soon because I already miss you.
+    image:
+    - 1
+    part-of:
+      show:
+        year: 2026
+        id: buenosaires
+
+- postinstagram:
+    id: DgeBAImSi4s
+    account: babymetal_official
+    label: Recap movie
+    published-date: 2026-12-03
+    text: |-
+      BABYMETAL WORLD TOUR 2026 LATIN AMERICA in Buenos Aires, Argentine🇦🇷⚡️RECAP MOVIE⚡️
+      #BABYMETAL
+    video:
+    - 1
+    part-of:
+      postinstagramvideo:
+        post: DgeBAImSi4s
+        video: 1
+
 - postinstagramimage:
     post: DgcYs0lpYBa
     id: 3
@@ -159,6 +217,29 @@
     part-of:
       postinstagram: DgcYs0lpYBa
 
+- postinstagramimage:
+    post: DgdJNWsocCU
+    id: 1
+    label: Backstage
+    info: Daniela Milagros, BABYMETAL, Rodrigo de Miguel
+    context:
+    - show:
+        year: 2026
+        id: buenosaires
+    part-of:
+      postinstagram: DgdJNWsocCU
+
+- postinstagramimage:
+    post: Dgdhq1gPgek
+    id: 1
+    label: Backstage
+    context:
+    - show:
+        year: 2026
+        id: buenosaires
+    part-of:
+      postinstagram: Dgdhq1gPgek
+
 - postinstagramvideo:
     post: Dgc6jRFB2Sl
     id: 1
@@ -183,6 +264,20 @@
     - song: ratatata
     part-of:
       postinstagram: DgcnBCepVgm
+
+- postinstagramvideo:
+    post: DgeBAImSi4s
+    id: 1
+    label: Recap movie
+    context:
+    - show:
+        year: 2026
+        id: buenosaires
+    - song: ratatata
+    part-of:
+      show:
+        year: 2026
+        id: buenosaires
 
 - postx:
     id: 2127232669096505555

@@ -12,6 +12,46 @@
         year: 2026
         id: mexico
 
+- postx:
+    id: 2129109291395350926
+    account: BABYMETAL_JAPAN
+    label: Lineup update
+    published-date: 2026-12-05
+    text: |-
+      🇲🇽Mexico🇲🇽  
+      
+      BABYMETAL’s final show of the year is our special stadium show in Mexico City with special guests
+      @iprevailband and AMIRA🔥
+      
+      Sadly Bilmuri could not join due to logistical issues coming form New Zealand.  
+      
+      Remains tickets are available now!
+      https://funticket.mx/evento/bby-mtal-cdmx/
+    image:
+    - HYwdh43bYAABZQd
+    part-of:
+      show:
+        year: 2026
+        id: mexico
+
+- postx:
+    id: 2131230472374243831
+    account: BABYMETAL_JAPAN
+    label: Merch announcement
+    published-date: 2026-12-11
+    text: |-
+      "BABYMETAL WORLD TOUR 2026 LATIN AMERICA in Mexico City" Merchandise Announcement🪩 
+      https://babymetal.com/2026MexicoMerch/
+      #BABYMETAL
+    image:
+    - HZOmoxMXQAAx3rq
+    - HZOmp7zXwAAynWK
+    - HZOmroXXQAAtmdN
+    part-of:
+      show:
+        year: 2026
+        id: mexico
+
 - postximage:
     post: 2092265753932374206
     id: HQiWpnhbMAAcjqa
@@ -23,4 +63,56 @@
         id: mexico
     part-of:
       postx: 2092265753932374206
+
+- postximage:
+    post: 2129109291395350926
+    id: HYwdh43bYAABZQd
+    index: 1
+    label: Poster
+    local-copy: true
+    context:
+    - show:
+        year: 2026
+        id: mexico
+    part-of:
+      postx: 2129109291395350926
+
+- postximage:
+    post: 2131230472374243831
+    id: HZOmoxMXQAAx3rq
+    index: 1
+    label: Merch
+    info: t-shirt, poster, mask
+    context:
+    - show:
+        year: 2026
+        id: mexico
+    part-of:
+      postx: 2131230472374243831
+
+- postximage:
+    post: 2131230472374243831
+    id: HZOmp7zXwAAynWK
+    index: 2
+    label: Merch
+    info: t-shirts, hoodie
+    context:
+    - show:
+        year: 2026
+        id: mexico
+    part-of:
+      postx: 2131230472374243831
+
+- postximage:
+    post: 2131230472374243831
+    id: HZOmroXXQAAtmdN
+    index: 3
+    label: Merch
+    info: jersey, cap, bag
+    context:
+    - show:
+        year: 2026
+        id: mexico
+    part-of:
+      postx: 2131230472374243831
 

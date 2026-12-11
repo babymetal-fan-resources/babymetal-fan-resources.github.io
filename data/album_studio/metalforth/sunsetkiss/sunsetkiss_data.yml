@@ -242,10 +242,28 @@
     part-of:
       song: sunsetkiss
 
+- update:
+    song: sunsetkiss
+    date: 2026-12-11
+    text:
+    - Added the live video
+    part-of:
+      song: sunsetkiss
+
 - youtubeshort:
     id: WLNEZAbdIFk
     label: Teaser
     published-date: 2025-10-29
+    context:
+    - song: sunsetkiss
+    part-of:
+      song: sunsetkiss
+
+- youtubevideo:
+    id: PtH_-tvYCRU
+    label: Guitars playthrough
+    info: Tim Henson, Scott LePage
+    published-date: 2026-12-10
     context:
     - song: sunsetkiss
     part-of:

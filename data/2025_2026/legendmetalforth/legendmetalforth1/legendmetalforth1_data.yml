@@ -1,3 +1,36 @@
+- postinstagram:
+    id: DgtEv5aSyWH
+    account: babymetal_official
+    label: Sunset Kiss Live Video
+    published-date: 2026-12-08
+    text: |-
+      Let the sunset shine a little brighter 🌅
+      
+      Watch the full performance of “Sunset Kiss feat. @polyphia (Live From Saitama Super Arena)"
+      
+      2026.12.23(水)発売
+      Blu-ray & DVD『LEGEND - METAL FORTH』から「Sunset Kiss」フル公開DEATH🦊
+    video:
+    - 1
+    part-of:
+      postinstagramvideo:
+        post: DgtEv5aSyWH
+        video: 1
+
+- postinstagramvideo:
+    post: DgtEv5aSyWH
+    id: 1
+    label: Live Video
+    context:
+    - show:
+        year: 2026
+        id: legendmetalforth1
+    - song: sunsetkiss
+    part-of:
+      show:
+        year: 2026
+        id: legendmetalforth1
+
 - postx:
     id: 2009957158784557347
     account: BABYMETAL_JAPAN
@@ -147,6 +180,20 @@
     label: Bonuses
     part-of:
       postx: 2107037077619810745
+
+- youtubevideo:
+    id: KnwVlxHnmAc
+    label: LIVE FROM SAITAMA SUPER ARENA
+    published-date: 2026-12-08
+    context:
+    - show:
+        year: 2026
+        id: legendmetalforth1
+    - song: sunsetkiss
+    part-of:
+      show:
+        year: 2026
+        id: legendmetalforth1
 
 - youtubevideo:
     id: vhW-ALqybeM

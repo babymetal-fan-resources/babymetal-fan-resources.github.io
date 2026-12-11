@@ -1,3 +1,69 @@
+- display:
+    show:
+      year: 2026
+      id: lima
+    blocks:
+    - basicblock:
+        id: main
+        label: main
+        sections:
+        - basicsection:
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - postinstagramvideo:
+                    post: Dgt6I7TSNNw
+                    video: 1
+                - postinstagramvideo:
+                    post: DgqzHOTz8Fa
+                    video: 1
+                - postinstagramvideo:
+                    post: DgrTDkNx3js
+                    video: 1
+            - multimediasubsection:
+                label: Images
+                multimedia:
+                - postinstagramimage:
+                    post: Dgry_Z9JSt1
+                    image: 2
+                - postximage:
+                    post: 2130248011502546950
+                    image: HZAo13dWEAASAmD
+            - multimediasubsection:
+                multimedia:
+                - postximage:
+                    post: 2130248011502546950
+                    image: HZAowcbWcAAvgYD
+    - basicblock:
+        id: before
+        label: Before the event
+        sections:
+        - basicsection:
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - postinstagramvideo:
+                    post: DgNUdAJhugs
+                    video: 1
+    - basicblock:
+        id: merch
+        label: Merch
+        sections:
+        - basicsection:
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - postximage:
+                    post: 2129709650505306252
+                    image: HY4_m2rXQAEOReJ
+                - postximage:
+                    post: 2129709650505306252
+                    image: HY4_n2YXsAIA8u7
+    part-of:
+      show:
+        year: 2026
+        id: lima
+
 - postinstagram:
     id: DgNUdAJhugs
     account: elcomercio
@@ -18,6 +84,92 @@
         year: 2026
         id: lima
 
+- postinstagram:
+    id: DgqzHOTz8Fa
+    account: masterliveperu
+    label: Fans
+    published-date: 2026-12-08
+    text: |-
+      ¡El metal japonés toma Lima! 🔥
+      
+      Los fans de BABYMETAL ya ingresan para vivir una noche de riffs, energía y mucho poder. 🤘🏻⚡
+    translation: |-
+      Japanese metal takes over Lima! 🔥
+      
+      BABYMETAL fans are already heading in to experience a night of riffs, energy, and pure power. 🤘🏻⚡
+    video:
+    - 1
+    part-of:
+      show:
+        year: 2026
+        id: lima
+
+- postinstagram:
+    id: DgrTDkNx3js
+    account: masterliveperu
+    label: Fans`
+    published-date: 2026-12-08
+    text: |-
+      ¡Los fans de BABYMETAL se pusieron a prueba! 🤘🔥 Desde contarnos su propio headbanger hasta demostrar sus mejores movimientos y contarnos qué canción esperan con más ganas. ¿Están listos para descubrir sus respuestas? 👀
+    translation: |-
+      BABYMETAL fans were put to the test! 🤘🔥 From showing us their own headbanger to busting out their best moves and telling us which song they're most excited for. Are you ready to find out their answers? 👀
+    video:
+    - 1
+    part-of:
+      show:
+        year: 2026
+        id: lima
+
+- postinstagram:
+    id: Dgry_Z9JSt1
+    account: babymetal_official
+    label: Thank you
+    published-date: 2026-12-08
+    text: |-
+      Thank you for coming to BABYMETAL WORLD TOUR 2026 LATIN AMERICA in Lima, Peru 🇵🇪🦙
+      #BABYMETAL #PERU
+    image:
+    - 2
+    part-of:
+      show:
+        year: 2026
+        id: lima
+    reference:
+    - postximage:
+        post: 2130248011502546950
+        image: HZAowcbWcAAvgYD
+    - postximage:
+        post: 2130248011502546950
+        image: HZAo13dWEAASAmD
+
+- postinstagram:
+    id: Dgt6I7TSNNw
+    account: babymetal_official
+    label: Recap movie
+    published-date: 2026-12-09
+    text: |-
+      BABYMETAL WORLD TOUR 2026 LATIN AMERICA in Lima, Peru🇵🇪⚡️RECAP MOVIE⚡️
+      #BABYMETAL
+      📸 @egosummario
+    video:
+    - 1
+    part-of:
+      postinstagramvideo:
+        post: Dgt6I7TSNNw
+        video: 1
+
+- postinstagramimage:
+    post: Dgry_Z9JSt1
+    id: 2
+    label: On stage
+    info: wee aaaa !!!
+    context:
+    - show:
+        year: 2026
+        id: lima
+    part-of:
+      postinstagram: Dgry_Z9JSt1
+
 - postinstagramvideo:
     post: DgNUdAJhugs
     id: 1
@@ -28,4 +180,135 @@
         id: lima
     part-of:
       postinstagram: DgNUdAJhugs
+
+- postinstagramvideo:
+    post: DgqzHOTz8Fa
+    id: 1
+    label: Fans
+    context:
+    - show:
+        year: 2026
+        id: lima
+    part-of:
+      postinstagram: DgqzHOTz8Fa
+
+- postinstagramvideo:
+    post: DgrTDkNx3js
+    id: 1
+    label: Fans
+    context:
+    - show:
+        year: 2026
+        id: lima
+    part-of:
+      postinstagram: DgrTDkNx3js
+
+- postinstagramvideo:
+    post: Dgt6I7TSNNw
+    id: 1
+    label: Recap movie
+    context:
+    - show:
+        year: 2026
+        id: lima
+    - song: ratatata
+    part-of:
+      show:
+        year: 2026
+        id: lima
+
+- postx:
+    id: 2129709650505306252
+    account: BABYMETAL_JAPAN
+    label: Merch announcement
+    published-date: 2026-12-06
+    text: |-
+      "BABYMETAL WORLD TOUR 2026 LATIN AMERICA in Lima" Merchandise Announcement🪩
+      https://babymetal.com/2026LimaMerch/
+      #BABYMETAL
+    image:
+    - HY4_m2rXQAEOReJ
+    - HY4_n2YXsAIA8u7
+    part-of:
+      show:
+        year: 2026
+        id: lima
+
+- postx:
+    id: 2130248011502546950
+    account: BABYMETAL_JAPAN
+    label: Thank you
+    published-date: 2026-12-08
+    text: |-
+      Thank you for coming to BABYMETAL WORLD TOUR 2026 LATIN AMERICA in Lima, Peru 🇵🇪🦙
+      #BABYMETAL #PERU
+    image:
+    - HZAo13dWEAASAmD
+    - HZAowcbWcAAvgYD
+    part-of:
+      show:
+        year: 2026
+        id: lima
+
+- postximage:
+    post: 2129709650505306252
+    id: HY4_m2rXQAEOReJ
+    index: 1
+    label: Merch
+    info: t-shirts, hoodie
+    context:
+    - show:
+        year: 2026
+        id: lima
+    part-of:
+      postx: 2129709650505306252
+
+- postximage:
+    post: 2129709650505306252
+    id: HY4_n2YXsAIA8u7
+    index: 2
+    label: Merch
+    info: jersey, cap, bag
+    context:
+    - show:
+        year: 2026
+        id: lima
+    part-of:
+      postx: 2129709650505306252
+
+- postximage:
+    post: 2130248011502546950
+    id: HZAo13dWEAASAmD
+    index: 2
+    label: On stage
+    context:
+    - show:
+        year: 2026
+        id: lima
+    part-of:
+      postx: 2130248011502546950
+
+- postximage:
+    post: 2130248011502546950
+    id: HZAowcbWcAAvgYD
+    index: 1
+    label: At the venue
+    context:
+    - show:
+        year: 2026
+        id: lima
+    part-of:
+      postx: 2130248011502546950
+
+- update:
+    show:
+      year: 2026
+      id: lima
+    date: 2026-12-11
+    text:
+    - Added the images and videos from the show
+    part-of:
+      show:
+        year: 2026
+        id: lima
 
